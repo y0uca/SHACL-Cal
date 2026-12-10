@@ -1,0 +1,1273 @@
+@prefix exs: <http://example.org/shapes/> .
+@prefix kg: <http://example.org/kg/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+exs:RelShape_0 a sh:NodeShape ;
+    sh:class kg:cls14619_education_field_of_study ;
+    sh:property [ sh:class kg:cls14619_education_field_of_study ;
+            sh:path kg:rel0__education_field_of_study_students_majoring__education_education_major_field_of_ ] ;
+    sh:targetSubjectsOf kg:rel0__education_field_of_study_students_majoring__education_education_major_field_of_ .
+
+exs:RelShape_1 a sh:NodeShape ;
+    sh:class kg:cls14507_film_actor ;
+    sh:property [ sh:class kg:cls14537_film_film ;
+            sh:path kg:rel1__film_actor_film__film_performance_film ] ;
+    sh:targetSubjectsOf kg:rel1__film_actor_film__film_performance_film .
+
+exs:RelShape_10 a sh:NodeShape ;
+    sh:class kg:cls14887_award_hall_of_fame ;
+    sh:property [ sh:class kg:cls14624_award_hall_of_fame_inductee ;
+            sh:path kg:rel10__award_hall_of_fame_inductees__award_hall_of_fame_induction_inductee ] ;
+    sh:targetSubjectsOf kg:rel10__award_hall_of_fame_inductees__award_hall_of_fame_induction_inductee .
+
+exs:RelShape_100 a sh:NodeShape ;
+    sh:class kg:cls14588_award_award_category ;
+    sh:property [ sh:class kg:cls14521_award_award_winner ;
+            sh:path kg:rel100__award_award_category_winners__award_award_honor_award_winner ] ;
+    sh:targetSubjectsOf kg:rel100__award_award_category_winners__award_award_honor_award_winner .
+
+exs:RelShape_101 a sh:NodeShape ;
+    sh:class kg:cls14627_music_performance_role ;
+    sh:property [ sh:class kg:cls14627_music_performance_role ;
+            sh:path kg:rel101__music_performance_role_track_performances__music_track_contribution_role ] ;
+    sh:targetSubjectsOf kg:rel101__music_performance_role_track_performances__music_track_contribution_role .
+
+exs:RelShape_102 a sh:NodeShape ;
+    sh:class kg:cls14559_sports_sports_team ;
+    sh:property [ sh:class kg:cls14805_visual_art_color ;
+            sh:path kg:rel102__sports_sports_team_colors ] ;
+    sh:targetSubjectsOf kg:rel102__sports_sports_team_colors .
+
+exs:RelShape_103 a sh:NodeShape ;
+    sh:class kg:cls14506_people_person ;
+    sh:property [ sh:class kg:cls14506_people_person ;
+            sh:maxCount 2 ;
+            sh:path kg:rel103__people_person_spouse_s__people_marriage_spouse ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel103__people_person_spouse_s__people_marriage_spouse .
+
+exs:RelShape_104 a sh:NodeShape ;
+    sh:class kg:cls14627_music_performance_role ;
+    sh:property [ sh:class kg:cls14627_music_performance_role ;
+            sh:path kg:rel104__music_performance_role_guest_performances__music_recording_contribution_perform ] ;
+    sh:targetSubjectsOf kg:rel104__music_performance_role_guest_performances__music_recording_contribution_perform .
+
+exs:RelShape_105 a sh:NodeShape ;
+    sh:class kg:cls14636_location_country ;
+    sh:property [ sh:class kg:cls14503_location_citytown ;
+            sh:maxCount 2 ;
+            sh:path kg:rel105__location_country_capital ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel105__location_country_capital .
+
+exs:RelShape_106 a sh:NodeShape ;
+    sh:class kg:cls14614_tv_tv_program ;
+    sh:property [ sh:class kg:cls14497_language_human_language ;
+            sh:maxCount 1 ;
+            sh:path kg:rel106__tv_tv_program_languages ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel106__tv_tv_program_languages .
+
+exs:RelShape_107 a sh:NodeShape ;
+    sh:class kg:cls14511_music_group_member ;
+    sh:property [ sh:class kg:cls14556_music_musical_group ;
+            sh:maxCount 2 ;
+            sh:path kg:rel107__music_group_member_membership__music_group_membership_group ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel107__music_group_member_membership__music_group_membership_group .
+
+exs:RelShape_108 a sh:NodeShape ;
+    sh:class kg:cls14497_language_human_language ;
+    sh:property [ sh:class kg:cls14636_location_country ;
+            sh:path kg:rel108__language_human_language_countries_spoken_in ] ;
+    sh:targetSubjectsOf kg:rel108__language_human_language_countries_spoken_in .
+
+exs:RelShape_109 a sh:NodeShape ;
+    sh:class kg:cls14525_award_award_nominee ;
+    sh:property [ sh:class kg:cls14588_award_award_category ;
+            sh:path kg:rel109__award_award_nominee_award_nominations__award_award_nomination_award ] ;
+    sh:targetSubjectsOf kg:rel109__award_award_nominee_award_nominations__award_award_nomination_award .
+
+exs:RelShape_11 a sh:NodeShape ;
+    sh:class kg:cls14635_olympics_olympic_participating_country ;
+    sh:property [ sh:class kg:cls14740_olympics_olympic_games ;
+            sh:path kg:rel11__olympics_olympic_participating_country_athletes__olympics_olympic_athlete_affil ] ;
+    sh:targetSubjectsOf kg:rel11__olympics_olympic_participating_country_athletes__olympics_olympic_athlete_affil .
+
+exs:RelShape_110 a sh:NodeShape ;
+    sh:class kg:cls14758_education_educational_degree ;
+    sh:property [ sh:class kg:cls14619_education_field_of_study ;
+            sh:path kg:rel110__education_educational_degree_people_with_this_degree__education_education_major ] ;
+    sh:targetSubjectsOf kg:rel110__education_educational_degree_people_with_this_degree__education_education_major .
+
+exs:RelShape_111 a sh:NodeShape ;
+    sh:class kg:cls14643_media_common_netflix_genre ;
+    sh:property [ sh:class kg:cls14536_media_common_netflix_title ;
+            sh:path kg:rel111__media_common_netflix_genre_titles ] ;
+    sh:targetSubjectsOf kg:rel111__media_common_netflix_genre_titles .
+
+exs:RelShape_112 a sh:NodeShape ;
+    sh:class kg:cls14547_influence_influence_node ;
+    sh:property [ sh:class kg:cls14547_influence_influence_node ;
+            sh:maxCount 3 ;
+            sh:path kg:rel112__influence_influence_node_peers__influence_peer_relationship_peers ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel112__influence_influence_node_peers__influence_peer_relationship_peers .
+
+exs:RelShape_113 a sh:NodeShape ;
+    sh:class kg:cls14517_education_educational_institution ;
+    sh:property [ sh:class kg:cls14506_people_person ;
+            sh:path kg:rel113__education_educational_institution_students_graduates__education_education_stude ] ;
+    sh:targetSubjectsOf kg:rel113__education_educational_institution_students_graduates__education_education_stude .
+
+exs:RelShape_114 a sh:NodeShape ;
+    sh:class kg:cls14518_business_business_operation ;
+    sh:property [ sh:class kg:cls14717_business_industry ;
+            sh:maxCount 3 ;
+            sh:path kg:rel114__business_business_operation_industry ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel114__business_business_operation_industry .
+
+exs:RelShape_115 a sh:NodeShape ;
+    sh:class kg:cls14498_location_administrative_division ;
+    sh:property [ sh:class kg:cls14636_location_country ;
+            sh:maxCount 1 ;
+            sh:path kg:rel115__location_administrative_division_country ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel115__location_administrative_division_country .
+
+exs:RelShape_116 a sh:NodeShape ;
+    sh:class kg:cls14662_time_event ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:path kg:rel116__time_event_locations ] ;
+    sh:targetSubjectsOf kg:rel116__time_event_locations .
+
+exs:RelShape_117 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 3 ;
+            sh:path kg:rel117__film_film_runtime__film_film_cut_film_release_region ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel117__film_film_runtime__film_film_cut_film_release_region .
+
+exs:RelShape_118 a sh:NodeShape ;
+    sh:class kg:cls14507_film_actor ;
+    sh:property [ sh:class kg:cls14497_language_human_language ;
+            sh:maxCount 1 ;
+            sh:path kg:rel118__film_actor_dubbing_performances__film_dubbing_performance_language ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel118__film_actor_dubbing_performances__film_dubbing_performance_language .
+
+exs:RelShape_119 a sh:NodeShape ;
+    sh:class kg:cls14625_music_instrument ;
+    sh:property [ sh:class kg:cls14511_music_group_member ;
+            sh:path kg:rel119__music_instrument_instrumentalists ] ;
+    sh:targetSubjectsOf kg:rel119__music_instrument_instrumentalists .
+
+exs:RelShape_12 a sh:NodeShape ;
+    sh:class kg:cls14689_food_food ;
+    sh:property [ sh:class kg:cls14819_food_nutrient ;
+            sh:path kg:rel12__food_food_nutrients__food_nutrition_fact_nutrient ] ;
+    sh:targetSubjectsOf kg:rel12__food_food_nutrients__food_nutrition_fact_nutrient .
+
+exs:RelShape_120 a sh:NodeShape ;
+    sh:class kg:cls14517_education_educational_institution ;
+    sh:property [ sh:class kg:cls14619_education_field_of_study ;
+            sh:path kg:rel120__education_educational_institution_students_graduates__education_education_major ] ;
+    sh:targetSubjectsOf kg:rel120__education_educational_institution_students_graduates__education_education_major .
+
+exs:RelShape_121 a sh:NodeShape ;
+    sh:class kg:cls14826_sports_sport ;
+    sh:property [ sh:class kg:cls14652_sports_pro_athlete ;
+            sh:path kg:rel121__sports_sport_pro_athletes__sports_pro_sports_played_athlete ] ;
+    sh:targetSubjectsOf kg:rel121__sports_sport_pro_athletes__sports_pro_sports_played_athlete .
+
+exs:RelShape_122 a sh:NodeShape ;
+    sh:class kg:cls14694_base_popstra_location ;
+    sh:property [ sh:class kg:cls14554_base_popstra_celebrity ;
+            sh:path kg:rel122__base_popstra_location_vacationers__base_popstra_vacation_choice_vacationer ] ;
+    sh:targetSubjectsOf kg:rel122__base_popstra_location_vacationers__base_popstra_vacation_choice_vacationer .
+
+exs:RelShape_123 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14560_film_music_contributor ;
+            sh:maxCount 2 ;
+            sh:path kg:rel123__film_film_music ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel123__film_film_music .
+
+exs:RelShape_124 a sh:NodeShape ;
+    sh:class kg:cls14581_location_hud_foreclosure_area ;
+    sh:property [ sh:class kg:cls14893_dataworld_information_source ;
+            sh:maxCount 1 ;
+            sh:path kg:rel124__location_hud_foreclosure_area_estimated_number_of_mortgages__measurement_unit_d ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel124__location_hud_foreclosure_area_estimated_number_of_mortgages__measurement_unit_d .
+
+exs:RelShape_125 a sh:NodeShape ;
+    sh:class kg:cls14700_medicine_disease ;
+    sh:property [ sh:class kg:cls14563_medicine_notable_person_with_medical_condition ;
+            sh:path kg:rel125__medicine_disease_notable_people_with_this_condition ] ;
+    sh:targetSubjectsOf kg:rel125__medicine_disease_notable_people_with_this_condition .
+
+exs:RelShape_126 a sh:NodeShape ;
+    sh:class kg:cls14665_government_legislative_session ;
+    sh:property [ sh:class kg:cls14665_government_legislative_session ;
+            sh:path kg:rel126__government_legislative_session_members__government_government_position_held_leg ] ;
+    sh:targetSubjectsOf kg:rel126__government_legislative_session_members__government_government_position_held_leg .
+
+exs:RelShape_127 a sh:NodeShape ;
+    sh:class kg:cls14640_people_ethnicity ;
+    sh:property [ sh:class kg:cls14506_people_person ;
+            sh:path kg:rel127__people_ethnicity_people ] ;
+    sh:targetSubjectsOf kg:rel127__people_ethnicity_people .
+
+exs:RelShape_128 a sh:NodeShape ;
+    sh:class kg:cls14604_base_schemastaging_organization_extra ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:path kg:rel128__base_schemastaging_organization_extra_phone_number__base_schemastaging_phone_sa ] ;
+    sh:targetSubjectsOf kg:rel128__base_schemastaging_organization_extra_phone_number__base_schemastaging_phone_sa .
+
+exs:RelShape_129 a sh:NodeShape ;
+    sh:class kg:cls14554_base_popstra_celebrity ;
+    sh:property [ sh:class kg:cls14554_base_popstra_celebrity ;
+            sh:path kg:rel129__base_popstra_celebrity_canoodled__base_popstra_canoodled_participant ] ;
+    sh:targetSubjectsOf kg:rel129__base_popstra_celebrity_canoodled__base_popstra_canoodled_participant .
+
+exs:RelShape_13 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 1 ;
+            sh:path kg:rel13__film_film_distributors__film_film_film_distributor_relationship_region ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel13__film_film_distributors__film_film_film_distributor_relationship_region .
+
+exs:RelShape_130 a sh:NodeShape ;
+    sh:class kg:cls14535_award_award_nominated_work ;
+    sh:property [ sh:class kg:cls14535_award_award_nominated_work ;
+            sh:path kg:rel130__award_award_nominated_work_award_nominations__award_award_nomination_nominated_ ] ;
+    sh:targetSubjectsOf kg:rel130__award_award_nominated_work_award_nominations__award_award_nomination_nominated_ .
+
+exs:RelShape_131 a sh:NodeShape ;
+    sh:class kg:cls14760_sports_sports_league ;
+    sh:property [ sh:class kg:cls14559_sports_sports_team ;
+            sh:path kg:rel131__sports_sports_league_teams__sports_sports_league_participation_team ] ;
+    sh:targetSubjectsOf kg:rel131__sports_sports_league_teams__sports_sports_league_participation_team .
+
+exs:RelShape_132 a sh:NodeShape ;
+    sh:class kg:cls14506_people_person ;
+    sh:property [ sh:class kg:cls14497_language_human_language ;
+            sh:maxCount 3 ;
+            sh:path kg:rel132__people_person_languages ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel132__people_person_languages .
+
+exs:RelShape_133 a sh:NodeShape ;
+    sh:class kg:cls14627_music_performance_role ;
+    sh:property [ sh:class kg:cls14627_music_performance_role ;
+            sh:path kg:rel133__music_performance_role_regular_performances__music_group_membership_role ] ;
+    sh:targetSubjectsOf kg:rel133__music_performance_role_regular_performances__music_group_membership_role .
+
+exs:RelShape_134 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14523_film_film_story_contributor ;
+            sh:maxCount 2 ;
+            sh:path kg:rel134__film_film_story_by ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel134__film_film_story_by .
+
+exs:RelShape_135 a sh:NodeShape ;
+    sh:class kg:cls14597_location_us_county ;
+    sh:property [ sh:class kg:cls14503_location_citytown ;
+            sh:maxCount 1 ;
+            sh:path kg:rel135__location_us_county_county_seat ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel135__location_us_county_county_seat .
+
+exs:RelShape_136 a sh:NodeShape ;
+    sh:class kg:cls14499_location_location ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 3 ;
+            sh:path kg:rel136__location_location_partially_contains ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel136__location_location_partially_contains .
+
+exs:RelShape_137 a sh:NodeShape ;
+    sh:class kg:cls14598_government_politician ;
+    sh:property [ sh:class kg:cls14665_government_legislative_session ;
+            sh:path kg:rel137__government_politician_government_positions_held__government_government_position ] ;
+    sh:targetSubjectsOf kg:rel137__government_politician_government_positions_held__government_government_position .
+
+exs:RelShape_138 a sh:NodeShape ;
+    sh:class kg:cls14627_music_performance_role ;
+    sh:property [ sh:class kg:cls14556_music_musical_group ;
+            sh:path kg:rel138__music_performance_role_regular_performances__music_group_membership_group ] ;
+    sh:targetSubjectsOf kg:rel138__music_performance_role_regular_performances__music_group_membership_group .
+
+exs:RelShape_139 a sh:NodeShape ;
+    sh:class kg:cls14665_government_legislative_session ;
+    sh:property [ sh:class kg:cls14576_government_political_district ;
+            sh:path kg:rel139__government_legislative_session_members__government_government_position_held_dis ] ;
+    sh:targetSubjectsOf kg:rel139__government_legislative_session_members__government_government_position_held_dis .
+
+exs:RelShape_14 a sh:NodeShape ;
+    sh:class kg:cls14614_tv_tv_program ;
+    sh:property [ sh:class kg:cls14508_tv_tv_actor ;
+            sh:path kg:rel14__tv_tv_program_regular_cast__tv_regular_tv_appearance_actor ] ;
+    sh:targetSubjectsOf kg:rel14__tv_tv_program_regular_cast__tv_regular_tv_appearance_actor .
+
+exs:RelShape_140 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14528_film_producer ;
+            sh:maxCount 3 ;
+            sh:path kg:rel140__film_film_executive_produced_by ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel140__film_film_executive_produced_by .
+
+exs:RelShape_141 a sh:NodeShape ;
+    sh:class kg:cls14614_tv_tv_program ;
+    sh:property [ sh:class kg:cls14529_tv_tv_program_creator ;
+            sh:maxCount 2 ;
+            sh:path kg:rel141__tv_tv_program_program_creator ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel141__tv_tv_program_program_creator .
+
+exs:RelShape_142 a sh:NodeShape ;
+    sh:class kg:cls14527_organization_organization_founder ;
+    sh:property [ sh:class kg:cls14514_organization_organization ;
+            sh:maxCount 3 ;
+            sh:path kg:rel142__organization_organization_founder_organizations_founded ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel142__organization_organization_founder_organizations_founded .
+
+exs:RelShape_143 a sh:NodeShape ;
+    sh:class kg:cls14533_award_award_winning_work ;
+    sh:property [ sh:class kg:cls14588_award_award_category ;
+            sh:path kg:rel143__award_award_winning_work_awards_won__award_award_honor_award ] ;
+    sh:targetSubjectsOf kg:rel143__award_award_winning_work_awards_won__award_award_honor_award .
+
+exs:RelShape_144 a sh:NodeShape ;
+    sh:class kg:cls14506_people_person ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 3 ;
+            sh:path kg:rel144__people_person_places_lived__people_place_lived_location ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel144__people_person_places_lived__people_place_lived_location .
+
+exs:RelShape_145 a sh:NodeShape ;
+    sh:class kg:cls14559_sports_sports_team ;
+    sh:property [ sh:class kg:cls14947_baseball_baseball_position ;
+            sh:path kg:rel145__sports_sports_team_roster__baseball_baseball_roster_position_position ] ;
+    sh:targetSubjectsOf kg:rel145__sports_sports_team_roster__baseball_baseball_roster_position_position .
+
+exs:RelShape_146 a sh:NodeShape ;
+    sh:class kg:cls14514_organization_organization ;
+    sh:property [ sh:class kg:cls14498_location_administrative_division ;
+            sh:maxCount 1 ;
+            sh:path kg:rel146__organization_organization_headquarters__location_mailing_address_state_province ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel146__organization_organization_headquarters__location_mailing_address_state_province .
+
+exs:RelShape_147 a sh:NodeShape ;
+    sh:class kg:cls14703_medicine_symptom ;
+    sh:property [ sh:class kg:cls14700_medicine_disease ;
+            sh:path kg:rel147__medicine_symptom_symptom_of ] ;
+    sh:targetSubjectsOf kg:rel147__medicine_symptom_symptom_of .
+
+exs:RelShape_148 a sh:NodeShape ;
+    sh:class kg:cls14568_base_x2010fifaworldcupsouthafrica_world_cup_squad ;
+    sh:property [ sh:class kg:cls14557_soccer_football_team ;
+            sh:path kg:rel148__base_x2010fifaworldcupsouthafrica_world_cup_squad_current_world_cup_squad__base ] ;
+    sh:targetSubjectsOf kg:rel148__base_x2010fifaworldcupsouthafrica_world_cup_squad_current_world_cup_squad__base .
+
+exs:RelShape_149 a sh:NodeShape ;
+    sh:class kg:cls14614_tv_tv_program ;
+    sh:property [ sh:class kg:cls14594_tv_tv_genre ;
+            sh:path kg:rel149__tv_tv_program_genre ] ;
+    sh:targetSubjectsOf kg:rel149__tv_tv_program_genre .
+
+exs:RelShape_15 a sh:NodeShape ;
+    sh:class kg:cls14633_base_saturdaynightlive_snl_cast_member ;
+    sh:property [ sh:class kg:cls14633_base_saturdaynightlive_snl_cast_member ;
+            sh:path kg:rel15__base_saturdaynightlive_snl_cast_member_seasons__base_saturdaynightlive_snl_seas ] ;
+    sh:targetSubjectsOf kg:rel15__base_saturdaynightlive_snl_cast_member_seasons__base_saturdaynightlive_snl_seas .
+
+exs:RelShape_150 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14589_film_film_genre ;
+            sh:path kg:rel150__film_film_genre ] ;
+    sh:targetSubjectsOf kg:rel150__film_film_genre .
+
+exs:RelShape_151 a sh:NodeShape ;
+    sh:class kg:cls14517_education_educational_institution ;
+    sh:property [ sh:class kg:cls14821_education_school_category ;
+            sh:maxCount 2 ;
+            sh:path kg:rel151__education_educational_institution_school_type ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel151__education_educational_institution_school_type .
+
+exs:RelShape_152 a sh:NodeShape ;
+    sh:class kg:cls14510_music_artist ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 2 ;
+            sh:path kg:rel152__music_artist_origin ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel152__music_artist_origin .
+
+exs:RelShape_153 a sh:NodeShape ;
+    sh:class kg:cls14586_people_profession ;
+    sh:property [ sh:class kg:cls14586_people_profession ;
+            sh:maxCount 1 ;
+            sh:path kg:rel153__people_profession_specialization_of ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel153__people_profession_specialization_of .
+
+exs:RelShape_154 a sh:NodeShape ;
+    sh:class kg:cls14758_education_educational_degree ;
+    sh:property [ sh:class kg:cls14506_people_person ;
+            sh:path kg:rel154__education_educational_degree_people_with_this_degree__education_education_stude ] ;
+    sh:targetSubjectsOf kg:rel154__education_educational_degree_people_with_this_degree__education_education_stude .
+
+exs:RelShape_155 a sh:NodeShape ;
+    sh:class kg:cls14588_award_award_category ;
+    sh:property [ sh:class kg:cls14590_award_award_discipline ;
+            sh:path kg:rel155__award_award_category_disciplines_or_subjects ] ;
+    sh:targetSubjectsOf kg:rel155__award_award_category_disciplines_or_subjects .
+
+exs:RelShape_156 a sh:NodeShape ;
+    sh:class kg:cls14636_location_country ;
+    sh:property [ sh:class kg:cls14497_language_human_language ;
+            sh:maxCount 2 ;
+            sh:path kg:rel156__location_country_official_language ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel156__location_country_official_language .
+
+exs:RelShape_157 a sh:NodeShape ;
+    sh:class kg:cls14572_sports_sports_team_location ;
+    sh:property [ sh:class kg:cls14559_sports_sports_team ;
+            sh:maxCount 3 ;
+            sh:path kg:rel157__sports_sports_team_location_teams ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel157__sports_sports_team_location_teams .
+
+exs:RelShape_158 a sh:NodeShape ;
+    sh:class kg:cls14598_government_politician ;
+    sh:property [ sh:class kg:cls14569_government_governmental_jurisdiction ;
+            sh:maxCount 2 ;
+            sh:path kg:rel158__government_politician_government_positions_held__government_government_position ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel158__government_politician_government_positions_held__government_government_position .
+
+exs:RelShape_159 a sh:NodeShape ;
+    sh:class kg:cls14670_sports_professional_sports_team ;
+    sh:property [ sh:class kg:cls14517_education_educational_institution ;
+            sh:path kg:rel159__sports_professional_sports_team_draft_picks__sports_sports_league_draft_pick_sc ] ;
+    sh:targetSubjectsOf kg:rel159__sports_professional_sports_team_draft_picks__sports_sports_league_draft_pick_sc .
+
+exs:RelShape_16 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14526_film_editor ;
+            sh:maxCount 2 ;
+            sh:path kg:rel16__film_film_edited_by ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel16__film_film_edited_by .
+
+exs:RelShape_160 a sh:NodeShape ;
+    sh:class kg:cls14782_government_political_party ;
+    sh:property [ sh:class kg:cls14598_government_politician ;
+            sh:path kg:rel160__government_political_party_politicians_in_this_party__government_political_part ] ;
+    sh:targetSubjectsOf kg:rel160__government_political_party_politicians_in_this_party__government_political_part .
+
+exs:RelShape_161 a sh:NodeShape ;
+    sh:class kg:cls14822_organization_role ;
+    sh:property [ sh:class kg:cls14514_organization_organization ;
+            sh:path kg:rel161__organization_role_leaders__organization_leadership_organization ] ;
+    sh:targetSubjectsOf kg:rel161__organization_role_leaders__organization_leadership_organization .
+
+exs:RelShape_162 a sh:NodeShape ;
+    sh:class kg:cls14502_location_statistical_region ;
+    sh:property [ sh:class kg:cls14724_religion_religion ;
+            sh:path kg:rel162__location_statistical_region_religions__location_religion_percentage_religion ] ;
+    sh:targetSubjectsOf kg:rel162__location_statistical_region_religions__location_religion_percentage_religion .
+
+exs:RelShape_163 a sh:NodeShape ;
+    sh:class kg:cls14557_soccer_football_team ;
+    sh:property [ sh:class kg:cls14658_sports_sports_position ;
+            sh:path kg:rel163__soccer_football_team_current_roster__sports_sports_team_roster_position ] ;
+    sh:targetSubjectsOf kg:rel163__soccer_football_team_current_roster__sports_sports_team_roster_position .
+
+exs:RelShape_164 a sh:NodeShape ;
+    sh:class kg:cls14554_base_popstra_celebrity ;
+    sh:property [ sh:class kg:cls14554_base_popstra_celebrity ;
+            sh:maxCount 3 ;
+            sh:path kg:rel164__base_popstra_celebrity_breakup__base_popstra_breakup_participant ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel164__base_popstra_celebrity_breakup__base_popstra_breakup_participant .
+
+exs:RelShape_165 a sh:NodeShape ;
+    sh:class kg:cls14514_organization_organization ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 2 ;
+            sh:path kg:rel165__organization_organization_headquarters__location_mailing_address_citytown ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel165__organization_organization_headquarters__location_mailing_address_citytown .
+
+exs:RelShape_166 a sh:NodeShape ;
+    sh:class kg:cls14629_film_film_distributor ;
+    sh:property [ sh:class kg:cls14537_film_film ;
+            sh:path kg:rel166__film_film_distributor_films_distributed__film_film_film_distributor_relationshi ] ;
+    sh:targetSubjectsOf kg:rel166__film_film_distributor_films_distributed__film_film_film_distributor_relationshi .
+
+exs:RelShape_167 a sh:NodeShape ;
+    sh:class kg:cls14658_sports_sports_position ;
+    sh:property [ sh:class kg:cls14559_sports_sports_team ;
+            sh:path kg:rel167__sports_sports_position_players__sports_sports_team_roster_team ] ;
+    sh:targetSubjectsOf kg:rel167__sports_sports_position_players__sports_sports_team_roster_team .
+
+exs:RelShape_168 a sh:NodeShape ;
+    sh:class kg:cls14559_sports_sports_team ;
+    sh:property [ sh:class kg:cls14826_sports_sport ;
+            sh:maxCount 1 ;
+            sh:path kg:rel168__sports_sports_team_sport ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel168__sports_sports_team_sport .
+
+exs:RelShape_169 a sh:NodeShape ;
+    sh:class kg:cls14811_military_military_conflict ;
+    sh:property [ sh:class kg:cls14574_military_military_combatant ;
+            sh:path kg:rel169__military_military_conflict_combatants__military_military_combatant_group_combat ] ;
+    sh:targetSubjectsOf kg:rel169__military_military_conflict_combatants__military_military_combatant_group_combat .
+
+exs:RelShape_17 a sh:NodeShape ;
+    sh:class kg:cls14547_influence_influence_node ;
+    sh:property [ sh:class kg:cls14547_influence_influence_node ;
+            sh:path kg:rel17__influence_influence_node_influenced_by ] ;
+    sh:targetSubjectsOf kg:rel17__influence_influence_node_influenced_by .
+
+exs:RelShape_170 a sh:NodeShape ;
+    sh:class kg:cls14532_film_film_subject ;
+    sh:property [ sh:class kg:cls14537_film_film ;
+            sh:path kg:rel170__film_film_subject_films ] ;
+    sh:targetSubjectsOf kg:rel170__film_film_subject_films .
+
+exs:RelShape_171 a sh:NodeShape ;
+    sh:class kg:cls14827_olympics_olympic_sport ;
+    sh:property [ sh:class kg:cls14740_olympics_olympic_games ;
+            sh:path kg:rel171__olympics_olympic_sport_athletes__olympics_olympic_athlete_affiliation_olympics ] ;
+    sh:targetSubjectsOf kg:rel171__olympics_olympic_sport_athletes__olympics_olympic_athlete_affiliation_olympics .
+
+exs:RelShape_172 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14630_film_production_company ;
+            sh:maxCount 3 ;
+            sh:path kg:rel172__film_film_production_companies ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel172__film_film_production_companies .
+
+exs:RelShape_173 a sh:NodeShape ;
+    sh:class kg:cls14588_award_award_category ;
+    sh:property [ sh:class kg:cls14856_award_award ;
+            sh:maxCount 1 ;
+            sh:path kg:rel173__award_award_category_category_of ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel173__award_award_category_category_of .
+
+exs:RelShape_174 a sh:NodeShape ;
+    sh:class kg:cls14740_olympics_olympic_games ;
+    sh:property [ sh:class kg:cls14827_olympics_olympic_sport ;
+            sh:path kg:rel174__olympics_olympic_games_sports ] ;
+    sh:targetSubjectsOf kg:rel174__olympics_olympic_games_sports .
+
+exs:RelShape_175 a sh:NodeShape ;
+    sh:class kg:cls14513_education_educational_institution_campus ;
+    sh:property [ sh:class kg:cls14517_education_educational_institution ;
+            sh:maxCount 1 ;
+            sh:path kg:rel175__education_educational_institution_campus_educational_institution ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel175__education_educational_institution_campus_educational_institution .
+
+exs:RelShape_176 a sh:NodeShape ;
+    sh:class kg:cls14519_organization_non_profit_organization ;
+    sh:property [ sh:class kg:cls14543_government_government_agency ;
+            sh:maxCount 1 ;
+            sh:path kg:rel176__organization_non_profit_organization_registered_with__organization_non_profit_r ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel176__organization_non_profit_organization_registered_with__organization_non_profit_r .
+
+exs:RelShape_177 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14531_film_writer ;
+            sh:maxCount 2 ;
+            sh:path kg:rel177__film_film_written_by ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel177__film_film_written_by .
+
+exs:RelShape_178 a sh:NodeShape ;
+    sh:class kg:cls14554_base_popstra_celebrity ;
+    sh:property [ sh:class kg:cls14554_base_popstra_celebrity ;
+            sh:path kg:rel178__base_popstra_celebrity_friendship__base_popstra_friendship_participant ] ;
+    sh:targetSubjectsOf kg:rel178__base_popstra_celebrity_friendship__base_popstra_friendship_participant .
+
+exs:RelShape_179 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14621_film_film_crewmember ;
+            sh:maxCount 2 ;
+            sh:path kg:rel179__film_film_other_crew__film_film_crew_gig_crewmember ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel179__film_film_other_crew__film_film_crew_gig_crewmember .
+
+exs:RelShape_18 a sh:NodeShape ;
+    sh:class kg:cls14562_user_alexander_philosophy_philosopher ;
+    sh:property [ sh:class kg:cls14618_user_alexander_philosophy_subject ;
+            sh:path kg:rel18__user_alexander_philosophy_philosopher_interests ] ;
+    sh:targetSubjectsOf kg:rel18__user_alexander_philosophy_philosopher_interests .
+
+exs:RelShape_180 a sh:NodeShape ;
+    sh:class kg:cls14580_location_hud_county_place ;
+    sh:property [ sh:class kg:cls14597_location_us_county ;
+            sh:maxCount 1 ;
+            sh:path kg:rel180__location_hud_county_place_county ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel180__location_hud_county_place_county .
+
+exs:RelShape_181 a sh:NodeShape ;
+    sh:class kg:cls14740_olympics_olympic_games ;
+    sh:property [ sh:class kg:cls14635_olympics_olympic_participating_country ;
+            sh:path kg:rel181__olympics_olympic_games_participating_countries ] ;
+    sh:targetSubjectsOf kg:rel181__olympics_olympic_games_participating_countries .
+
+exs:RelShape_182 a sh:NodeShape ;
+    sh:class kg:cls14506_people_person ;
+    sh:property [ sh:class kg:cls14506_people_person ;
+            sh:maxCount 2 ;
+            sh:path kg:rel182__people_person_sibling_s__people_sibling_relationship_sibling ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel182__people_person_sibling_s__people_sibling_relationship_sibling .
+
+exs:RelShape_183 a sh:NodeShape ;
+    sh:class kg:cls14700_medicine_disease ;
+    sh:property [ sh:class kg:cls14766_medicine_risk_factor ;
+            sh:path kg:rel183__medicine_disease_risk_factors ] ;
+    sh:targetSubjectsOf kg:rel183__medicine_disease_risk_factors .
+
+exs:RelShape_184 a sh:NodeShape ;
+    sh:class kg:cls14530_film_director ;
+    sh:property [ sh:class kg:cls14537_film_film ;
+            sh:path kg:rel184__film_director_film ] ;
+    sh:targetSubjectsOf kg:rel184__film_director_film .
+
+exs:RelShape_185 a sh:NodeShape ;
+    sh:class kg:cls14510_music_artist ;
+    sh:property [ sh:class kg:cls14627_music_performance_role ;
+            sh:path kg:rel185__music_artist_contribution__music_recording_contribution_performance_role ] ;
+    sh:targetSubjectsOf kg:rel185__music_artist_contribution__music_recording_contribution_performance_role .
+
+exs:RelShape_186 a sh:NodeShape ;
+    sh:class kg:cls14625_music_instrument ;
+    sh:property [ sh:class kg:cls14625_music_instrument ;
+            sh:maxCount 2 ;
+            sh:path kg:rel186__music_instrument_family ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel186__music_instrument_family .
+
+exs:RelShape_19 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14904_film_film_festival_event ;
+            sh:maxCount 2 ;
+            sh:path kg:rel19__film_film_film_festivals ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel19__film_film_film_festivals .
+
+exs:RelShape_2 a sh:NodeShape ;
+    sh:class kg:cls14510_music_artist ;
+    sh:property [ sh:class kg:cls14627_music_performance_role ;
+            sh:path kg:rel2__music_artist_track_contributions__music_track_contribution_role ] ;
+    sh:targetSubjectsOf kg:rel2__music_artist_track_contributions__music_track_contribution_role .
+
+exs:RelShape_20 a sh:NodeShape ;
+    sh:class kg:cls14506_people_person ;
+    sh:property [ sh:class kg:cls14586_people_profession ;
+            sh:path kg:rel20__people_person_profession ] ;
+    sh:targetSubjectsOf kg:rel20__people_person_profession .
+
+exs:RelShape_21 a sh:NodeShape ;
+    sh:class kg:cls14549_tv_tv_producer ;
+    sh:property [ sh:class kg:cls14614_tv_tv_program ;
+            sh:path kg:rel21__tv_tv_producer_programs_produced__tv_tv_producer_term_program ] ;
+    sh:targetSubjectsOf kg:rel21__tv_tv_producer_programs_produced__tv_tv_producer_term_program .
+
+exs:RelShape_22 a sh:NodeShape ;
+    sh:class kg:cls14660_award_award_ceremony ;
+    sh:property [ sh:class kg:cls14521_award_award_winner ;
+            sh:path kg:rel22__award_award_ceremony_awards_presented__award_award_honor_award_winner ] ;
+    sh:targetSubjectsOf kg:rel22__award_award_ceremony_awards_presented__award_award_honor_award_winner .
+
+exs:RelShape_23 a sh:NodeShape ;
+    sh:class kg:cls14533_award_award_winning_work ;
+    sh:property [ sh:class kg:cls14533_award_award_winning_work ;
+            sh:path kg:rel23__award_award_winning_work_awards_won__award_award_honor_honored_for ] ;
+    sh:targetSubjectsOf kg:rel23__award_award_winning_work_awards_won__award_award_honor_honored_for .
+
+exs:RelShape_24 a sh:NodeShape ;
+    sh:class kg:cls14635_olympics_olympic_participating_country ;
+    sh:property [ sh:class kg:cls14740_olympics_olympic_games ;
+            sh:path kg:rel24__olympics_olympic_participating_country_medals_won__olympics_olympic_medal_honor ] ;
+    sh:targetSubjectsOf kg:rel24__olympics_olympic_participating_country_medals_won__olympics_olympic_medal_honor .
+
+exs:RelShape_25 a sh:NodeShape ;
+    sh:class kg:cls14852_business_job_title ;
+    sh:property [ sh:class kg:cls14515_business_employer ;
+            sh:path kg:rel25__business_job_title_people_with_this_title__business_employment_tenure_company ] ;
+    sh:targetSubjectsOf kg:rel25__business_job_title_people_with_this_title__business_employment_tenure_company .
+
+exs:RelShape_26 a sh:NodeShape ;
+    sh:class kg:cls14619_education_field_of_study ;
+    sh:property [ sh:class kg:cls14506_people_person ;
+            sh:path kg:rel26__education_field_of_study_students_majoring__education_education_student ] ;
+    sh:targetSubjectsOf kg:rel26__education_field_of_study_students_majoring__education_education_student .
+
+exs:RelShape_27 a sh:NodeShape ;
+    sh:class kg:cls14758_education_educational_degree ;
+    sh:property [ sh:class kg:cls14517_education_educational_institution ;
+            sh:path kg:rel27__education_educational_degree_people_with_this_degree__education_education_insti ] ;
+    sh:targetSubjectsOf kg:rel27__education_educational_degree_people_with_this_degree__education_education_insti .
+
+exs:RelShape_28 a sh:NodeShape ;
+    sh:class kg:cls14498_location_administrative_division ;
+    sh:property [ sh:class kg:cls14636_location_country ;
+            sh:maxCount 1 ;
+            sh:path kg:rel28__location_administrative_division_first_level_division_of ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel28__location_administrative_division_first_level_division_of .
+
+exs:RelShape_29 a sh:NodeShape ;
+    sh:class kg:cls14506_people_person ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 2 ;
+            sh:path kg:rel29__people_person_spouse_s__people_marriage_location_of_ceremony ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel29__people_person_spouse_s__people_marriage_location_of_ceremony .
+
+exs:RelShape_3 a sh:NodeShape ;
+    sh:class kg:cls14764_sports_sports_league_draft ;
+    sh:property [ sh:class kg:cls14517_education_educational_institution ;
+            sh:path kg:rel3__sports_sports_league_draft_picks__sports_sports_league_draft_pick_school ] ;
+    sh:targetSubjectsOf kg:rel3__sports_sports_league_draft_picks__sports_sports_league_draft_pick_school .
+
+exs:RelShape_30 a sh:NodeShape ;
+    sh:class kg:cls14614_tv_tv_program ;
+    sh:property [ sh:class kg:cls14636_location_country ;
+            sh:maxCount 2 ;
+            sh:path kg:rel30__tv_tv_program_country_of_origin ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel30__tv_tv_program_country_of_origin .
+
+exs:RelShape_31 a sh:NodeShape ;
+    sh:class kg:cls14517_education_educational_institution ;
+    sh:property [ sh:class kg:cls14513_education_educational_institution_campus ;
+            sh:maxCount 1 ;
+            sh:path kg:rel31__education_educational_institution_campuses ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel31__education_educational_institution_campuses .
+
+exs:RelShape_32 a sh:NodeShape ;
+    sh:class kg:cls14501_base_aareas_schema_administrative_area ;
+    sh:property [ sh:class kg:cls14501_base_aareas_schema_administrative_area ;
+            sh:maxCount 1 ;
+            sh:path kg:rel32__base_aareas_schema_administrative_area_administrative_parent ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel32__base_aareas_schema_administrative_area_administrative_parent .
+
+exs:RelShape_33 a sh:NodeShape ;
+    sh:class kg:cls14726_music_record_label ;
+    sh:property [ sh:class kg:cls14510_music_artist ;
+            sh:path kg:rel33__music_record_label_artist ] ;
+    sh:targetSubjectsOf kg:rel33__music_record_label_artist .
+
+exs:RelShape_34 a sh:NodeShape ;
+    sh:class kg:cls14538_music_genre ;
+    sh:property [ sh:class kg:cls14538_music_genre ;
+            sh:path kg:rel34__music_genre_parent_genre ] ;
+    sh:targetSubjectsOf kg:rel34__music_genre_parent_genre .
+
+exs:RelShape_35 a sh:NodeShape ;
+    sh:class kg:cls14511_music_group_member ;
+    sh:property [ sh:class kg:cls14627_music_performance_role ;
+            sh:path kg:rel35__music_group_member_membership__music_group_membership_role ] ;
+    sh:targetSubjectsOf kg:rel35__music_group_member_membership__music_group_membership_role .
+
+exs:RelShape_36 a sh:NodeShape ;
+    sh:class kg:cls14502_location_statistical_region ;
+    sh:property [ sh:class kg:cls14502_location_statistical_region ;
+            sh:path kg:rel36__location_statistical_region_places_exported_to__location_imports_and_exports_ex ] ;
+    sh:targetSubjectsOf kg:rel36__location_statistical_region_places_exported_to__location_imports_and_exports_ex .
+
+exs:RelShape_37 a sh:NodeShape ;
+    sh:class kg:cls14698_tv_tv_network ;
+    sh:property [ sh:class kg:cls14614_tv_tv_program ;
+            sh:path kg:rel37__tv_tv_network_programs__tv_tv_network_duration_program ] ;
+    sh:targetSubjectsOf kg:rel37__tv_tv_network_programs__tv_tv_network_duration_program .
+
+exs:RelShape_38 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:path kg:rel38__film_film_release_date_s__film_film_regional_release_date_film_release_region ] ;
+    sh:targetSubjectsOf kg:rel38__film_film_release_date_s__film_film_regional_release_date_film_release_region .
+
+exs:RelShape_39 a sh:NodeShape ;
+    sh:class kg:cls14640_people_ethnicity ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:path kg:rel39__people_ethnicity_geographic_distribution ] ;
+    sh:targetSubjectsOf kg:rel39__people_ethnicity_geographic_distribution .
+
+exs:RelShape_4 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14579_film_film_location ;
+            sh:maxCount 3 ;
+            sh:path kg:rel4__film_film_featured_film_locations ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel4__film_film_featured_film_locations .
+
+exs:RelShape_40 a sh:NodeShape ;
+    sh:class kg:cls14658_sports_sports_position ;
+    sh:property [ sh:class kg:cls14658_sports_sports_position ;
+            sh:path kg:rel40__sports_sports_position_players__sports_sports_team_roster_position ] ;
+    sh:targetSubjectsOf kg:rel40__sports_sports_position_players__sports_sports_team_roster_position .
+
+exs:RelShape_41 a sh:NodeShape ;
+    sh:class kg:cls14840_government_governmental_body ;
+    sh:property [ sh:class kg:cls14665_government_legislative_session ;
+            sh:path kg:rel41__government_governmental_body_members__government_government_position_held_legis ] ;
+    sh:targetSubjectsOf kg:rel41__government_governmental_body_members__government_government_position_held_legis .
+
+exs:RelShape_42 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14862_film_film_art_director ;
+            sh:maxCount 2 ;
+            sh:path kg:rel42__film_film_film_art_direction_by ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel42__film_film_film_art_direction_by .
+
+exs:RelShape_43 a sh:NodeShape ;
+    sh:class kg:cls14566_location_capital_of_administrative_division ;
+    sh:property [ sh:class kg:cls14498_location_administrative_division ;
+            sh:maxCount 2 ;
+            sh:path kg:rel43__location_capital_of_administrative_division_capital_of__location_administrative ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel43__location_capital_of_administrative_division_capital_of__location_administrative .
+
+exs:RelShape_44 a sh:NodeShape ;
+    sh:class kg:cls14499_location_location ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:path kg:rel44__location_location_contains ] ;
+    sh:targetSubjectsOf kg:rel44__location_location_contains .
+
+exs:RelShape_45 a sh:NodeShape ;
+    sh:class kg:cls14501_base_aareas_schema_administrative_area ;
+    sh:property [ sh:class kg:cls14564_base_aareas_schema_earth_citytown ;
+            sh:maxCount 1 ;
+            sh:path kg:rel45__base_aareas_schema_administrative_area_capital ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel45__base_aareas_schema_administrative_area_capital .
+
+exs:RelShape_46 a sh:NodeShape ;
+    sh:class kg:cls14669_baseball_baseball_team ;
+    sh:property [ sh:class kg:cls14739_sports_sports_league_season ;
+            sh:path kg:rel46__baseball_baseball_team_team_stats__baseball_baseball_team_stats_season ] ;
+    sh:targetSubjectsOf kg:rel46__baseball_baseball_team_team_stats__baseball_baseball_team_stats_season .
+
+exs:RelShape_47 a sh:NodeShape ;
+    sh:class kg:cls14499_location_location ;
+    sh:property [ sh:class kg:cls14885_time_time_zone ;
+            sh:maxCount 1 ;
+            sh:path kg:rel47__location_location_time_zones ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel47__location_location_time_zones .
+
+exs:RelShape_48 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14697_film_film_screening_venue ;
+            sh:maxCount 2 ;
+            sh:path kg:rel48__film_film_release_date_s__film_film_regional_release_date_film_regional_debut_v ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel48__film_film_release_date_s__film_film_regional_release_date_film_regional_debut_v .
+
+exs:RelShape_49 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14845_film_film_production_designer ;
+            sh:maxCount 1 ;
+            sh:path kg:rel49__film_film_film_production_design_by ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel49__film_film_film_production_design_by .
+
+exs:RelShape_5 a sh:NodeShape ;
+    sh:class kg:cls14506_people_person ;
+    sh:property [ sh:class kg:cls14724_religion_religion ;
+            sh:maxCount 2 ;
+            sh:path kg:rel5__people_person_religion ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel5__people_person_religion .
+
+exs:RelShape_50 a sh:NodeShape ;
+    sh:class kg:cls14504_base_biblioness_bibs_location ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 1 ;
+            sh:path kg:rel50__base_biblioness_bibs_location_country ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel50__base_biblioness_bibs_location_country .
+
+exs:RelShape_51 a sh:NodeShape ;
+    sh:class kg:cls14588_award_award_category ;
+    sh:property [ sh:class kg:cls14660_award_award_ceremony ;
+            sh:path kg:rel51__award_award_category_winners__award_award_honor_ceremony ] ;
+    sh:targetSubjectsOf kg:rel51__award_award_category_winners__award_award_honor_ceremony .
+
+exs:RelShape_52 a sh:NodeShape ;
+    sh:class kg:cls14504_base_biblioness_bibs_location ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 1 ;
+            sh:path kg:rel52__base_biblioness_bibs_location_state ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel52__base_biblioness_bibs_location_state .
+
+exs:RelShape_53 a sh:NodeShape ;
+    sh:class kg:cls14598_government_politician ;
+    sh:property [ sh:class kg:cls14807_government_government_office_category ;
+            sh:path kg:rel53__government_politician_government_positions_held__government_government_position ] ;
+    sh:targetSubjectsOf kg:rel53__government_politician_government_positions_held__government_government_position .
+
+exs:RelShape_54 a sh:NodeShape ;
+    sh:class kg:cls14506_people_person ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 1 ;
+            sh:path kg:rel54__people_person_place_of_birth ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel54__people_person_place_of_birth .
+
+exs:RelShape_55 a sh:NodeShape ;
+    sh:class kg:cls14706_ice_hockey_hockey_team ;
+    sh:property [ sh:class kg:cls14658_sports_sports_position ;
+            sh:path kg:rel55__ice_hockey_hockey_team_current_roster__sports_sports_team_roster_position ] ;
+    sh:targetSubjectsOf kg:rel55__ice_hockey_hockey_team_current_roster__sports_sports_team_roster_position .
+
+exs:RelShape_56 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14537_film_film ;
+            sh:maxCount 2 ;
+            sh:path kg:rel56__film_film_prequel ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel56__film_film_prequel .
+
+exs:RelShape_57 a sh:NodeShape ;
+    sh:class kg:cls14774_film_film_set_designer ;
+    sh:property [ sh:class kg:cls14537_film_film ;
+            sh:path kg:rel57__film_film_set_designer_film_sets_designed ] ;
+    sh:targetSubjectsOf kg:rel57__film_film_set_designer_film_sets_designed .
+
+exs:RelShape_58 a sh:NodeShape ;
+    sh:class kg:cls14574_military_military_combatant ;
+    sh:property [ sh:class kg:cls14574_military_military_combatant ;
+            sh:path kg:rel58__military_military_combatant_military_conflicts__military_military_combatant_gro ] ;
+    sh:targetSubjectsOf kg:rel58__military_military_combatant_military_conflicts__military_military_combatant_gro .
+
+exs:RelShape_59 a sh:NodeShape ;
+    sh:class kg:cls14533_award_award_winning_work ;
+    sh:property [ sh:class kg:cls14521_award_award_winner ;
+            sh:path kg:rel59__award_award_winning_work_awards_won__award_award_honor_award_winner ] ;
+    sh:targetSubjectsOf kg:rel59__award_award_winning_work_awards_won__award_award_honor_award_winner .
+
+exs:RelShape_6 a sh:NodeShape ;
+    sh:class kg:cls14701_people_cause_of_death ;
+    sh:property [ sh:class kg:cls14524_people_deceased_person ;
+            sh:path kg:rel6__people_cause_of_death_people ] ;
+    sh:targetSubjectsOf kg:rel6__people_cause_of_death_people .
+
+exs:RelShape_60 a sh:NodeShape ;
+    sh:class kg:cls14769_broadcast_content ;
+    sh:property [ sh:class kg:cls14552_broadcast_artist ;
+            sh:path kg:rel60__broadcast_content_artist ] ;
+    sh:targetSubjectsOf kg:rel60__broadcast_content_artist .
+
+exs:RelShape_61 a sh:NodeShape ;
+    sh:class kg:cls14650_soccer_football_player ;
+    sh:property [ sh:class kg:cls14559_sports_sports_team ;
+            sh:path kg:rel61__soccer_football_player_current_team__sports_sports_team_roster_team ] ;
+    sh:targetSubjectsOf kg:rel61__soccer_football_player_current_team__sports_sports_team_roster_team .
+
+exs:RelShape_62 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14497_language_human_language ;
+            sh:path kg:rel62__film_film_language ] ;
+    sh:targetSubjectsOf kg:rel62__film_film_language .
+
+exs:RelShape_63 a sh:NodeShape ;
+    sh:class kg:cls14499_location_location ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:path kg:rel63__location_location_adjoin_s__location_adjoining_relationship_adjoins ] ;
+    sh:targetSubjectsOf kg:rel63__location_location_adjoin_s__location_adjoining_relationship_adjoins .
+
+exs:RelShape_64 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14528_film_producer ;
+            sh:maxCount 3 ;
+            sh:path kg:rel64__film_film_produced_by ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel64__film_film_produced_by .
+
+exs:RelShape_65 a sh:NodeShape ;
+    sh:class kg:cls14636_location_country ;
+    sh:property [ sh:class kg:cls14498_location_administrative_division ;
+            sh:path kg:rel65__location_country_second_level_divisions ] ;
+    sh:targetSubjectsOf kg:rel65__location_country_second_level_divisions .
+
+exs:RelShape_66 a sh:NodeShape ;
+    sh:class kg:cls14640_people_ethnicity ;
+    sh:property [ sh:class kg:cls14497_language_human_language ;
+            sh:path kg:rel66__people_ethnicity_languages_spoken ] ;
+    sh:targetSubjectsOf kg:rel66__people_ethnicity_languages_spoken .
+
+exs:RelShape_67 a sh:NodeShape ;
+    sh:class kg:cls14514_organization_organization ;
+    sh:property [ sh:class kg:cls14514_organization_organization ;
+            sh:path kg:rel67__organization_organization_child__organization_organization_relationship_child ] ;
+    sh:targetSubjectsOf kg:rel67__organization_organization_child__organization_organization_relationship_child .
+
+exs:RelShape_68 a sh:NodeShape ;
+    sh:class kg:cls14538_music_genre ;
+    sh:property [ sh:class kg:cls14510_music_artist ;
+            sh:path kg:rel68__music_genre_artists ] ;
+    sh:targetSubjectsOf kg:rel68__music_genre_artists .
+
+exs:RelShape_69 a sh:NodeShape ;
+    sh:class kg:cls14506_people_person ;
+    sh:property [ sh:class kg:cls14636_location_country ;
+            sh:maxCount 2 ;
+            sh:path kg:rel69__people_person_nationality ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel69__people_person_nationality .
+
+exs:RelShape_7 a sh:NodeShape ;
+    sh:class kg:cls14870_base_marchmadness_ncaa_basketball_tournament ;
+    sh:property [ sh:class kg:cls14835_base_marchmadness_ncaa_basketball_team ;
+            sh:path kg:rel7__base_marchmadness_ncaa_basketball_tournament_seeds__base_marchmadness_ncaa_tour ] ;
+    sh:targetSubjectsOf kg:rel7__base_marchmadness_ncaa_basketball_tournament_seeds__base_marchmadness_ncaa_tour .
+
+exs:RelShape_70 a sh:NodeShape ;
+    sh:class kg:cls14670_sports_professional_sports_team ;
+    sh:property [ sh:class kg:cls14764_sports_sports_league_draft ;
+            sh:path kg:rel70__sports_professional_sports_team_draft_picks__sports_sports_league_draft_pick_dr ] ;
+    sh:targetSubjectsOf kg:rel70__sports_professional_sports_team_draft_picks__sports_sports_league_draft_pick_dr .
+
+exs:RelShape_71 a sh:NodeShape ;
+    sh:class kg:cls14879_base_localfood_seasonal_month ;
+    sh:property [ sh:class kg:cls14879_base_localfood_seasonal_month ;
+            sh:path kg:rel71__base_localfood_seasonal_month_produce_available__base_localfood_produce_availab ] ;
+    sh:targetSubjectsOf kg:rel71__base_localfood_seasonal_month_produce_available__base_localfood_produce_availab .
+
+exs:RelShape_72 a sh:NodeShape ;
+    sh:class kg:cls14514_organization_organization ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 1 ;
+            sh:path kg:rel72__organization_organization_place_founded ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel72__organization_organization_place_founded .
+
+exs:RelShape_73 a sh:NodeShape ;
+    sh:class kg:cls14604_base_schemastaging_organization_extra ;
+    sh:property [ sh:class kg:cls14497_language_human_language ;
+            sh:path kg:rel73__base_schemastaging_organization_extra_phone_number__base_schemastaging_phone_sa ] ;
+    sh:targetSubjectsOf kg:rel73__base_schemastaging_organization_extra_phone_number__base_schemastaging_phone_sa .
+
+exs:RelShape_74 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14636_location_country ;
+            sh:maxCount 3 ;
+            sh:path kg:rel74__film_film_country ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel74__film_film_country .
+
+exs:RelShape_75 a sh:NodeShape ;
+    sh:class kg:cls14660_award_award_ceremony ;
+    sh:property [ sh:class kg:cls14533_award_award_winning_work ;
+            sh:path kg:rel75__award_award_ceremony_awards_presented__award_award_honor_honored_for ] ;
+    sh:targetSubjectsOf kg:rel75__award_award_ceremony_awards_presented__award_award_honor_honored_for .
+
+exs:RelShape_76 a sh:NodeShape ;
+    sh:class kg:cls14525_award_award_nominee ;
+    sh:property [ sh:class kg:cls14535_award_award_nominated_work ;
+            sh:path kg:rel76__award_award_nominee_award_nominations__award_award_nomination_nominated_for ] ;
+    sh:targetSubjectsOf kg:rel76__award_award_nominee_award_nominations__award_award_nomination_nominated_for .
+
+exs:RelShape_77 a sh:NodeShape ;
+    sh:class kg:cls14517_education_educational_institution ;
+    sh:property [ sh:class kg:cls14805_visual_art_color ;
+            sh:path kg:rel77__education_educational_institution_colors ] ;
+    sh:targetSubjectsOf kg:rel77__education_educational_institution_colors .
+
+exs:RelShape_78 a sh:NodeShape ;
+    sh:class kg:cls14553_celebrities_celebrity ;
+    sh:property [ sh:class kg:cls14553_celebrities_celebrity ;
+            sh:path kg:rel78__celebrities_celebrity_celebrity_friends__celebrities_friendship_friend ] ;
+    sh:targetSubjectsOf kg:rel78__celebrities_celebrity_celebrity_friends__celebrities_friendship_friend .
+
+exs:RelShape_79 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14507_film_actor ;
+            sh:path kg:rel79__film_film_dubbing_performances__film_dubbing_performance_actor ] ;
+    sh:targetSubjectsOf kg:rel79__film_film_dubbing_performances__film_dubbing_performance_actor .
+
+exs:RelShape_8 a sh:NodeShape ;
+    sh:class kg:cls14514_organization_organization ;
+    sh:property [ sh:class kg:cls14636_location_country ;
+            sh:maxCount 1 ;
+            sh:path kg:rel8__organization_organization_headquarters__location_mailing_address_country ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel8__organization_organization_headquarters__location_mailing_address_country .
+
+exs:RelShape_80 a sh:NodeShape ;
+    sh:class kg:cls14668_american_football_football_team ;
+    sh:property [ sh:class kg:cls14658_sports_sports_position ;
+            sh:path kg:rel80__american_football_football_team_current_roster__sports_sports_team_roster_posit ] ;
+    sh:targetSubjectsOf kg:rel80__american_football_football_team_current_roster__sports_sports_team_roster_posit .
+
+exs:RelShape_81 a sh:NodeShape ;
+    sh:class kg:cls14588_award_award_category ;
+    sh:property [ sh:class kg:cls14535_award_award_nominated_work ;
+            sh:path kg:rel81__award_award_category_nominees__award_award_nomination_nominated_for ] ;
+    sh:targetSubjectsOf kg:rel81__award_award_category_nominees__award_award_nomination_nominated_for .
+
+exs:RelShape_82 a sh:NodeShape ;
+    sh:class kg:cls14807_government_government_office_category ;
+    sh:property [ sh:class kg:cls14569_government_governmental_jurisdiction ;
+            sh:path kg:rel82__government_government_office_category_officeholders__government_government_posi ] ;
+    sh:targetSubjectsOf kg:rel82__government_government_office_category_officeholders__government_government_posi .
+
+exs:RelShape_83 a sh:NodeShape ;
+    sh:class kg:cls14561_tv_tv_personality ;
+    sh:property [ sh:class kg:cls14614_tv_tv_program ;
+            sh:maxCount 2 ;
+            sh:path kg:rel83__tv_tv_personality_tv_regular_appearances__tv_tv_regular_personal_appearance_pro ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel83__tv_tv_personality_tv_regular_appearances__tv_tv_regular_personal_appearance_pro .
+
+exs:RelShape_84 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14548_film_cinematographer ;
+            sh:maxCount 1 ;
+            sh:path kg:rel84__film_film_cinematography ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel84__film_film_cinematography .
+
+exs:RelShape_85 a sh:NodeShape ;
+    sh:class kg:cls14662_time_event ;
+    sh:property [ sh:class kg:cls14757_time_recurring_event ;
+            sh:maxCount 1 ;
+            sh:path kg:rel85__time_event_instance_of_recurring_event ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel85__time_event_instance_of_recurring_event .
+
+exs:RelShape_86 a sh:NodeShape ;
+    sh:class kg:cls14550_tv_tv_writer ;
+    sh:property [ sh:class kg:cls14614_tv_tv_program ;
+            sh:maxCount 3 ;
+            sh:path kg:rel86__tv_tv_writer_tv_programs__tv_tv_program_writer_relationship_tv_program ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel86__tv_tv_writer_tv_programs__tv_tv_program_writer_relationship_tv_program .
+
+exs:RelShape_87 a sh:NodeShape ;
+    sh:class kg:cls14652_sports_pro_athlete ;
+    sh:property [ sh:class kg:cls14559_sports_sports_team ;
+            sh:path kg:rel87__sports_pro_athlete_teams__sports_sports_team_roster_team ] ;
+    sh:targetSubjectsOf kg:rel87__sports_pro_athlete_teams__sports_sports_team_roster_team .
+
+exs:RelShape_88 a sh:NodeShape ;
+    sh:class kg:cls14553_celebrities_celebrity ;
+    sh:property [ sh:class kg:cls14553_celebrities_celebrity ;
+            sh:maxCount 3 ;
+            sh:path kg:rel88__celebrities_celebrity_sexual_relationships__celebrities_romantic_relationship_c ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel88__celebrities_celebrity_sexual_relationships__celebrities_romantic_relationship_c .
+
+exs:RelShape_89 a sh:NodeShape ;
+    sh:class kg:cls14525_award_award_nominee ;
+    sh:property [ sh:class kg:cls14525_award_award_nominee ;
+            sh:path kg:rel89__award_award_nominee_award_nominations__award_award_nomination_award_nominee ] ;
+    sh:targetSubjectsOf kg:rel89__award_award_nominee_award_nominations__award_award_nomination_award_nominee .
+
+exs:RelShape_9 a sh:NodeShape ;
+    sh:class kg:cls14521_award_award_winner ;
+    sh:property [ sh:class kg:cls14521_award_award_winner ;
+            sh:path kg:rel9__award_award_winner_awards_won__award_award_honor_award_winner ] ;
+    sh:targetSubjectsOf kg:rel9__award_award_winner_awards_won__award_award_honor_award_winner .
+
+exs:RelShape_90 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14664_film_film_costumer_designer ;
+            sh:maxCount 1 ;
+            sh:path kg:rel90__film_film_costume_design_by ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel90__film_film_costume_design_by .
+
+exs:RelShape_91 a sh:NodeShape ;
+    sh:class kg:cls14554_base_popstra_celebrity ;
+    sh:property [ sh:class kg:cls14554_base_popstra_celebrity ;
+            sh:path kg:rel91__base_popstra_celebrity_dated__base_popstra_dated_participant ] ;
+    sh:targetSubjectsOf kg:rel91__base_popstra_celebrity_dated__base_popstra_dated_participant .
+
+exs:RelShape_92 a sh:NodeShape ;
+    sh:class kg:cls14631_organization_organization_member ;
+    sh:property [ sh:class kg:cls14582_organization_membership_organization ;
+            sh:path kg:rel92__organization_organization_member_member_of__organization_organization_membershi ] ;
+    sh:targetSubjectsOf kg:rel92__organization_organization_member_member_of__organization_organization_membershi .
+
+exs:RelShape_93 a sh:NodeShape ;
+    sh:class kg:cls14506_people_person ;
+    sh:property [ sh:class kg:cls14515_business_employer ;
+            sh:maxCount 3 ;
+            sh:path kg:rel93__people_person_employment_history__business_employment_tenure_company ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel93__people_person_employment_history__business_employment_tenure_company .
+
+exs:RelShape_94 a sh:NodeShape ;
+    sh:class kg:cls14580_location_hud_county_place ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 1 ;
+            sh:path kg:rel94__location_hud_county_place_place ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel94__location_hud_county_place_place .
+
+exs:RelShape_95 a sh:NodeShape ;
+    sh:class kg:cls14524_people_deceased_person ;
+    sh:property [ sh:class kg:cls14499_location_location ;
+            sh:maxCount 1 ;
+            sh:path kg:rel95__people_deceased_person_place_of_death ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel95__people_deceased_person_place_of_death .
+
+exs:RelShape_96 a sh:NodeShape ;
+    sh:class kg:cls14827_olympics_olympic_sport ;
+    sh:property [ sh:class kg:cls14635_olympics_olympic_participating_country ;
+            sh:path kg:rel96__olympics_olympic_sport_athletes__olympics_olympic_athlete_affiliation_country ] ;
+    sh:targetSubjectsOf kg:rel96__olympics_olympic_sport_athletes__olympics_olympic_athlete_affiliation_country .
+
+exs:RelShape_97 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14522_film_person_or_entity_appearing_in_film ;
+            sh:path kg:rel97__film_film_personal_appearances__film_personal_film_appearance_person ] ;
+    sh:targetSubjectsOf kg:rel97__film_film_personal_appearances__film_personal_film_appearance_person .
+
+exs:RelShape_98 a sh:NodeShape ;
+    sh:class kg:cls14537_film_film ;
+    sh:property [ sh:class kg:cls14647_film_film_job ;
+            sh:path kg:rel98__film_film_other_crew__film_film_crew_gig_film_crew_role ] ;
+    sh:targetSubjectsOf kg:rel98__film_film_other_crew__film_film_crew_gig_film_crew_role .
+
+exs:RelShape_99 a sh:NodeShape ;
+    sh:class kg:cls14524_people_deceased_person ;
+    sh:property [ sh:class kg:cls14573_people_place_of_interment ;
+            sh:maxCount 2 ;
+            sh:path kg:rel99__people_deceased_person_place_of_burial ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel99__people_deceased_person_place_of_burial .
+

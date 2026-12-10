@@ -1,0 +1,281 @@
+@prefix exs: <http://example.org/shapes/> .
+@prefix kg: <http://example.org/kg/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+exs:RelShape_0 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19244_http___schema_org_Organization ;
+            sh:maxCount 2 ;
+            sh:path kg:rel0_http___schema_org_affiliation ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel0_http___schema_org_affiliation .
+
+exs:RelShape_1 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19383_http___schema_org_CreativeWork ;
+            sh:maxCount 2 ;
+            sh:path kg:rel1_http___schema_org_license ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel1_http___schema_org_license .
+
+exs:RelShape_10 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls18993_http___schema_org_Country ;
+            sh:maxCount 2 ;
+            sh:path kg:rel10_http___schema_org_nationality ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel10_http___schema_org_nationality .
+
+exs:RelShape_11 a sh:NodeShape ;
+    sh:class kg:cls19061_http___schema_org_Place ;
+    sh:property [ sh:class kg:cls19061_http___schema_org_Place ;
+            sh:path kg:rel11_http___schema_org_containsPlace ] ;
+    sh:targetSubjectsOf kg:rel11_http___schema_org_containsPlace .
+
+exs:RelShape_12 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19383_http___schema_org_CreativeWork ;
+            sh:maxCount 1 ;
+            sh:path kg:rel12_http___schema_org_exampleOfWork ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel12_http___schema_org_exampleOfWork .
+
+exs:RelShape_13 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19785_http___schema_org_Person ;
+            sh:maxCount 3 ;
+            sh:path kg:rel13_http___schema_org_editor ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel13_http___schema_org_editor .
+
+exs:RelShape_14 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19785_http___schema_org_Person ;
+            sh:path kg:rel14_http___schema_org_children ] ;
+    sh:targetSubjectsOf kg:rel14_http___schema_org_children .
+
+exs:RelShape_15 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19383_http___schema_org_CreativeWork ;
+            sh:path kg:rel15_http___schema_org_hasPart ] ;
+    sh:targetSubjectsOf kg:rel15_http___schema_org_hasPart .
+
+exs:RelShape_16 a sh:NodeShape ;
+    sh:class kg:cls19372_http___schema_org_AnatomicalStructure ;
+    sh:property [ sh:class kg:cls19372_http___schema_org_AnatomicalStructure ;
+            sh:path kg:rel16_http___schema_org_connectedTo ] ;
+    sh:targetSubjectsOf kg:rel16_http___schema_org_connectedTo .
+
+exs:RelShape_17 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19383_http___schema_org_CreativeWork ;
+            sh:path kg:rel17_http___schema_org_citation ] ;
+    sh:targetSubjectsOf kg:rel17_http___schema_org_citation .
+
+exs:RelShape_18 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19111_http___schema_org_Occupation ;
+            sh:path kg:rel18_http___schema_org_hasOccupation ] ;
+    sh:targetSubjectsOf kg:rel18_http___schema_org_hasOccupation .
+
+exs:RelShape_19 a sh:NodeShape ;
+    sh:class kg:cls19244_http___schema_org_Organization ;
+    sh:property [ sh:class kg:cls19785_http___schema_org_Person ;
+            sh:maxCount 3 ;
+            sh:path kg:rel19_http___schema_org_founder ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel19_http___schema_org_founder .
+
+exs:RelShape_2 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19061_http___schema_org_Place ;
+            sh:maxCount 1 ;
+            sh:path kg:rel2_http___schema_org_contentLocation ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel2_http___schema_org_contentLocation .
+
+exs:RelShape_20 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19061_http___schema_org_Place ;
+            sh:maxCount 1 ;
+            sh:path kg:rel20_http___schema_org_deathPlace ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel20_http___schema_org_deathPlace .
+
+exs:RelShape_21 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19094_http___schema_org_Product ;
+            sh:maxCount 2 ;
+            sh:path kg:rel21_http___schema_org_owns ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel21_http___schema_org_owns .
+
+exs:RelShape_22 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19244_http___schema_org_Organization ;
+            sh:maxCount 2 ;
+            sh:path kg:rel22_http___schema_org_alumniOf ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel22_http___schema_org_alumniOf .
+
+exs:RelShape_23 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19785_http___schema_org_Person ;
+            sh:maxCount 4 ;
+            sh:path kg:rel23_http___schema_org_character ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel23_http___schema_org_character .
+
+exs:RelShape_24 a sh:NodeShape ;
+    sh:class kg:cls19771_http___schema_org_MusicAlbum ;
+    sh:property [ sh:class kg:cls19301_http___schema_org_MusicGroup ;
+            sh:maxCount 1 ;
+            sh:path kg:rel24_http___schema_org_byArtist ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel24_http___schema_org_byArtist .
+
+exs:RelShape_25 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19061_http___schema_org_Place ;
+            sh:maxCount 1 ;
+            sh:path kg:rel25_http___schema_org_homeLocation ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel25_http___schema_org_homeLocation .
+
+exs:RelShape_26 a sh:NodeShape ;
+    sh:class kg:cls19346_http___bioschemas_org_Taxon ;
+    sh:property [ sh:class kg:cls19346_http___bioschemas_org_Taxon ;
+            sh:maxCount 1 ;
+            sh:path kg:rel26_http___bioschemas_org_parentTaxon ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel26_http___bioschemas_org_parentTaxon .
+
+exs:RelShape_27 a sh:NodeShape ;
+    sh:class kg:cls19561_http___bioschemas_org_BioChemEntity ;
+    sh:property [ sh:class kg:cls19561_http___bioschemas_org_BioChemEntity ;
+            sh:path kg:rel27_http___bioschemas_org_bioChemInteraction ] ;
+    sh:targetSubjectsOf kg:rel27_http___bioschemas_org_bioChemInteraction .
+
+exs:RelShape_28 a sh:NodeShape ;
+    sh:class kg:cls19538_http___schema_org_SoftwareApplication ;
+    sh:property [ sh:class kg:cls19538_http___schema_org_SoftwareApplication ;
+            sh:maxCount 2 ;
+            sh:path kg:rel28_http___schema_org_operatingSystem ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel28_http___schema_org_operatingSystem .
+
+exs:RelShape_29 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19383_http___schema_org_CreativeWork ;
+            sh:path kg:rel29_http___schema_org_workExample ] ;
+    sh:targetSubjectsOf kg:rel29_http___schema_org_workExample .
+
+exs:RelShape_3 a sh:NodeShape ;
+    sh:class kg:cls19244_http___schema_org_Organization ;
+    sh:property [ sh:class kg:cls19061_http___schema_org_Place ;
+            sh:maxCount 1 ;
+            sh:path kg:rel3_http___schema_org_foundingLocation ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel3_http___schema_org_foundingLocation .
+
+exs:RelShape_30 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19061_http___schema_org_Place ;
+            sh:maxCount 1 ;
+            sh:path kg:rel30_http___schema_org_birthPlace ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel30_http___schema_org_birthPlace .
+
+exs:RelShape_31 a sh:NodeShape ;
+    sh:class kg:cls19824_http___schema_org_Book ;
+    sh:property [ sh:class kg:cls19785_http___schema_org_Person ;
+            sh:maxCount 1 ;
+            sh:path kg:rel31_http___schema_org_illustrator ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel31_http___schema_org_illustrator .
+
+exs:RelShape_32 a sh:NodeShape ;
+    sh:class kg:cls19244_http___schema_org_Organization ;
+    sh:property [ sh:class kg:cls19244_http___schema_org_Organization ;
+            sh:path kg:rel32_http___schema_org_subOrganization ] ;
+    sh:targetSubjectsOf kg:rel32_http___schema_org_subOrganization .
+
+exs:RelShape_33 a sh:NodeShape ;
+    sh:class kg:cls19268_http___schema_org_Episode ;
+    sh:property [ sh:class kg:cls19440_http___schema_org_CreativeWorkSeason ;
+            sh:maxCount 1 ;
+            sh:path kg:rel33_http___schema_org_partOfSeason ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel33_http___schema_org_partOfSeason .
+
+exs:RelShape_34 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19430_http___schema_org_Language ;
+            sh:maxCount 1 ;
+            sh:path kg:rel34_http___schema_org_inLanguage ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel34_http___schema_org_inLanguage .
+
+exs:RelShape_35 a sh:NodeShape ;
+    sh:class kg:cls20161_http___schema_org_MedicalCondition ;
+    sh:property [ sh:class kg:cls19326_http___schema_org_MedicalSignOrSymptom ;
+            sh:path kg:rel35_http___schema_org_signOrSymptom ] ;
+    sh:targetSubjectsOf kg:rel35_http___schema_org_signOrSymptom .
+
+exs:RelShape_36 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19061_http___schema_org_Place ;
+            sh:maxCount 1 ;
+            sh:path kg:rel36_http___schema_org_locationCreated ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel36_http___schema_org_locationCreated .
+
+exs:RelShape_4 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19785_http___schema_org_Person ;
+            sh:maxCount 2 ;
+            sh:path kg:rel4_http___schema_org_parent ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel4_http___schema_org_parent .
+
+exs:RelShape_5 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19785_http___schema_org_Person ;
+            sh:maxCount 1 ;
+            sh:path kg:rel5_http___schema_org_spouse ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel5_http___schema_org_spouse .
+
+exs:RelShape_6 a sh:NodeShape ;
+    sh:class kg:cls19428_http___schema_org_MedicalEntity ;
+    sh:property [ sh:class kg:cls19887_http___schema_org_MedicalSpecialty ;
+            sh:maxCount 2 ;
+            sh:path kg:rel6_http___schema_org_relevantSpecialty ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel6_http___schema_org_relevantSpecialty .
+
+exs:RelShape_7 a sh:NodeShape ;
+    sh:class kg:cls19785_http___schema_org_Person ;
+    sh:property [ sh:class kg:cls19785_http___schema_org_Person ;
+            sh:maxCount 1 ;
+            sh:path kg:rel7_http___schema_org_worksFor ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel7_http___schema_org_worksFor .
+
+exs:RelShape_8 a sh:NodeShape ;
+    sh:class kg:cls20062_http___bioschemas_org_Gene ;
+    sh:property [ sh:class kg:cls19561_http___bioschemas_org_BioChemEntity ;
+            sh:maxCount 1 ;
+            sh:path kg:rel8_http___bioschemas_org_encodesBioChemEntity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel8_http___bioschemas_org_encodesBioChemEntity .
+
+exs:RelShape_9 a sh:NodeShape ;
+    sh:class kg:cls19383_http___schema_org_CreativeWork ;
+    sh:property [ sh:class kg:cls19383_http___schema_org_CreativeWork ;
+            sh:maxCount 1 ;
+            sh:path kg:rel9_http___schema_org_isBasedOn ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel9_http___schema_org_isBasedOn .
+

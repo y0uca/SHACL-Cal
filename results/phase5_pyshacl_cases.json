@@ -1,0 +1,530 @@
+{
+  "pyshacl": {
+    "Yago14k": {
+      "num_shape_triples": 278,
+      "ttl_path": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\eswc2027-shacl-kge\\results\\shapes\\yago14k_shapes.ttl",
+      "num_checked_predictions": 300,
+      "vanilla": {
+        "conforms_all": 0.0,
+        "violations": 7.0,
+        "warnings": 166.0,
+        "violation_rate": 0.023333333333333334,
+        "conformance_rate": 0.9766666666666667
+      },
+      "shacl_cal": {
+        "conforms_all": 1.0,
+        "violations": 0.0,
+        "warnings": 88.0,
+        "violation_rate": 0.0,
+        "conformance_rate": 1.0
+      }
+    },
+    "FB15k187": {
+      "num_shape_triples": 1270,
+      "ttl_path": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\eswc2027-shacl-kge\\results\\shapes\\fb15k187_shapes.ttl",
+      "num_checked_predictions": 300,
+      "vanilla": {
+        "conforms_all": 0.0,
+        "violations": 8.0,
+        "warnings": 23.0,
+        "violation_rate": 0.02666666666666667,
+        "conformance_rate": 0.9733333333333334
+      },
+      "shacl_cal": {
+        "conforms_all": 1.0,
+        "violations": 0.0,
+        "warnings": 14.0,
+        "violation_rate": 0.0,
+        "conformance_rate": 1.0
+      }
+    },
+    "NELL-995+": {
+      "num_shape_triples": 1350,
+      "ttl_path": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\eswc2027-shacl-kge\\results\\shapes\\nell-995+_shapes.ttl",
+      "num_checked_predictions": 300,
+      "vanilla": {
+        "conforms_all": 1.0,
+        "violations": 0.0,
+        "warnings": 90.0,
+        "violation_rate": 0.0,
+        "conformance_rate": 1.0
+      },
+      "shacl_cal": {
+        "conforms_all": 1.0,
+        "violations": 0.0,
+        "warnings": 5.0,
+        "violation_rate": 0.0,
+        "conformance_rate": 1.0
+      }
+    },
+    "DBpedia77k": {
+      "num_shape_triples": 1166,
+      "ttl_path": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\eswc2027-shacl-kge\\results\\shapes\\dbpedia77k_shapes.ttl",
+      "num_checked_predictions": 300,
+      "vanilla": {
+        "conforms_all": 1.0,
+        "violations": 0.0,
+        "warnings": 171.0,
+        "violation_rate": 0.0,
+        "conformance_rate": 1.0
+      },
+      "shacl_cal": {
+        "conforms_all": 1.0,
+        "violations": 0.0,
+        "warnings": 88.0,
+        "violation_rate": 0.0,
+        "conformance_rate": 1.0
+      }
+    }
+  },
+  "reliability_bins": {
+    "FB15k187": {
+      "Vanilla": {
+        "confs": [
+          0.018941635988458178,
+          0.15182343777325602,
+          0.2523073669078299,
+          0.35088380062999436,
+          0.45044465250972077,
+          0.5480654176829626,
+          0.6491480585406808,
+          0.7406989464525543,
+          0.8355441383826427,
+          0.9646707361394709
+        ],
+        "accs": [
+          0.08894056096497602,
+          0.5748938750758035,
+          0.62426614481409,
+          0.6599664991624791,
+          0.7110817941952506,
+          0.7703016241299304,
+          0.6485294117647059,
+          0.5433526011560693,
+          0.7272727272727273,
+          0.8363636363636363
+        ],
+        "fracs": [
+          0.28670833333333334,
+          0.06870833333333333,
+          0.08516666666666667,
+          0.0995,
+          0.12633333333333333,
+          0.12570833333333334,
+          0.11333333333333333,
+          0.07208333333333333,
+          0.017875,
+          0.004583333333333333
+        ]
+      },
+      "Platt": {
+        "confs": [
+          0.06591711002967929,
+          0.13599440313697575,
+          0.2506657671301386,
+          0.35485130452431773,
+          0.4542180830569055,
+          0.5532979817859462,
+          0.6531413760969378,
+          0.7476897677801709,
+          0.8276579723021946,
+          0.9575236066423282
+        ],
+        "accs": [
+          0.0064672594987873885,
+          0.05776892430278884,
+          0.3548795944233207,
+          0.5459715639810426,
+          0.5892018779342723,
+          0.6518032786885246,
+          0.7212857702861623,
+          0.6608560914197172,
+          0.6338134950720242,
+          0.8484848484848485
+        ],
+        "fracs": [
+          0.154625,
+          0.08366666666666667,
+          0.032875,
+          0.043958333333333335,
+          0.071,
+          0.12708333333333333,
+          0.21258333333333335,
+          0.215125,
+          0.05495833333333333,
+          0.004125
+        ]
+      },
+      "HardFilter": {
+        "confs": [
+          0.0009478862230981043,
+          0.15521119884117876,
+          0.2568940846735694,
+          0.3567212410311528,
+          0.45458492205379913,
+          0.5534857762276485,
+          0.6531743766031262,
+          0.7475490444143054,
+          0.8275506562707267,
+          0.9580104411864767
+        ],
+        "accs": [
+          0.005835629761711785,
+          0.48535564853556484,
+          0.5622489959839357,
+          0.6240520043336945,
+          0.6236024844720497,
+          0.6653225806451613,
+          0.7261951797708416,
+          0.6674491392801252,
+          0.6367098248286367,
+          0.8571428571428571
+        ],
+        "fracs": [
+          0.25704166666666667,
+          0.009958333333333333,
+          0.02075,
+          0.03845833333333333,
+          0.06708333333333333,
+          0.124,
+          0.21091666666666667,
+          0.213,
+          0.05470833333333333,
+          0.004083333333333333
+        ]
+      },
+      "SHACL-Cal": {
+        "confs": [
+          0.014576842971353157,
+          0.1453968808054924,
+          0.2505037079791765,
+          0.35453452566671656,
+          0.45862500360875247,
+          0.5600908876620895,
+          0.6512234186677723,
+          0.7414691082717199,
+          0.8371083643681991,
+          0.9286989652749263
+        ],
+        "accs": [
+          0.0006974716652136007,
+          0.043795620437956206,
+          0.18018018018018017,
+          0.3668639053254438,
+          0.5587892898719441,
+          0.6513731825525041,
+          0.6919350242234255,
+          0.678984771573604,
+          0.7275383491599707,
+          0.7757575757575758
+        ],
+        "fracs": [
+          0.23895833333333333,
+          0.011416666666666667,
+          0.00925,
+          0.014083333333333333,
+          0.035791666666666666,
+          0.12895833333333334,
+          0.29241666666666666,
+          0.20520833333333333,
+          0.057041666666666664,
+          0.006875
+        ]
+      }
+    },
+    "NELL-995+": {
+      "Vanilla": {
+        "confs": [
+          0.014471486080875616,
+          0.1479627736693474,
+          0.2459056893357238,
+          0.3474714905498891,
+          0.44607114909830414,
+          0.5471001911628213,
+          0.6519690842195681,
+          0.7499631830090471,
+          0.8513731448875145,
+          0.9157384775452695
+        ],
+        "accs": [
+          0.35990590695243074,
+          0.6450989859971028,
+          0.8077360637087599,
+          0.7942583732057417,
+          0.7776484284051223,
+          0.7576601671309192,
+          0.7197452229299363,
+          0.6837606837606838,
+          0.8531684698608965,
+          0.7457627118644068
+        ],
+        "fracs": [
+          0.6376666666666667,
+          0.08629166666666667,
+          0.07325,
+          0.05225,
+          0.035791666666666666,
+          0.029916666666666668,
+          0.026166666666666668,
+          0.02925,
+          0.026958333333333334,
+          0.002458333333333333
+        ]
+      },
+      "Platt": {
+        "confs": [
+          0.09001454174518585,
+          0.1711797920714791,
+          0.24726016902820125,
+          0.3493500423819395,
+          0.450432517357894,
+          0.5540342133470446,
+          0.6459607716749983,
+          0.7454580588011331,
+          0.8077737443915037,
+          null
+        ],
+        "accs": [
+          0.8,
+          0.605052766229613,
+          0.4108003857280617,
+          0.08641975308641975,
+          0.3163163163163163,
+          0.5578947368421052,
+          0.7897076023391812,
+          0.75032794053345,
+          0.822429906542056,
+          null
+        ],
+        "fracs": [
+          0.003125,
+          0.13029166666666667,
+          0.17283333333333334,
+          0.1485,
+          0.124875,
+          0.1425,
+          0.178125,
+          0.09529166666666666,
+          0.004458333333333333,
+          0.0
+        ]
+      },
+      "HardFilter": {
+        "confs": [
+          0.000601881882017195,
+          0.17806319020989023,
+          0.22736994518199302,
+          0.35743428489618134,
+          0.4578627664539907,
+          0.5571350872184441,
+          0.6467703107692196,
+          0.745650543001804,
+          0.8079071164131164,
+          null
+        ],
+        "accs": [
+          0.024973544973544974,
+          0.9638055842812823,
+          0.8927599346761024,
+          0.5333333333333333,
+          0.6786786786786787,
+          0.7579617834394905,
+          0.8376753507014028,
+          0.7566137566137566,
+          0.8380952380952381,
+          null
+        ],
+        "fracs": [
+          0.39375,
+          0.08058333333333334,
+          0.07654166666666666,
+          0.02375,
+          0.0555,
+          0.10466666666666667,
+          0.16633333333333333,
+          0.0945,
+          0.004375,
+          0.0
+        ]
+      },
+      "SHACL-Cal": {
+        "confs": [
+          0.017357857563803376,
+          0.14899710170272898,
+          0.2487603640276541,
+          0.3578108084903044,
+          0.4457924674959883,
+          0.5522237345117588,
+          0.6642231973765911,
+          0.7498995038060126,
+          0.8415258228638328,
+          0.9446622689097401
+        ],
+        "accs": [
+          0.10968921389396709,
+          0.40823327615780447,
+          0.39829302987197723,
+          0.6023529411764705,
+          0.42063492063492064,
+          0.6578715919085312,
+          0.6580459770114943,
+          0.7617360496014172,
+          0.8316831683168316,
+          0.9586681974741676
+        ],
+        "fracs": [
+          0.36466666666666664,
+          0.04858333333333333,
+          0.029291666666666667,
+          0.035416666666666666,
+          0.042,
+          0.047375,
+          0.058,
+          0.141125,
+          0.088375,
+          0.14516666666666667
+        ]
+      }
+    }
+  },
+  "case_studies": [
+    {
+      "dataset": "NELL-995+",
+      "head": "concept:person:lee_r__raymond",
+      "relation": "concept:personleadsorganization",
+      "true_tail": "concept:petroleumrefiningcompany:exxon_mobil_corp_",
+      "expected_range": [
+        "concept:organization"
+      ],
+      "vanilla_rank": 14,
+      "shacl_rank": 1,
+      "vanilla_sem10": 0.0,
+      "shacl_sem10": 0.9000000357627869,
+      "vanilla_top3": [
+        "concept:retailstore:exxon_mobil",
+        "concept:year:n1946",
+        "concept:date:n1944"
+      ],
+      "shacl_top3": [
+        "concept:petroleumrefiningcompany:exxon_mobil_corp_",
+        "concept:retailstore:exxon_mobil",
+        "concept:company:forrester_research"
+      ]
+    },
+    {
+      "dataset": "NELL-995+",
+      "head": "concept:journalist:ben_smith",
+      "relation": "concept:worksfor",
+      "true_tail": "concept:newspaper:politico",
+      "expected_range": [
+        "concept:organization"
+      ],
+      "vanilla_rank": 121,
+      "shacl_rank": 1,
+      "vanilla_sem10": 0.0,
+      "shacl_sem10": 1.0,
+      "vanilla_top3": [
+        "concept:food:eggs",
+        "concept:mammal:tigers",
+        "concept:beverage:nectar"
+      ],
+      "shacl_top3": [
+        "concept:newspaper:politico",
+        "concept:bank:axis_bank_ltd",
+        "concept:bank:lic"
+      ]
+    },
+    {
+      "dataset": "NELL-995+",
+      "head": "concept:journalist:joe_strauss",
+      "relation": "concept:worksfor",
+      "true_tail": "concept:newspaper:st__louis_post_dispatch",
+      "expected_range": [
+        "concept:organization"
+      ],
+      "vanilla_rank": 23,
+      "shacl_rank": 1,
+      "vanilla_sem10": 0.0,
+      "shacl_sem10": 1.0,
+      "vanilla_top3": [
+        "concept:date:n1996",
+        "concept:date:n1972",
+        "concept:dateliteral:n1987"
+      ],
+      "shacl_top3": [
+        "concept:newspaper:st__louis_post_dispatch",
+        "concept:governmentorganization:u_s__house",
+        "concept:televisionstation:kbjr_tv"
+      ]
+    },
+    {
+      "dataset": "DBpedia77k",
+      "head": "<http://dbpedia.org/resource/Paul_Farmer>",
+      "relation": "<http://dbpedia.org/ontology/almaMater>",
+      "true_tail": "<http://dbpedia.org/resource/Harvard_University>",
+      "expected_range": [
+        "<http://dbpedia.org/ontology/EducationalInstitution>"
+      ],
+      "vanilla_rank": 55,
+      "shacl_rank": 1,
+      "vanilla_sem10": 0.20000000298023224,
+      "shacl_sem10": 1.0,
+      "vanilla_top3": [
+        "<http://dbpedia.org/resource/Seattle>",
+        "<http://dbpedia.org/resource/Atlanta_Thrashers>",
+        "<http://dbpedia.org/resource/Washington_(state)>"
+      ],
+      "shacl_top3": [
+        "<http://dbpedia.org/resource/Harvard_University>",
+        "<http://dbpedia.org/resource/Ludwig_Maximilian_University_of_Munich>",
+        "<http://dbpedia.org/resource/Columbia_University>"
+      ]
+    },
+    {
+      "dataset": "DBpedia77k",
+      "head": "<http://dbpedia.org/resource/Masayoshi_Ito>",
+      "relation": "<http://dbpedia.org/ontology/almaMater>",
+      "true_tail": "<http://dbpedia.org/resource/University_of_Tokyo>",
+      "expected_range": [
+        "<http://dbpedia.org/ontology/EducationalInstitution>"
+      ],
+      "vanilla_rank": 256,
+      "shacl_rank": 1,
+      "vanilla_sem10": 0.10000000149011612,
+      "shacl_sem10": 1.0,
+      "vanilla_top3": [
+        "<http://dbpedia.org/resource/Turkey>",
+        "<http://dbpedia.org/resource/Howard_H._Aiken>",
+        "<http://dbpedia.org/resource/Eric_H._Davidson>"
+      ],
+      "shacl_top3": [
+        "<http://dbpedia.org/resource/University_of_Tokyo>",
+        "<http://dbpedia.org/resource/Harvard_University>",
+        "<http://dbpedia.org/resource/University_of_Minnesota>"
+      ]
+    },
+    {
+      "dataset": "DBpedia77k",
+      "head": "<http://dbpedia.org/resource/Prescott_F._Hall>",
+      "relation": "<http://dbpedia.org/ontology/almaMater>",
+      "true_tail": "<http://dbpedia.org/resource/Harvard_University>",
+      "expected_range": [
+        "<http://dbpedia.org/ontology/EducationalInstitution>"
+      ],
+      "vanilla_rank": 819,
+      "shacl_rank": 1,
+      "vanilla_sem10": 0.0,
+      "shacl_sem10": 1.0,
+      "vanilla_top3": [
+        "<http://dbpedia.org/resource/Michael_Sorrell>",
+        "<http://dbpedia.org/resource/Sinan_\u00c7etin>",
+        "<http://dbpedia.org/resource/Mikhail_Fedoruk>"
+      ],
+      "shacl_top3": [
+        "<http://dbpedia.org/resource/Harvard_University>",
+        "<http://dbpedia.org/resource/Princeton_University>",
+        "<http://dbpedia.org/resource/University_of_Nebraska_at_Kearney>"
+      ]
+    }
+  ]
+}

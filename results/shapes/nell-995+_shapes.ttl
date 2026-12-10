@@ -1,0 +1,1360 @@
+@prefix exs: <http://example.org/shapes/> .
+@prefix kg: <http://example.org/kg/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+exs:RelShape_0 a sh:NodeShape ;
+    sh:class kg:cls110_concept_sportsteam ;
+    sh:property [ sh:class kg:cls136_concept_sport ;
+            sh:maxCount 1 ;
+            sh:path kg:rel0_concept_teamplayssport ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel0_concept_teamplayssport .
+
+exs:RelShape_1 a sh:NodeShape ;
+    sh:class kg:cls103_concept_coach ;
+    sh:property [ sh:class kg:cls110_concept_sportsteam ;
+            sh:maxCount 1 ;
+            sh:path kg:rel1_concept_coachesteam ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel1_concept_coachesteam .
+
+exs:RelShape_10 a sh:NodeShape ;
+    sh:class kg:cls213_concept_stateorprovince ;
+    sh:property [ sh:class kg:cls213_concept_stateorprovince ;
+            sh:path kg:rel10_concept_stateorprovinceisborderedbystateorprovince ] ;
+    sh:targetSubjectsOf kg:rel10_concept_stateorprovinceisborderedbystateorprovince .
+
+exs:RelShape_100 a sh:NodeShape ;
+    sh:class kg:cls134_concept_city ;
+    sh:property [ sh:class kg:cls92_concept_geopoliticallocation ;
+            sh:maxCount 2 ;
+            sh:path kg:rel100_concept_citylocatedingeopoliticallocation ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel100_concept_citylocatedingeopoliticallocation .
+
+exs:RelShape_101 a sh:NodeShape ;
+    sh:class kg:cls110_concept_sportsteam ;
+    sh:property [ sh:class kg:cls34_concept_awardtrophytournament ;
+            sh:path kg:rel101_concept_teamwontrophy ] ;
+    sh:targetSubjectsOf kg:rel101_concept_teamwontrophy .
+
+exs:RelShape_102 a sh:NodeShape ;
+    sh:class kg:cls106_concept_organization ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:maxCount 1 ;
+            sh:path kg:rel102_concept_organizationheadquarteredincountry ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel102_concept_organizationheadquarteredincountry .
+
+exs:RelShape_103 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls92_concept_geopoliticallocation ;
+            sh:path kg:rel103_concept_personhasresidenceingeopoliticallocation ] ;
+    sh:targetSubjectsOf kg:rel103_concept_personhasresidenceingeopoliticallocation .
+
+exs:RelShape_104 a sh:NodeShape ;
+    sh:class kg:cls161_concept_bakedgood ;
+    sh:property [ sh:class kg:cls227_concept_beverage ;
+            sh:path kg:rel104_concept_bakedgoodservedwithbeverage ] ;
+    sh:targetSubjectsOf kg:rel104_concept_bakedgoodservedwithbeverage .
+
+exs:RelShape_105 a sh:NodeShape ;
+    sh:class kg:cls136_concept_sport ;
+    sh:property [ sh:class kg:cls64_concept_stadiumoreventvenue ;
+            sh:path kg:rel105_concept_sportusesstadium ] ;
+    sh:targetSubjectsOf kg:rel105_concept_sportusesstadium .
+
+exs:RelShape_106 a sh:NodeShape ;
+    sh:class kg:cls45_concept_athlete ;
+    sh:property [ sh:class kg:cls262_concept_bodypart ;
+            sh:path kg:rel106_concept_athleteinjuredhisbodypart ] ;
+    sh:targetSubjectsOf kg:rel106_concept_athleteinjuredhisbodypart .
+
+exs:RelShape_107 a sh:NodeShape ;
+    sh:class kg:cls199_concept_agriculturalproduct ;
+    sh:property [ sh:class kg:cls49_concept_chemical ;
+            sh:path kg:rel107_concept_agriculturalproductcontainchemical ] ;
+    sh:targetSubjectsOf kg:rel107_concept_agriculturalproductcontainchemical .
+
+exs:RelShape_108 a sh:NodeShape ;
+    sh:class kg:cls76_concept_female ;
+    sh:property [ sh:class kg:cls232_concept_person ;
+            sh:path kg:rel108_concept_motherofperson ] ;
+    sh:targetSubjectsOf kg:rel108_concept_motherofperson .
+
+exs:RelShape_109 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel109_concept_istallerthan ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel109_concept_istallerthan .
+
+exs:RelShape_11 a sh:NodeShape ;
+    sh:class kg:cls90_concept_food ;
+    sh:property [ sh:class kg:cls208_concept_disease ;
+            sh:path kg:rel11_concept_foodcancausedisease ] ;
+    sh:targetSubjectsOf kg:rel11_concept_foodcancausedisease .
+
+exs:RelShape_110 a sh:NodeShape ;
+    sh:class kg:cls263_concept_sportsgame ;
+    sh:property [ sh:class kg:cls110_concept_sportsteam ;
+            sh:path kg:rel110_concept_sportsgameteam ] ;
+    sh:targetSubjectsOf kg:rel110_concept_sportsgameteam .
+
+exs:RelShape_111 a sh:NodeShape ;
+    sh:class kg:cls219_concept_agent ;
+    sh:property [ sh:class kg:cls148_concept_item ;
+            sh:path kg:rel111_concept_agentinvolvedwithitem ] ;
+    sh:targetSubjectsOf kg:rel111_concept_agentinvolvedwithitem .
+
+exs:RelShape_112 a sh:NodeShape ;
+    sh:class kg:cls90_concept_food ;
+    sh:property [ sh:class kg:cls208_concept_disease ;
+            sh:path kg:rel112_concept_fooddecreasestheriskofdisease ] ;
+    sh:targetSubjectsOf kg:rel112_concept_fooddecreasestheriskofdisease .
+
+exs:RelShape_113 a sh:NodeShape ;
+    sh:class kg:cls220_concept_buildingfeature ;
+    sh:property [ sh:class kg:cls222_concept_buildingmaterial ;
+            sh:path kg:rel113_concept_buildingfeaturemadefrombuildingmaterial ] ;
+    sh:targetSubjectsOf kg:rel113_concept_buildingfeaturemadefrombuildingmaterial .
+
+exs:RelShape_114 a sh:NodeShape ;
+    sh:class kg:cls53_concept_academicfield ;
+    sh:targetSubjectsOf kg:rel114_concept_academicfieldconcernssubject .
+
+exs:RelShape_115 a sh:NodeShape ;
+    sh:class kg:cls262_concept_bodypart ;
+    sh:property [ sh:class kg:cls262_concept_bodypart ;
+            sh:path kg:rel115_concept_bodypartcontainsbodypart ] ;
+    sh:targetSubjectsOf kg:rel115_concept_bodypartcontainsbodypart .
+
+exs:RelShape_116 a sh:NodeShape ;
+    sh:class kg:cls219_concept_agent ;
+    sh:property [ sh:class kg:cls219_concept_agent ;
+            sh:path kg:rel116_concept_agentcompeteswithagent ] ;
+    sh:targetSubjectsOf kg:rel116_concept_agentcompeteswithagent .
+
+exs:RelShape_117 a sh:NodeShape ;
+    sh:class kg:cls233_concept_weapon ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:path kg:rel117_concept_weaponmadeincountry ] ;
+    sh:targetSubjectsOf kg:rel117_concept_weaponmadeincountry .
+
+exs:RelShape_118 a sh:NodeShape ;
+    sh:class kg:cls45_concept_athlete ;
+    sh:property [ sh:class kg:cls110_concept_sportsteam ;
+            sh:maxCount 1 ;
+            sh:path kg:rel118_concept_athleteplaysforteam ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel118_concept_athleteplaysforteam .
+
+exs:RelShape_119 a sh:NodeShape ;
+    sh:class kg:cls213_concept_stateorprovince ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel119_concept_statehascapital ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel119_concept_statehascapital .
+
+exs:RelShape_12 a sh:NodeShape ;
+    sh:class kg:cls136_concept_sport ;
+    sh:property [ sh:class kg:cls21_concept_sportsteamposition ;
+            sh:path kg:rel12_concept_sporthassportsteamposition ] ;
+    sh:targetSubjectsOf kg:rel12_concept_sporthassportsteamposition .
+
+exs:RelShape_120 a sh:NodeShape ;
+    sh:class kg:cls134_concept_city ;
+    sh:property [ sh:class kg:cls137_concept_river ;
+            sh:maxCount 3 ;
+            sh:path kg:rel120_concept_cityliesonriver ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel120_concept_cityliesonriver .
+
+exs:RelShape_121 a sh:NodeShape ;
+    sh:class kg:cls134_concept_city ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:maxCount 1 ;
+            sh:path kg:rel121_concept_citylocatedincountry ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel121_concept_citylocatedincountry .
+
+exs:RelShape_122 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls232_concept_person ;
+            sh:path kg:rel122_concept_hassibling ] ;
+    sh:targetSubjectsOf kg:rel122_concept_hassibling .
+
+exs:RelShape_123 a sh:NodeShape ;
+    sh:class kg:cls45_concept_athlete ;
+    sh:property [ sh:class kg:cls21_concept_sportsteamposition ;
+            sh:maxCount 4 ;
+            sh:path kg:rel123_concept_athleteplayssportsteamposition ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel123_concept_athleteplayssportsteamposition .
+
+exs:RelShape_124 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls106_concept_organization ;
+            sh:maxCount 2 ;
+            sh:path kg:rel124_concept_worksfor ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel124_concept_worksfor .
+
+exs:RelShape_125 a sh:NodeShape ;
+    sh:class kg:cls103_concept_coach ;
+    sh:property [ sh:class kg:cls34_concept_awardtrophytournament ;
+            sh:maxCount 2 ;
+            sh:path kg:rel125_concept_coachwontrophy ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel125_concept_coachwontrophy .
+
+exs:RelShape_126 a sh:NodeShape ;
+    sh:class kg:cls233_concept_weapon ;
+    sh:property [ sh:class kg:cls233_concept_weapon ;
+            sh:maxCount 1 ;
+            sh:path kg:rel126_concept_weaponssuchasweapons ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel126_concept_weaponssuchasweapons .
+
+exs:RelShape_127 a sh:NodeShape ;
+    sh:class kg:cls110_concept_sportsteam ;
+    sh:property [ sh:class kg:cls64_concept_stadiumoreventvenue ;
+            sh:maxCount 1 ;
+            sh:path kg:rel127_concept_teamhomestadium ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel127_concept_teamhomestadium .
+
+exs:RelShape_128 a sh:NodeShape ;
+    sh:class kg:cls179_concept_clothing ;
+    sh:property [ sh:class kg:cls32_concept_plant ;
+            sh:maxCount 3 ;
+            sh:path kg:rel128_concept_clothingmadefromplant ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel128_concept_clothingmadefromplant .
+
+exs:RelShape_129 a sh:NodeShape ;
+    sh:class kg:cls247_concept_company ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:path kg:rel129_concept_hasofficeincountry ] ;
+    sh:targetSubjectsOf kg:rel129_concept_hasofficeincountry .
+
+exs:RelShape_13 a sh:NodeShape ;
+    sh:class kg:cls134_concept_city ;
+    sh:property [ sh:class kg:cls213_concept_stateorprovince ;
+            sh:maxCount 1 ;
+            sh:path kg:rel13_concept_citylocatedinstate ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel13_concept_citylocatedinstate .
+
+exs:RelShape_130 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel130_concept_synonymfor .
+
+exs:RelShape_131 a sh:NodeShape ;
+    sh:class kg:cls219_concept_agent ;
+    sh:property [ sh:class kg:cls6_concept_location ;
+            sh:path kg:rel131_concept_agentactsinlocation ] ;
+    sh:targetSubjectsOf kg:rel131_concept_agentactsinlocation .
+
+exs:RelShape_132 a sh:NodeShape ;
+    sh:class kg:cls32_concept_plant ;
+    sh:property [ sh:class kg:cls32_concept_plant ;
+            sh:maxCount 3 ;
+            sh:path kg:rel132_concept_plantgrowinginplant ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel132_concept_plantgrowinginplant .
+
+exs:RelShape_133 a sh:NodeShape ;
+    sh:class kg:cls247_concept_company ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel133_concept_headquarteredin ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel133_concept_headquarteredin .
+
+exs:RelShape_134 a sh:NodeShape ;
+    sh:class kg:cls162_concept_fish ;
+    sh:property [ sh:class kg:cls90_concept_food ;
+            sh:path kg:rel134_concept_fishservedwithfood ] ;
+    sh:targetSubjectsOf kg:rel134_concept_fishservedwithfood .
+
+exs:RelShape_135 a sh:NodeShape ;
+    sh:class kg:cls247_concept_company ;
+    sh:property [ sh:class kg:cls127_concept_economicsector ;
+            sh:maxCount 3 ;
+            sh:path kg:rel135_concept_companyeconomicsector ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel135_concept_companyeconomicsector .
+
+exs:RelShape_136 a sh:NodeShape ;
+    sh:class kg:cls27_concept_televisionstation ;
+    sh:property [ sh:class kg:cls37_concept_televisionnetwork ;
+            sh:maxCount 1 ;
+            sh:path kg:rel136_concept_televisionstationaffiliatedwith ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel136_concept_televisionstationaffiliatedwith .
+
+exs:RelShape_137 a sh:NodeShape ;
+    sh:class kg:cls144_concept_emotion ;
+    sh:property [ sh:class kg:cls208_concept_disease ;
+            sh:path kg:rel137_concept_emotionassociatedwithdisease ] ;
+    sh:targetSubjectsOf kg:rel137_concept_emotionassociatedwithdisease .
+
+exs:RelShape_138 a sh:NodeShape ;
+    sh:class kg:cls45_concept_athlete ;
+    sh:property [ sh:class kg:cls34_concept_awardtrophytournament ;
+            sh:path kg:rel138_concept_athletewinsawardtrophytournament ] ;
+    sh:targetSubjectsOf kg:rel138_concept_athletewinsawardtrophytournament .
+
+exs:RelShape_139 a sh:NodeShape ;
+    sh:class kg:cls91_concept_bank ;
+    sh:property [ sh:class kg:cls91_concept_bank ;
+            sh:path kg:rel139_concept_bankboughtbank ] ;
+    sh:targetSubjectsOf kg:rel139_concept_bankboughtbank .
+
+exs:RelShape_14 a sh:NodeShape ;
+    sh:class kg:cls206_concept_lake ;
+    sh:property [ sh:class kg:cls213_concept_stateorprovince ;
+            sh:maxCount 1 ;
+            sh:path kg:rel14_concept_lakeinstate ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel14_concept_lakeinstate .
+
+exs:RelShape_140 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls232_concept_person ;
+            sh:path kg:rel140_concept_personalsoknownas ] ;
+    sh:targetSubjectsOf kg:rel140_concept_personalsoknownas .
+
+exs:RelShape_141 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls14_concept_crimeorcharge ;
+            sh:maxCount 2 ;
+            sh:path kg:rel141_concept_personchargedwithcrime ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel141_concept_personchargedwithcrime .
+
+exs:RelShape_142 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls6_concept_location ;
+            sh:maxCount 1 ;
+            sh:path kg:rel142_concept_personborninlocation ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel142_concept_personborninlocation .
+
+exs:RelShape_143 a sh:NodeShape ;
+    sh:class kg:cls45_concept_athlete ;
+    sh:property [ sh:class kg:cls136_concept_sport ;
+            sh:maxCount 1 ;
+            sh:path kg:rel143_concept_athleteplayssport ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel143_concept_athleteplayssport .
+
+exs:RelShape_144 a sh:NodeShape ;
+    sh:class kg:cls64_concept_stadiumoreventvenue ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel144_concept_stadiumlocatedincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel144_concept_stadiumlocatedincity .
+
+exs:RelShape_145 a sh:NodeShape ;
+    sh:class kg:cls211_concept_country ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:path kg:rel145_concept_countryalsoknownas ] ;
+    sh:targetSubjectsOf kg:rel145_concept_countryalsoknownas .
+
+exs:RelShape_146 a sh:NodeShape ;
+    sh:class kg:cls257_concept_sportsleague ;
+    sh:property [ sh:class kg:cls64_concept_stadiumoreventvenue ;
+            sh:path kg:rel146_concept_leaguestadiums ] ;
+    sh:targetSubjectsOf kg:rel146_concept_leaguestadiums .
+
+exs:RelShape_147 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls213_concept_stateorprovince ;
+            sh:maxCount 4 ;
+            sh:path kg:rel147_concept_personmovedtostateorprovince ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel147_concept_personmovedtostateorprovince .
+
+exs:RelShape_148 a sh:NodeShape ;
+    sh:class kg:cls136_concept_sport ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:path kg:rel148_concept_sportschoolincountry ] ;
+    sh:targetSubjectsOf kg:rel148_concept_sportschoolincountry .
+
+exs:RelShape_149 a sh:NodeShape ;
+    sh:class kg:cls199_concept_agriculturalproduct ;
+    sh:property [ sh:class kg:cls189_concept_vertebrate ;
+            sh:path kg:rel149_concept_agriculturalproductcomingfromvertebrate ] ;
+    sh:targetSubjectsOf kg:rel149_concept_agriculturalproductcomingfromvertebrate .
+
+exs:RelShape_15 a sh:NodeShape ;
+    sh:class kg:cls199_concept_agriculturalproduct ;
+    sh:property [ sh:class kg:cls143_concept_insect ;
+            sh:path kg:rel15_concept_agriculturalproducttoattractinsect ] ;
+    sh:targetSubjectsOf kg:rel15_concept_agriculturalproducttoattractinsect .
+
+exs:RelShape_150 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:maxCount 1 ;
+            sh:path kg:rel150_concept_persondiedincountry ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel150_concept_persondiedincountry .
+
+exs:RelShape_151 a sh:NodeShape ;
+    sh:class kg:cls136_concept_sport ;
+    sh:property [ sh:class kg:cls132_concept_sportsequipment ;
+            sh:path kg:rel151_concept_sportusesequipment ] ;
+    sh:targetSubjectsOf kg:rel151_concept_sportusesequipment .
+
+exs:RelShape_152 a sh:NodeShape ;
+    sh:class kg:cls145_concept_visualizableobject ;
+    sh:property [ sh:class kg:cls145_concept_visualizableobject ;
+            sh:maxCount 2 ;
+            sh:path kg:rel152_concept_objectpartofobject ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel152_concept_objectpartofobject .
+
+exs:RelShape_153 a sh:NodeShape ;
+    sh:class kg:cls45_concept_athlete ;
+    sh:property [ sh:class kg:cls21_concept_sportsteamposition ;
+            sh:maxCount 1 ;
+            sh:path kg:rel153_concept_athleteflyouttosportsteamposition ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel153_concept_athleteflyouttosportsteamposition .
+
+exs:RelShape_154 a sh:NodeShape ;
+    sh:class kg:cls32_concept_plant ;
+    sh:property [ sh:class kg:cls144_concept_emotion ;
+            sh:path kg:rel154_concept_plantrepresentemotion ] ;
+    sh:targetSubjectsOf kg:rel154_concept_plantrepresentemotion .
+
+exs:RelShape_155 a sh:NodeShape ;
+    sh:class kg:cls167_concept_automobilemaker ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:path kg:rel155_concept_automobilemakerdealersincountry ] ;
+    sh:targetSubjectsOf kg:rel155_concept_automobilemakerdealersincountry .
+
+exs:RelShape_156 a sh:NodeShape ;
+    sh:class kg:cls102_concept_attraction ;
+    sh:property [ sh:class kg:cls102_concept_attraction ;
+            sh:maxCount 1 ;
+            sh:path kg:rel156_concept_touristattractionsuchastouristattraction ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel156_concept_touristattractionsuchastouristattraction .
+
+exs:RelShape_157 a sh:NodeShape ;
+    sh:class kg:cls106_concept_organization ;
+    sh:property [ sh:class kg:cls216_concept_date ;
+            sh:path kg:rel157_concept_organizationdissolvedatdate ] ;
+    sh:targetSubjectsOf kg:rel157_concept_organizationdissolvedatdate .
+
+exs:RelShape_158 a sh:NodeShape ;
+    sh:class kg:cls102_concept_attraction ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel158_concept_attractionofcity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel158_concept_attractionofcity .
+
+exs:RelShape_159 a sh:NodeShape ;
+    sh:class kg:cls77_concept_visualizablething ;
+    sh:property [ sh:class kg:cls15_concept_color ;
+            sh:path kg:rel159_concept_thinghascolor ] ;
+    sh:targetSubjectsOf kg:rel159_concept_thinghascolor .
+
+exs:RelShape_16 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls241_concept_jobposition ;
+            sh:maxCount 2 ;
+            sh:path kg:rel16_concept_personhasjobposition ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel16_concept_personhasjobposition .
+
+exs:RelShape_160 a sh:NodeShape ;
+    sh:class kg:cls51_concept_actor ;
+    sh:property [ sh:class kg:cls235_concept_movie ;
+            sh:path kg:rel160_concept_actorstarredinmovie ] ;
+    sh:targetSubjectsOf kg:rel160_concept_actorstarredinmovie .
+
+exs:RelShape_161 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel161_concept_ismultipleof .
+
+exs:RelShape_162 a sh:NodeShape ;
+    sh:class kg:cls139_concept_mammal ;
+    sh:property [ sh:class kg:cls139_concept_mammal ;
+            sh:path kg:rel162_concept_mammalsuchasmammal ] ;
+    sh:targetSubjectsOf kg:rel162_concept_mammalsuchasmammal .
+
+exs:RelShape_163 a sh:NodeShape ;
+    sh:class kg:cls175_concept_politicianus ;
+    sh:property [ sh:class kg:cls23_concept_politicsgroup ;
+            sh:maxCount 1 ;
+            sh:path kg:rel163_concept_politicianusmemberofpoliticalgroup ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel163_concept_politicianusmemberofpoliticalgroup .
+
+exs:RelShape_164 a sh:NodeShape ;
+    sh:class kg:cls157_concept_musicgenre ;
+    sh:property [ sh:class kg:cls157_concept_musicgenre ;
+            sh:path kg:rel164_concept_musicgenressuchasmusicgenres ] ;
+    sh:targetSubjectsOf kg:rel164_concept_musicgenressuchasmusicgenres .
+
+exs:RelShape_165 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel165_concept_mutualproxyfor .
+
+exs:RelShape_166 a sh:NodeShape ;
+    sh:class kg:cls199_concept_agriculturalproduct ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:path kg:rel166_concept_agriculturalproductcamefromcountry ] ;
+    sh:targetSubjectsOf kg:rel166_concept_agriculturalproductcamefromcountry .
+
+exs:RelShape_167 a sh:NodeShape ;
+    sh:class kg:cls106_concept_organization ;
+    sh:property [ sh:class kg:cls106_concept_organization ;
+            sh:maxCount 2 ;
+            sh:path kg:rel167_concept_subpartoforganization ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel167_concept_subpartoforganization .
+
+exs:RelShape_168 a sh:NodeShape ;
+    sh:class kg:cls91_concept_bank ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:path kg:rel168_concept_bankbankincountry ] ;
+    sh:targetSubjectsOf kg:rel168_concept_bankbankincountry .
+
+exs:RelShape_169 a sh:NodeShape ;
+    sh:class kg:cls227_concept_beverage ;
+    sh:property [ sh:class kg:cls108_concept_protein ;
+            sh:path kg:rel169_concept_beveragecontainsprotein ] ;
+    sh:targetSubjectsOf kg:rel169_concept_beveragecontainsprotein .
+
+exs:RelShape_17 a sh:NodeShape ;
+    sh:class kg:cls167_concept_automobilemaker ;
+    sh:property [ sh:class kg:cls160_concept_automobilemodel ;
+            sh:path kg:rel17_concept_automakerproducesmodel ] ;
+    sh:targetSubjectsOf kg:rel17_concept_automakerproducesmodel .
+
+exs:RelShape_170 a sh:NodeShape ;
+    sh:class kg:cls199_concept_agriculturalproduct ;
+    sh:property [ sh:class kg:cls191_concept_landscapefeatures ;
+            sh:path kg:rel170_concept_agriculturalproductgrowninlandscapefeatures ] ;
+    sh:targetSubjectsOf kg:rel170_concept_agriculturalproductgrowninlandscapefeatures .
+
+exs:RelShape_171 a sh:NodeShape ;
+    sh:class kg:cls179_concept_clothing ;
+    sh:property [ sh:class kg:cls179_concept_clothing ;
+            sh:path kg:rel171_concept_clothingtogowithclothing ] ;
+    sh:targetSubjectsOf kg:rel171_concept_clothingtogowithclothing .
+
+exs:RelShape_172 a sh:NodeShape ;
+    sh:class kg:cls71_concept_building ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel172_concept_buildinglocatedincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel172_concept_buildinglocatedincity .
+
+exs:RelShape_173 a sh:NodeShape ;
+    sh:class kg:cls199_concept_agriculturalproduct ;
+    sh:property [ sh:class kg:cls199_concept_agriculturalproduct ;
+            sh:path kg:rel173_concept_agriculturalproductincludingagriculturalproduct ] ;
+    sh:targetSubjectsOf kg:rel173_concept_agriculturalproductincludingagriculturalproduct .
+
+exs:RelShape_174 a sh:NodeShape ;
+    sh:class kg:cls97_concept_musicartist ;
+    sh:property [ sh:class kg:cls157_concept_musicgenre ;
+            sh:path kg:rel174_concept_musicartistgenre ] ;
+    sh:targetSubjectsOf kg:rel174_concept_musicartistgenre .
+
+exs:RelShape_175 a sh:NodeShape ;
+    sh:class kg:cls199_concept_agriculturalproduct ;
+    sh:property [ sh:class kg:cls213_concept_stateorprovince ;
+            sh:path kg:rel175_concept_agriculturalproductgrowinginstateorprovince ] ;
+    sh:targetSubjectsOf kg:rel175_concept_agriculturalproductgrowinginstateorprovince .
+
+exs:RelShape_176 a sh:NodeShape ;
+    sh:class kg:cls151_concept_animal ;
+    sh:property [ sh:class kg:cls90_concept_food ;
+            sh:path kg:rel176_concept_animaleatfood ] ;
+    sh:targetSubjectsOf kg:rel176_concept_animaleatfood .
+
+exs:RelShape_177 a sh:NodeShape ;
+    sh:class kg:cls199_concept_agriculturalproduct ;
+    sh:property [ sh:class kg:cls199_concept_agriculturalproduct ;
+            sh:path kg:rel177_concept_agriculturalproductcookedwithagriculturalproduct ] ;
+    sh:targetSubjectsOf kg:rel177_concept_agriculturalproductcookedwithagriculturalproduct .
+
+exs:RelShape_178 a sh:NodeShape ;
+    sh:class kg:cls134_concept_city ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 3 ;
+            sh:path kg:rel178_concept_cityalsoknownas ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel178_concept_cityalsoknownas .
+
+exs:RelShape_179 a sh:NodeShape ;
+    sh:class kg:cls74_concept_ceo ;
+    sh:property [ sh:class kg:cls247_concept_company ;
+            sh:maxCount 1 ;
+            sh:path kg:rel179_concept_ceoof ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel179_concept_ceoof .
+
+exs:RelShape_18 a sh:NodeShape ;
+    sh:class kg:cls187_concept_radiostation ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel18_concept_radiostationincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel18_concept_radiostationincity .
+
+exs:RelShape_180 a sh:NodeShape ;
+    sh:class kg:cls219_concept_agent ;
+    sh:targetSubjectsOf kg:rel180_concept_agentcreated .
+
+exs:RelShape_181 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls247_concept_company ;
+            sh:maxCount 1 ;
+            sh:path kg:rel181_concept_topmemberoforganization ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel181_concept_topmemberoforganization .
+
+exs:RelShape_182 a sh:NodeShape ;
+    sh:class kg:cls135_concept_newspaper ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel182_concept_newspaperincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel182_concept_newspaperincity .
+
+exs:RelShape_183 a sh:NodeShape ;
+    sh:class kg:cls110_concept_sportsteam ;
+    sh:property [ sh:class kg:cls110_concept_sportsteam ;
+            sh:path kg:rel183_concept_teamalsoknownas ] ;
+    sh:targetSubjectsOf kg:rel183_concept_teamalsoknownas .
+
+exs:RelShape_184 a sh:NodeShape ;
+    sh:class kg:cls107_concept_language ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:path kg:rel184_concept_languageofcountry ] ;
+    sh:targetSubjectsOf kg:rel184_concept_languageofcountry .
+
+exs:RelShape_185 a sh:NodeShape ;
+    sh:class kg:cls260_concept_drug ;
+    sh:property [ sh:class kg:cls29_concept_physiologicalcondition ;
+            sh:maxCount 1 ;
+            sh:path kg:rel185_concept_drughassideeffect ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel185_concept_drughassideeffect .
+
+exs:RelShape_186 a sh:NodeShape ;
+    sh:class kg:cls219_concept_agent ;
+    sh:targetSubjectsOf kg:rel186_concept_agentcontrols .
+
+exs:RelShape_187 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel187_concept_personbornincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel187_concept_personbornincity .
+
+exs:RelShape_188 a sh:NodeShape ;
+    sh:class kg:cls27_concept_televisionstation ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel188_concept_televisionstationincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel188_concept_televisionstationincity .
+
+exs:RelShape_189 a sh:NodeShape ;
+    sh:class kg:cls260_concept_drug ;
+    sh:property [ sh:class kg:cls4_concept_humanagent ;
+            sh:maxCount 2 ;
+            sh:path kg:rel189_concept_drugworkedonbyagent ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel189_concept_drugworkedonbyagent .
+
+exs:RelShape_19 a sh:NodeShape ;
+    sh:class kg:cls77_concept_visualizablething ;
+    sh:property [ sh:class kg:cls172_concept_geometricshape ;
+            sh:path kg:rel19_concept_thinghasshape ] ;
+    sh:targetSubjectsOf kg:rel19_concept_thinghasshape .
+
+exs:RelShape_190 a sh:NodeShape ;
+    sh:class kg:cls167_concept_automobilemaker ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:path kg:rel190_concept_automobilemakerdealersincity ] ;
+    sh:targetSubjectsOf kg:rel190_concept_automobilemakerdealersincity .
+
+exs:RelShape_191 a sh:NodeShape ;
+    sh:class kg:cls219_concept_agent ;
+    sh:property [ sh:class kg:cls239_concept_event ;
+            sh:maxCount 2 ;
+            sh:path kg:rel191_concept_agentparticipatedinevent ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel191_concept_agentparticipatedinevent .
+
+exs:RelShape_192 a sh:NodeShape ;
+    sh:class kg:cls219_concept_agent ;
+    sh:property [ sh:class kg:cls171_concept_creativework ;
+            sh:path kg:rel192_concept_agentcontributedtocreativework ] ;
+    sh:targetSubjectsOf kg:rel192_concept_agentcontributedtocreativework .
+
+exs:RelShape_193 a sh:NodeShape ;
+    sh:class kg:cls106_concept_organization ;
+    sh:property [ sh:class kg:cls106_concept_organization ;
+            sh:maxCount 2 ;
+            sh:path kg:rel193_concept_organizationacronymhasname ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel193_concept_organizationacronymhasname .
+
+exs:RelShape_194 a sh:NodeShape ;
+    sh:class kg:cls264_concept_profession ;
+    sh:property [ sh:class kg:cls7_concept_tool ;
+            sh:maxCount 2 ;
+            sh:path kg:rel194_concept_professionusestool ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel194_concept_professionusestool .
+
+exs:RelShape_195 a sh:NodeShape ;
+    sh:class kg:cls12_concept_mountain ;
+    sh:property [ sh:class kg:cls213_concept_stateorprovince ;
+            sh:maxCount 1 ;
+            sh:path kg:rel195_concept_mountaininstate ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel195_concept_mountaininstate .
+
+exs:RelShape_196 a sh:NodeShape ;
+    sh:class kg:cls145_concept_visualizableobject ;
+    sh:property [ sh:class kg:cls244_concept_visualizablescene ;
+            sh:maxCount 2 ;
+            sh:path kg:rel196_concept_objectfoundinscene ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel196_concept_objectfoundinscene .
+
+exs:RelShape_197 a sh:NodeShape ;
+    sh:class kg:cls213_concept_stateorprovince ;
+    sh:property [ sh:class kg:cls92_concept_geopoliticallocation ;
+            sh:path kg:rel197_concept_statelocatedingeopoliticallocation ] ;
+    sh:targetSubjectsOf kg:rel197_concept_statelocatedingeopoliticallocation .
+
+exs:RelShape_198 a sh:NodeShape ;
+    sh:class kg:cls79_concept_director ;
+    sh:property [ sh:class kg:cls235_concept_movie ;
+            sh:maxCount 3 ;
+            sh:path kg:rel198_concept_directordirectedmovie ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel198_concept_directordirectedmovie .
+
+exs:RelShape_199 a sh:NodeShape ;
+    sh:class kg:cls4_concept_humanagent ;
+    sh:property [ sh:class kg:cls106_concept_organization ;
+            sh:maxCount 2 ;
+            sh:path kg:rel199_concept_agentbelongstoorganization ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel199_concept_agentbelongstoorganization .
+
+exs:RelShape_2 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls246_concept_university ;
+            sh:path kg:rel2_concept_persongraduatedfromuniversity ] ;
+    sh:targetSubjectsOf kg:rel2_concept_persongraduatedfromuniversity .
+
+exs:RelShape_20 a sh:NodeShape ;
+    sh:class kg:cls107_concept_language ;
+    sh:property [ sh:class kg:cls246_concept_university ;
+            sh:path kg:rel20_concept_languageofuniversity ] ;
+    sh:targetSubjectsOf kg:rel20_concept_languageofuniversity .
+
+exs:RelShape_21 a sh:NodeShape ;
+    sh:class kg:cls247_concept_company ;
+    sh:property [ sh:class kg:cls247_concept_company ;
+            sh:path kg:rel21_concept_competeswith ] ;
+    sh:targetSubjectsOf kg:rel21_concept_competeswith .
+
+exs:RelShape_22 a sh:NodeShape ;
+    sh:class kg:cls173_concept_furniture ;
+    sh:property [ sh:class kg:cls228_concept_room ;
+            sh:path kg:rel22_concept_furniturefoundinroom ] ;
+    sh:targetSubjectsOf kg:rel22_concept_furniturefoundinroom .
+
+exs:RelShape_23 a sh:NodeShape ;
+    sh:class kg:cls106_concept_organization ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel23_concept_organizationheadquarteredincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel23_concept_organizationheadquarteredincity .
+
+exs:RelShape_24 a sh:NodeShape ;
+    sh:class kg:cls197_concept_artery ;
+    sh:property [ sh:class kg:cls197_concept_artery ;
+            sh:path kg:rel24_concept_arterycalledartery ] ;
+    sh:targetSubjectsOf kg:rel24_concept_arterycalledartery .
+
+exs:RelShape_25 a sh:NodeShape ;
+    sh:class kg:cls164_concept_politician ;
+    sh:property [ sh:class kg:cls6_concept_location ;
+            sh:maxCount 3 ;
+            sh:path kg:rel25_concept_politicianrepresentslocation ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel25_concept_politicianrepresentslocation .
+
+exs:RelShape_26 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel26_concept_specializationof .
+
+exs:RelShape_27 a sh:NodeShape ;
+    sh:class kg:cls110_concept_sportsteam ;
+    sh:property [ sh:class kg:cls110_concept_sportsteam ;
+            sh:path kg:rel27_concept_teamplaysagainstteam ] ;
+    sh:targetSubjectsOf kg:rel27_concept_teamplaysagainstteam .
+
+exs:RelShape_28 a sh:NodeShape ;
+    sh:class kg:cls45_concept_athlete ;
+    sh:property [ sh:class kg:cls110_concept_sportsteam ;
+            sh:maxCount 1 ;
+            sh:path kg:rel28_concept_athleteledsportsteam ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel28_concept_athleteledsportsteam .
+
+exs:RelShape_29 a sh:NodeShape ;
+    sh:class kg:cls227_concept_beverage ;
+    sh:property [ sh:class kg:cls227_concept_beverage ;
+            sh:path kg:rel29_concept_beveragemadefrombeverage ] ;
+    sh:targetSubjectsOf kg:rel29_concept_beveragemadefrombeverage .
+
+exs:RelShape_3 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls128_concept_male ;
+            sh:maxCount 1 ;
+            sh:path kg:rel3_concept_hashusband ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel3_concept_hashusband .
+
+exs:RelShape_30 a sh:NodeShape ;
+    sh:class kg:cls243_concept_transportation ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel30_concept_transportationincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel30_concept_transportationincity .
+
+exs:RelShape_31 a sh:NodeShape ;
+    sh:class kg:cls53_concept_academicfield ;
+    sh:property [ sh:class kg:cls53_concept_academicfield ;
+            sh:path kg:rel31_concept_academicfieldsuchasacademicfield ] ;
+    sh:targetSubjectsOf kg:rel31_concept_academicfieldsuchasacademicfield .
+
+exs:RelShape_32 a sh:NodeShape ;
+    sh:class kg:cls106_concept_organization ;
+    sh:property [ sh:class kg:cls106_concept_organization ;
+            sh:maxCount 3 ;
+            sh:path kg:rel32_concept_organizationalsoknownas ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel32_concept_organizationalsoknownas .
+
+exs:RelShape_33 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls6_concept_location ;
+            sh:path kg:rel33_concept_atlocation ] ;
+    sh:targetSubjectsOf kg:rel33_concept_atlocation .
+
+exs:RelShape_34 a sh:NodeShape ;
+    sh:class kg:cls219_concept_agent ;
+    sh:property [ sh:class kg:cls219_concept_agent ;
+            sh:maxCount 2 ;
+            sh:path kg:rel34_concept_agentcollaborateswithagent ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel34_concept_agentcollaborateswithagent .
+
+exs:RelShape_35 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls96_concept_school ;
+            sh:maxCount 3 ;
+            sh:path kg:rel35_concept_persongraduatedschool ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel35_concept_persongraduatedschool .
+
+exs:RelShape_36 a sh:NodeShape ;
+    sh:class kg:cls185_concept_bacteria ;
+    sh:property [ sh:class kg:cls29_concept_physiologicalcondition ;
+            sh:path kg:rel36_concept_bacteriaisthecausativeagentofphysiologicalcondition ] ;
+    sh:targetSubjectsOf kg:rel36_concept_bacteriaisthecausativeagentofphysiologicalcondition .
+
+exs:RelShape_37 a sh:NodeShape ;
+    sh:class kg:cls11_concept_hobby ;
+    sh:property [ sh:class kg:cls11_concept_hobby ;
+            sh:path kg:rel37_concept_hobbiessuchashobbies ] ;
+    sh:targetSubjectsOf kg:rel37_concept_hobbiessuchashobbies .
+
+exs:RelShape_38 a sh:NodeShape ;
+    sh:class kg:cls58_concept_scientificterm ;
+    sh:property [ sh:class kg:cls58_concept_scientificterm ;
+            sh:path kg:rel38_concept_conceptprerequisiteof ] ;
+    sh:targetSubjectsOf kg:rel38_concept_conceptprerequisiteof .
+
+exs:RelShape_39 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls232_concept_person ;
+            sh:maxCount 1 ;
+            sh:path kg:rel39_concept_hasspouse ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel39_concept_hasspouse .
+
+exs:RelShape_4 a sh:NodeShape ;
+    sh:class kg:cls110_concept_sportsteam ;
+    sh:property [ sh:class kg:cls257_concept_sportsleague ;
+            sh:maxCount 1 ;
+            sh:path kg:rel4_concept_teamplaysinleague ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel4_concept_teamplaysinleague .
+
+exs:RelShape_40 a sh:NodeShape ;
+    sh:class kg:cls45_concept_athlete ;
+    sh:property [ sh:class kg:cls257_concept_sportsleague ;
+            sh:maxCount 1 ;
+            sh:path kg:rel40_concept_athleteplaysinleague ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel40_concept_athleteplaysinleague .
+
+exs:RelShape_41 a sh:NodeShape ;
+    sh:class kg:cls40_concept_musician ;
+    sh:property [ sh:class kg:cls97_concept_musicartist ;
+            sh:maxCount 2 ;
+            sh:path kg:rel41_concept_musicianinmusicartist ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel41_concept_musicianinmusicartist .
+
+exs:RelShape_42 a sh:NodeShape ;
+    sh:class kg:cls134_concept_city ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:maxCount 1 ;
+            sh:path kg:rel42_concept_citycapitalofcountry ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel42_concept_citycapitalofcountry .
+
+exs:RelShape_43 a sh:NodeShape ;
+    sh:class kg:cls6_concept_location ;
+    sh:property [ sh:class kg:cls6_concept_location ;
+            sh:path kg:rel43_concept_locationlocatedwithinlocation ] ;
+    sh:targetSubjectsOf kg:rel43_concept_locationlocatedwithinlocation .
+
+exs:RelShape_44 a sh:NodeShape ;
+    sh:class kg:cls260_concept_drug ;
+    sh:property [ sh:class kg:cls29_concept_physiologicalcondition ;
+            sh:maxCount 3 ;
+            sh:path kg:rel44_concept_drugpossiblytreatsphysiologicalcondition ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel44_concept_drugpossiblytreatsphysiologicalcondition .
+
+exs:RelShape_45 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls106_concept_organization ;
+            sh:maxCount 3 ;
+            sh:path kg:rel45_concept_personleadsorganization ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel45_concept_personleadsorganization .
+
+exs:RelShape_46 a sh:NodeShape ;
+    sh:class kg:cls103_concept_coach ;
+    sh:property [ sh:class kg:cls257_concept_sportsleague ;
+            sh:maxCount 1 ;
+            sh:path kg:rel46_concept_coachesinleague ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel46_concept_coachesinleague .
+
+exs:RelShape_47 a sh:NodeShape ;
+    sh:class kg:cls34_concept_awardtrophytournament ;
+    sh:property [ sh:class kg:cls136_concept_sport ;
+            sh:path kg:rel47_concept_awardtrophytournamentisthechampionshipgameofthenationalsport ] ;
+    sh:targetSubjectsOf kg:rel47_concept_awardtrophytournamentisthechampionshipgameofthenationalsport .
+
+exs:RelShape_48 a sh:NodeShape ;
+    sh:class kg:cls38_concept_invertebrate ;
+    sh:property [ sh:class kg:cls90_concept_food ;
+            sh:path kg:rel48_concept_invertebratefeedonfood ] ;
+    sh:targetSubjectsOf kg:rel48_concept_invertebratefeedonfood .
+
+exs:RelShape_49 a sh:NodeShape ;
+    sh:class kg:cls263_concept_sportsgame ;
+    sh:property [ sh:class kg:cls136_concept_sport ;
+            sh:maxCount 1 ;
+            sh:path kg:rel49_concept_sportsgamesport ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel49_concept_sportsgamesport .
+
+exs:RelShape_5 a sh:NodeShape ;
+    sh:class kg:cls151_concept_animal ;
+    sh:property [ sh:class kg:cls151_concept_animal ;
+            sh:path kg:rel5_concept_animalistypeofanimal ] ;
+    sh:targetSubjectsOf kg:rel5_concept_animalistypeofanimal .
+
+exs:RelShape_50 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls106_concept_organization ;
+            sh:maxCount 2 ;
+            sh:path kg:rel50_concept_personbelongstoorganization ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel50_concept_personbelongstoorganization .
+
+exs:RelShape_51 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls216_concept_date ;
+            sh:path kg:rel51_concept_atdate ] ;
+    sh:targetSubjectsOf kg:rel51_concept_atdate .
+
+exs:RelShape_52 a sh:NodeShape ;
+    sh:class kg:cls199_concept_agriculturalproduct ;
+    sh:property [ sh:class kg:cls172_concept_geometricshape ;
+            sh:path kg:rel52_concept_agriculturalproductcutintogeometricshape ] ;
+    sh:targetSubjectsOf kg:rel52_concept_agriculturalproductcutintogeometricshape .
+
+exs:RelShape_53 a sh:NodeShape ;
+    sh:class kg:cls175_concept_politicianus ;
+    sh:property [ sh:class kg:cls35_concept_politicaloffice ;
+            sh:path kg:rel53_concept_politicianusholdsoffice ] ;
+    sh:targetSubjectsOf kg:rel53_concept_politicianusholdsoffice .
+
+exs:RelShape_54 a sh:NodeShape ;
+    sh:class kg:cls211_concept_country ;
+    sh:property [ sh:class kg:cls92_concept_geopoliticallocation ;
+            sh:path kg:rel54_concept_countrylocatedingeopoliticallocation ] ;
+    sh:targetSubjectsOf kg:rel54_concept_countrylocatedingeopoliticallocation .
+
+exs:RelShape_55 a sh:NodeShape ;
+    sh:class kg:cls136_concept_sport ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:path kg:rel55_concept_sportfansincountry ] ;
+    sh:targetSubjectsOf kg:rel55_concept_sportfansincountry .
+
+exs:RelShape_56 a sh:NodeShape ;
+    sh:class kg:cls40_concept_musician ;
+    sh:property [ sh:class kg:cls223_concept_musicinstrument ;
+            sh:maxCount 3 ;
+            sh:path kg:rel56_concept_musicianplaysinstrument ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel56_concept_musicianplaysinstrument .
+
+exs:RelShape_57 a sh:NodeShape ;
+    sh:class kg:cls213_concept_stateorprovince ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:maxCount 1 ;
+            sh:path kg:rel57_concept_statelocatedincountry ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel57_concept_statelocatedincountry .
+
+exs:RelShape_58 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls232_concept_person ;
+            sh:maxCount 4 ;
+            sh:path kg:rel58_concept_parentofperson ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel58_concept_parentofperson .
+
+exs:RelShape_59 a sh:NodeShape ;
+    sh:class kg:cls151_concept_animal ;
+    sh:property [ sh:class kg:cls143_concept_insect ;
+            sh:path kg:rel59_concept_animalsuchasinsect ] ;
+    sh:targetSubjectsOf kg:rel59_concept_animalsuchasinsect .
+
+exs:RelShape_6 a sh:NodeShape ;
+    sh:class kg:cls112_concept_arthropod ;
+    sh:property [ sh:class kg:cls112_concept_arthropod ;
+            sh:path kg:rel6_concept_arthropodcalledarthropod ] ;
+    sh:targetSubjectsOf kg:rel6_concept_arthropodcalledarthropod .
+
+exs:RelShape_60 a sh:NodeShape ;
+    sh:class kg:cls247_concept_company ;
+    sh:property [ sh:class kg:cls170_concept_product ;
+            sh:path kg:rel60_concept_producesproduct ] ;
+    sh:targetSubjectsOf kg:rel60_concept_producesproduct .
+
+exs:RelShape_61 a sh:NodeShape ;
+    sh:class kg:cls151_concept_animal ;
+    sh:property [ sh:class kg:cls151_concept_animal ;
+            sh:path kg:rel61_concept_animalpreyson ] ;
+    sh:targetSubjectsOf kg:rel61_concept_animalpreyson .
+
+exs:RelShape_62 a sh:NodeShape ;
+    sh:class kg:cls70_concept_airport ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel62_concept_airportincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel62_concept_airportincity .
+
+exs:RelShape_63 a sh:NodeShape ;
+    sh:class kg:cls112_concept_arthropod ;
+    sh:property [ sh:class kg:cls112_concept_arthropod ;
+            sh:path kg:rel63_concept_arthropodandotherarthropod ] ;
+    sh:targetSubjectsOf kg:rel63_concept_arthropodandotherarthropod .
+
+exs:RelShape_64 a sh:NodeShape ;
+    sh:class kg:cls73_concept_hotel ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel64_concept_hotelincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel64_concept_hotelincity .
+
+exs:RelShape_65 a sh:NodeShape ;
+    sh:class kg:cls49_concept_chemical ;
+    sh:property [ sh:class kg:cls49_concept_chemical ;
+            sh:path kg:rel65_concept_chemicalistypeofchemical ] ;
+    sh:targetSubjectsOf kg:rel65_concept_chemicalistypeofchemical .
+
+exs:RelShape_66 a sh:NodeShape ;
+    sh:class kg:cls247_concept_company ;
+    sh:property [ sh:class kg:cls247_concept_company ;
+            sh:path kg:rel66_concept_acquired ] ;
+    sh:targetSubjectsOf kg:rel66_concept_acquired .
+
+exs:RelShape_67 a sh:NodeShape ;
+    sh:class kg:cls125_concept_journalist ;
+    sh:property [ sh:class kg:cls249_concept_publication ;
+            sh:maxCount 3 ;
+            sh:path kg:rel67_concept_journalistwritesforpublication ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel67_concept_journalistwritesforpublication .
+
+exs:RelShape_68 a sh:NodeShape ;
+    sh:class kg:cls247_concept_company ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:path kg:rel68_concept_hasofficeincity ] ;
+    sh:targetSubjectsOf kg:rel68_concept_hasofficeincity .
+
+exs:RelShape_69 a sh:NodeShape ;
+    sh:class kg:cls32_concept_plant ;
+    sh:property [ sh:class kg:cls32_concept_plant ;
+            sh:path kg:rel69_concept_plantincludeplant ] ;
+    sh:targetSubjectsOf kg:rel69_concept_plantincludeplant .
+
+exs:RelShape_7 a sh:NodeShape ;
+    sh:class kg:cls264_concept_profession ;
+    sh:property [ sh:class kg:cls264_concept_profession ;
+            sh:path kg:rel7_concept_professionistypeofprofession ] ;
+    sh:targetSubjectsOf kg:rel7_concept_professionistypeofprofession .
+
+exs:RelShape_70 a sh:NodeShape ;
+    sh:class kg:cls164_concept_politician ;
+    sh:property [ sh:class kg:cls35_concept_politicaloffice ;
+            sh:maxCount 3 ;
+            sh:path kg:rel70_concept_politicianholdsoffice ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel70_concept_politicianholdsoffice .
+
+exs:RelShape_71 a sh:NodeShape ;
+    sh:class kg:cls175_concept_politicianus ;
+    sh:property [ sh:class kg:cls175_concept_politicianus ;
+            sh:path kg:rel71_concept_politicianusendorsedbypoliticianus ] ;
+    sh:targetSubjectsOf kg:rel71_concept_politicianusendorsedbypoliticianus .
+
+exs:RelShape_72 a sh:NodeShape ;
+    sh:class kg:cls137_concept_river ;
+    sh:property [ sh:class kg:cls137_concept_river ;
+            sh:path kg:rel72_concept_riveremptiesintoriver ] ;
+    sh:targetSubjectsOf kg:rel72_concept_riveremptiesintoriver .
+
+exs:RelShape_73 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls211_concept_country ;
+            sh:path kg:rel73_concept_personhascitizenship ] ;
+    sh:targetSubjectsOf kg:rel73_concept_personhascitizenship .
+
+exs:RelShape_74 a sh:NodeShape ;
+    sh:class kg:cls142_concept_park ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel74_concept_parkincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel74_concept_parkincity .
+
+exs:RelShape_75 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls225_concept_geopoliticalorganization ;
+            sh:path kg:rel75_concept_personleadsgeopoliticalorganization ] ;
+    sh:targetSubjectsOf kg:rel75_concept_personleadsgeopoliticalorganization .
+
+exs:RelShape_76 a sh:NodeShape ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel76_concept_subpartof ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel76_concept_subpartof .
+
+exs:RelShape_77 a sh:NodeShape ;
+    sh:class kg:cls148_concept_item ;
+    sh:property [ sh:class kg:cls228_concept_room ;
+            sh:path kg:rel77_concept_itemfoundinroom ] ;
+    sh:targetSubjectsOf kg:rel77_concept_itemfoundinroom .
+
+exs:RelShape_78 a sh:NodeShape ;
+    sh:class kg:cls167_concept_automobilemaker ;
+    sh:property [ sh:class kg:cls213_concept_stateorprovince ;
+            sh:path kg:rel78_concept_automobilemakercardealersinstateorprovince ] ;
+    sh:targetSubjectsOf kg:rel78_concept_automobilemakercardealersinstateorprovince .
+
+exs:RelShape_79 a sh:NodeShape ;
+    sh:class kg:cls128_concept_male ;
+    sh:property [ sh:class kg:cls232_concept_person ;
+            sh:path kg:rel79_concept_fatherofperson ] ;
+    sh:targetSubjectsOf kg:rel79_concept_fatherofperson .
+
+exs:RelShape_8 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls76_concept_female ;
+            sh:maxCount 1 ;
+            sh:path kg:rel8_concept_haswife ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel8_concept_haswife .
+
+exs:RelShape_80 a sh:NodeShape ;
+    sh:class kg:cls151_concept_animal ;
+    sh:property [ sh:class kg:cls162_concept_fish ;
+            sh:path kg:rel80_concept_animalsuchasfish ] ;
+    sh:targetSubjectsOf kg:rel80_concept_animalsuchasfish .
+
+exs:RelShape_81 a sh:NodeShape ;
+    sh:class kg:cls211_concept_country ;
+    sh:property [ sh:class kg:cls130_concept_currency ;
+            sh:maxCount 1 ;
+            sh:path kg:rel81_concept_countrycurrency ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel81_concept_countrycurrency .
+
+exs:RelShape_82 a sh:NodeShape ;
+    sh:class kg:cls151_concept_animal ;
+    sh:property [ sh:class kg:cls208_concept_disease ;
+            sh:path kg:rel82_concept_animaldevelopdisease ] ;
+    sh:targetSubjectsOf kg:rel82_concept_animaldevelopdisease .
+
+exs:RelShape_83 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls57_concept_llcoordinate ;
+            sh:maxCount 1 ;
+            sh:path kg:rel83_concept_latitudelongitude ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel83_concept_latitudelongitude .
+
+exs:RelShape_84 a sh:NodeShape ;
+    sh:class kg:cls247_concept_company ;
+    sh:property [ sh:class kg:cls247_concept_company ;
+            sh:maxCount 2 ;
+            sh:path kg:rel84_concept_companyalsoknownas ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel84_concept_companyalsoknownas .
+
+exs:RelShape_85 a sh:NodeShape ;
+    sh:class kg:cls106_concept_organization ;
+    sh:property [ sh:class kg:cls213_concept_stateorprovince ;
+            sh:maxCount 1 ;
+            sh:path kg:rel85_concept_organizationheadquarteredinstateorprovince ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel85_concept_organizationheadquarteredinstateorprovince .
+
+exs:RelShape_86 a sh:NodeShape ;
+    sh:class kg:cls45_concept_athlete ;
+    sh:property [ sh:class kg:cls45_concept_athlete ;
+            sh:path kg:rel86_concept_athletebeatathlete ] ;
+    sh:targetSubjectsOf kg:rel86_concept_athletebeatathlete .
+
+exs:RelShape_87 a sh:NodeShape ;
+    sh:class kg:cls106_concept_organization ;
+    sh:property [ sh:class kg:cls232_concept_person ;
+            sh:path kg:rel87_concept_organizationhiredperson ] ;
+    sh:targetSubjectsOf kg:rel87_concept_organizationhiredperson .
+
+exs:RelShape_88 a sh:NodeShape ;
+    sh:class kg:cls106_concept_organization ;
+    sh:property [ sh:class kg:cls232_concept_person ;
+            sh:maxCount 2 ;
+            sh:path kg:rel88_concept_organizationterminatedperson ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel88_concept_organizationterminatedperson .
+
+exs:RelShape_89 a sh:NodeShape ;
+    sh:class kg:cls151_concept_animal ;
+    sh:property [ sh:class kg:cls25_concept_vegetable ;
+            sh:path kg:rel89_concept_animaleatvegetable ] ;
+    sh:targetSubjectsOf kg:rel89_concept_animaleatvegetable .
+
+exs:RelShape_9 a sh:NodeShape ;
+    sh:class kg:cls263_concept_sportsgame ;
+    sh:property [ sh:class kg:cls110_concept_sportsteam ;
+            sh:maxCount 1 ;
+            sh:path kg:rel9_concept_sportsgamewinner ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel9_concept_sportsgamewinner .
+
+exs:RelShape_90 a sh:NodeShape ;
+    sh:class kg:cls151_concept_animal ;
+    sh:property [ sh:class kg:cls143_concept_insect ;
+            sh:path kg:rel90_concept_animalthatfeedoninsect ] ;
+    sh:targetSubjectsOf kg:rel90_concept_animalthatfeedoninsect .
+
+exs:RelShape_91 a sh:NodeShape ;
+    sh:class kg:cls109_concept_book ;
+    sh:property [ sh:class kg:cls99_concept_writer ;
+            sh:maxCount 2 ;
+            sh:path kg:rel91_concept_bookwriter ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel91_concept_bookwriter .
+
+exs:RelShape_92 a sh:NodeShape ;
+    sh:class kg:cls110_concept_sportsteam ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel92_concept_teamplaysincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel92_concept_teamplaysincity .
+
+exs:RelShape_93 a sh:NodeShape ;
+    sh:class kg:cls151_concept_animal ;
+    sh:property [ sh:class kg:cls38_concept_invertebrate ;
+            sh:path kg:rel93_concept_animalsuchasinvertebrate ] ;
+    sh:targetSubjectsOf kg:rel93_concept_animalsuchasinvertebrate .
+
+exs:RelShape_94 a sh:NodeShape ;
+    sh:class kg:cls45_concept_athlete ;
+    sh:property [ sh:class kg:cls64_concept_stadiumoreventvenue ;
+            sh:maxCount 1 ;
+            sh:path kg:rel94_concept_athletehomestadium ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel94_concept_athletehomestadium .
+
+exs:RelShape_95 a sh:NodeShape ;
+    sh:class kg:cls232_concept_person ;
+    sh:property [ sh:class kg:cls68_concept_nonneginteger ;
+            sh:maxCount 1 ;
+            sh:path kg:rel95_concept_persondiedatage ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel95_concept_persondiedatage .
+
+exs:RelShape_96 a sh:NodeShape ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel96_concept_proxyfor ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel96_concept_proxyfor .
+
+exs:RelShape_97 a sh:NodeShape ;
+    sh:class kg:cls240_concept_visualartist ;
+    sh:property [ sh:class kg:cls215_concept_visualartform ;
+            sh:path kg:rel97_concept_visualartistartform ] ;
+    sh:targetSubjectsOf kg:rel97_concept_visualartistartform .
+
+exs:RelShape_98 a sh:NodeShape ;
+    sh:class kg:cls140_concept_museum ;
+    sh:property [ sh:class kg:cls134_concept_city ;
+            sh:maxCount 1 ;
+            sh:path kg:rel98_concept_museumincity ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel98_concept_museumincity .
+
+exs:RelShape_99 a sh:NodeShape ;
+    sh:class kg:cls53_concept_academicfield ;
+    sh:property [ sh:class kg:cls246_concept_university ;
+            sh:path kg:rel99_concept_academicprogramatuniversity ] ;
+    sh:targetSubjectsOf kg:rel99_concept_academicprogramatuniversity .
+

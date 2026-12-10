@@ -1,0 +1,3221 @@
+@prefix exs: <http://example.org/shapes/> .
+@prefix kg: <http://example.org/kg/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+exs:RelShape_0 a sh:NodeShape ;
+    sh:class kg:cls171__http___dbpedia_org_ontology_Event_ ;
+    sh:property [ sh:class kg:cls171__http___dbpedia_org_ontology_Event_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel0__http___dbpedia_org_ontology_nextEvent_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel0__http___dbpedia_org_ontology_nextEvent_ .
+
+exs:RelShape_1 a sh:NodeShape ;
+    sh:class kg:cls267__http___dbpedia_org_ontology_University_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel1__http___dbpedia_org_ontology_athletics_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel1__http___dbpedia_org_ontology_athletics_ .
+
+exs:RelShape_10 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel10__http___dbpedia_org_ontology_parentOrganisation_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel10__http___dbpedia_org_ontology_parentOrganisation_ .
+
+exs:RelShape_100 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel100__http___dbpedia_org_ontology_deathPlace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel100__http___dbpedia_org_ontology_deathPlace_ .
+
+exs:RelShape_101 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel101__http___dbpedia_org_ontology_firstDriverCountry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel101__http___dbpedia_org_ontology_firstDriverCountry_ .
+
+exs:RelShape_102 a sh:NodeShape ;
+    sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+    sh:property [ sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel102__http___dbpedia_org_ontology_splitFromParty_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel102__http___dbpedia_org_ontology_splitFromParty_ .
+
+exs:RelShape_103 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel103__http___dbpedia_org_ontology_appointer_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel103__http___dbpedia_org_ontology_appointer_ .
+
+exs:RelShape_104 a sh:NodeShape ;
+    sh:class kg:cls234__http___dbpedia_org_ontology_ArchitecturalStructure_ ;
+    sh:targetSubjectsOf kg:rel104__http___dbpedia_org_ontology_architecturalStyle_ .
+
+exs:RelShape_105 a sh:NodeShape ;
+    sh:class kg:cls22__http___dbpedia_org_ontology_Broadcaster_ ;
+    sh:property [ sh:class kg:cls22__http___dbpedia_org_ontology_Broadcaster_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel105__http___dbpedia_org_ontology_network_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel105__http___dbpedia_org_ontology_network_ .
+
+exs:RelShape_106 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel106__http___dbpedia_org_ontology_county_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel106__http___dbpedia_org_ontology_county_ .
+
+exs:RelShape_107 a sh:NodeShape ;
+    sh:class kg:cls219__http___dbpedia_org_ontology_SportsEvent_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel107__http___dbpedia_org_ontology_bronzeMedalist_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel107__http___dbpedia_org_ontology_bronzeMedalist_ .
+
+exs:RelShape_108 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls49__http___dbpedia_org_ontology_EducationalInstitution_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel108__http___dbpedia_org_ontology_almaMater_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel108__http___dbpedia_org_ontology_almaMater_ .
+
+exs:RelShape_109 a sh:NodeShape ;
+    sh:class kg:cls104__http___dbpedia_org_ontology_Single_ ;
+    sh:property [ sh:class kg:cls195__http___dbpedia_org_ontology_MusicalArtist_ ;
+            sh:path kg:rel109__http___dbpedia_org_ontology_musicalArtist_ ] ;
+    sh:targetSubjectsOf kg:rel109__http___dbpedia_org_ontology_musicalArtist_ .
+
+exs:RelShape_11 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel11__http___dbpedia_org_ontology_deputy_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel11__http___dbpedia_org_ontology_deputy_ .
+
+exs:RelShape_110 a sh:NodeShape ;
+    sh:class kg:cls153__http___dbpedia_org_ontology_IceHockeyPlayer_ ;
+    sh:property [ sh:class kg:cls1__http___dbpedia_org_ontology_HockeyTeam_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel110__http___dbpedia_org_ontology_whaDraftTeam_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel110__http___dbpedia_org_ontology_whaDraftTeam_ .
+
+exs:RelShape_111 a sh:NodeShape ;
+    sh:class kg:cls81__http___dbpedia_org_ontology_Legislature_ ;
+    sh:property [ sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel111__http___dbpedia_org_ontology_politicalPartyOfLeader_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel111__http___dbpedia_org_ontology_politicalPartyOfLeader_ .
+
+exs:RelShape_112 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel112__http___dbpedia_org_ontology_state_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel112__http___dbpedia_org_ontology_state_ .
+
+exs:RelShape_113 a sh:NodeShape ;
+    sh:class kg:cls22__http___dbpedia_org_ontology_Broadcaster_ ;
+    sh:property [ sh:class kg:cls272__http___dbpedia_org_ontology_BroadcastNetwork_ ;
+            sh:path kg:rel113__http___dbpedia_org_ontology_broadcastNetwork_ ] ;
+    sh:targetSubjectsOf kg:rel113__http___dbpedia_org_ontology_broadcastNetwork_ .
+
+exs:RelShape_114 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel114__http___dbpedia_org_ontology_intercommunality_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel114__http___dbpedia_org_ontology_intercommunality_ .
+
+exs:RelShape_115 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel115__http___dbpedia_org_ontology_narrator_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel115__http___dbpedia_org_ontology_narrator_ .
+
+exs:RelShape_116 a sh:NodeShape ;
+    sh:class kg:cls96__http___dbpedia_org_ontology_TelevisionShow_ ;
+    sh:property [ sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel116__http___dbpedia_org_ontology_openingTheme_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel116__http___dbpedia_org_ontology_openingTheme_ .
+
+exs:RelShape_117 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls108__http___dbpedia_org_ontology_Company_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel117__http___dbpedia_org_ontology_owningCompany_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel117__http___dbpedia_org_ontology_owningCompany_ .
+
+exs:RelShape_118 a sh:NodeShape ;
+    sh:class kg:cls27__http___dbpedia_org_ontology_CollegeCoach_ ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:path kg:rel118__http___dbpedia_org_ontology_coachedTeam_ ] ;
+    sh:targetSubjectsOf kg:rel118__http___dbpedia_org_ontology_coachedTeam_ .
+
+exs:RelShape_119 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:path kg:rel119__http___dbpedia_org_ontology_location_ ] ;
+    sh:targetSubjectsOf kg:rel119__http___dbpedia_org_ontology_location_ .
+
+exs:RelShape_12 a sh:NodeShape ;
+    sh:class kg:cls22__http___dbpedia_org_ontology_Broadcaster_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel12__http___dbpedia_org_ontology_broadcastArea_ ] ;
+    sh:targetSubjectsOf kg:rel12__http___dbpedia_org_ontology_broadcastArea_ .
+
+exs:RelShape_120 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel120__http___dbpedia_org_ontology_category_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel120__http___dbpedia_org_ontology_category_ .
+
+exs:RelShape_121 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:path kg:rel121__http___dbpedia_org_ontology_institution_ ] ;
+    sh:targetSubjectsOf kg:rel121__http___dbpedia_org_ontology_institution_ .
+
+exs:RelShape_122 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls92__http___dbpedia_org_ontology_Colour_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel122__http___dbpedia_org_ontology_colour_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel122__http___dbpedia_org_ontology_colour_ .
+
+exs:RelShape_123 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel123__http___dbpedia_org_ontology_lowestPlace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel123__http___dbpedia_org_ontology_lowestPlace_ .
+
+exs:RelShape_124 a sh:NodeShape ;
+    sh:class kg:cls78__http___dbpedia_org_ontology_Band_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel124__http___dbpedia_org_ontology_bandMember_ ] ;
+    sh:targetSubjectsOf kg:rel124__http___dbpedia_org_ontology_bandMember_ .
+
+exs:RelShape_125 a sh:NodeShape ;
+    sh:class kg:cls241__http___dbpedia_org_ontology_RaceHorse_ ;
+    sh:property [ sh:class kg:cls173__http___dbpedia_org_ontology_Jockey_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel125__http___dbpedia_org_ontology_jockey_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel125__http___dbpedia_org_ontology_jockey_ .
+
+exs:RelShape_126 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel126__http___dbpedia_org_ontology_secondCommander_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel126__http___dbpedia_org_ontology_secondCommander_ .
+
+exs:RelShape_127 a sh:NodeShape ;
+    sh:class kg:cls205__http___dbpedia_org_ontology_TelevisionEpisode_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel127__http___dbpedia_org_ontology_photographer_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel127__http___dbpedia_org_ontology_photographer_ .
+
+exs:RelShape_128 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls115__http___dbpedia_org_ontology_Stadium_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel128__http___dbpedia_org_ontology_stadium_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel128__http___dbpedia_org_ontology_stadium_ .
+
+exs:RelShape_129 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel129__http___dbpedia_org_ontology_aircraftTrainer_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel129__http___dbpedia_org_ontology_aircraftTrainer_ .
+
+exs:RelShape_13 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls94__http___dbpedia_org_ontology_City_ ;
+            sh:path kg:rel13__http___dbpedia_org_ontology_foundationPlace_ ] ;
+    sh:targetSubjectsOf kg:rel13__http___dbpedia_org_ontology_foundationPlace_ .
+
+exs:RelShape_130 a sh:NodeShape ;
+    sh:class kg:cls235__http___dbpedia_org_ontology_RouteOfTransportation_ ;
+    sh:property [ sh:class kg:cls235__http___dbpedia_org_ontology_RouteOfTransportation_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel130__http___dbpedia_org_ontology_routeEnd_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel130__http___dbpedia_org_ontology_routeEnd_ .
+
+exs:RelShape_131 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel131__http___dbpedia_org_ontology_thirdDriverCountry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel131__http___dbpedia_org_ontology_thirdDriverCountry_ .
+
+exs:RelShape_132 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel132__http___dbpedia_org_ontology_border_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel132__http___dbpedia_org_ontology_border_ .
+
+exs:RelShape_133 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel133__http___dbpedia_org_ontology_aircraftHelicopterAttack_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel133__http___dbpedia_org_ontology_aircraftHelicopterAttack_ .
+
+exs:RelShape_134 a sh:NodeShape ;
+    sh:class kg:cls130__http___dbpedia_org_ontology_VideoGame_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel134__http___dbpedia_org_ontology_gameArtist_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel134__http___dbpedia_org_ontology_gameArtist_ .
+
+exs:RelShape_135 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls108__http___dbpedia_org_ontology_Company_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel135__http___dbpedia_org_ontology_parentCompany_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel135__http___dbpedia_org_ontology_parentCompany_ .
+
+exs:RelShape_136 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel136__http___dbpedia_org_ontology_highestState_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel136__http___dbpedia_org_ontology_highestState_ .
+
+exs:RelShape_137 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls285__http___dbpedia_org_ontology_EthnicGroup_ ;
+            sh:path kg:rel137__http___dbpedia_org_ontology_ethnicGroup_ ] ;
+    sh:targetSubjectsOf kg:rel137__http___dbpedia_org_ontology_ethnicGroup_ .
+
+exs:RelShape_138 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel138__http___dbpedia_org_ontology_biome_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel138__http___dbpedia_org_ontology_biome_ .
+
+exs:RelShape_139 a sh:NodeShape ;
+    sh:class kg:cls216__http___dbpedia_org_ontology_Canal_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel139__http___dbpedia_org_ontology_endPoint_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel139__http___dbpedia_org_ontology_endPoint_ .
+
+exs:RelShape_14 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel14__http___dbpedia_org_ontology_taoiseach_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel14__http___dbpedia_org_ontology_taoiseach_ .
+
+exs:RelShape_140 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel140__http___dbpedia_org_ontology_managementPlace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel140__http___dbpedia_org_ontology_managementPlace_ .
+
+exs:RelShape_141 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel141__http___dbpedia_org_ontology_subsequentWork_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel141__http___dbpedia_org_ontology_subsequentWork_ .
+
+exs:RelShape_142 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel142__http___dbpedia_org_ontology_aircraftHelicopterUtility_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel142__http___dbpedia_org_ontology_aircraftHelicopterUtility_ .
+
+exs:RelShape_143 a sh:NodeShape ;
+    sh:property [ sh:maxCount 3 ;
+            sh:path kg:rel143__http___dbpedia_org_ontology_operator_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel143__http___dbpedia_org_ontology_operator_ .
+
+exs:RelShape_144 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel144__http___dbpedia_org_ontology_unitaryAuthority_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel144__http___dbpedia_org_ontology_unitaryAuthority_ .
+
+exs:RelShape_145 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel145__http___dbpedia_org_ontology_nearestCity_ ] ;
+    sh:targetSubjectsOf kg:rel145__http___dbpedia_org_ontology_nearestCity_ .
+
+exs:RelShape_146 a sh:NodeShape ;
+    sh:class kg:cls223__http___dbpedia_org_ontology_Species_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel146__http___dbpedia_org_ontology_phylum_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel146__http___dbpedia_org_ontology_phylum_ .
+
+exs:RelShape_147 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls116__http___dbpedia_org_ontology_Currency_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel147__http___dbpedia_org_ontology_currency_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel147__http___dbpedia_org_ontology_currency_ .
+
+exs:RelShape_148 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel148__http___dbpedia_org_ontology_district_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel148__http___dbpedia_org_ontology_district_ .
+
+exs:RelShape_149 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls94__http___dbpedia_org_ontology_City_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel149__http___dbpedia_org_ontology_capital_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel149__http___dbpedia_org_ontology_capital_ .
+
+exs:RelShape_15 a sh:NodeShape ;
+    sh:class kg:cls235__http___dbpedia_org_ontology_RouteOfTransportation_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel15__http___dbpedia_org_ontology_typeOfElectrification_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel15__http___dbpedia_org_ontology_typeOfElectrification_ .
+
+exs:RelShape_150 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel150__http___dbpedia_org_ontology_chairman_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel150__http___dbpedia_org_ontology_chairman_ .
+
+exs:RelShape_151 a sh:NodeShape ;
+    sh:class kg:cls263__http___dbpedia_org_ontology_Architect_ ;
+    sh:property [ sh:class kg:cls14__http___dbpedia_org_ontology_Building_ ;
+            sh:path kg:rel151__http___dbpedia_org_ontology_significantBuilding_ ] ;
+    sh:targetSubjectsOf kg:rel151__http___dbpedia_org_ontology_significantBuilding_ .
+
+exs:RelShape_152 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel152__http___dbpedia_org_ontology_neighboringMunicipality_ ] ;
+    sh:targetSubjectsOf kg:rel152__http___dbpedia_org_ontology_neighboringMunicipality_ .
+
+exs:RelShape_153 a sh:NodeShape ;
+    sh:class kg:cls243__http___dbpedia_org_ontology_RecordLabel_ ;
+    sh:property [ sh:class kg:cls108__http___dbpedia_org_ontology_Company_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel153__http___dbpedia_org_ontology_distributingCompany_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel153__http___dbpedia_org_ontology_distributingCompany_ .
+
+exs:RelShape_154 a sh:NodeShape ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel154__http___dbpedia_org_ontology_source_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel154__http___dbpedia_org_ontology_source_ .
+
+exs:RelShape_155 a sh:NodeShape ;
+    sh:class kg:cls30__http___dbpedia_org_ontology_Saint_ ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:path kg:rel155__http___dbpedia_org_ontology_veneratedIn_ ] ;
+    sh:targetSubjectsOf kg:rel155__http___dbpedia_org_ontology_veneratedIn_ .
+
+exs:RelShape_156 a sh:NodeShape ;
+    sh:class kg:cls170__http___dbpedia_org_ontology_Musical_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel156__http___dbpedia_org_ontology_musicBy_ ] ;
+    sh:targetSubjectsOf kg:rel156__http___dbpedia_org_ontology_musicBy_ .
+
+exs:RelShape_157 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+            sh:path kg:rel157__http___dbpedia_org_ontology_producer_ ] ;
+    sh:targetSubjectsOf kg:rel157__http___dbpedia_org_ontology_producer_ .
+
+exs:RelShape_158 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel158__http___dbpedia_org_ontology_manufacturer_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel158__http___dbpedia_org_ontology_manufacturer_ .
+
+exs:RelShape_159 a sh:NodeShape ;
+    sh:class kg:cls111__http___dbpedia_org_ontology_School_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel159__http___dbpedia_org_ontology_schoolBoard_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel159__http___dbpedia_org_ontology_schoolBoard_ .
+
+exs:RelShape_16 a sh:NodeShape ;
+    sh:class kg:cls104__http___dbpedia_org_ontology_Single_ ;
+    sh:property [ sh:class kg:cls78__http___dbpedia_org_ontology_Band_ ;
+            sh:path kg:rel16__http___dbpedia_org_ontology_musicalBand_ ] ;
+    sh:targetSubjectsOf kg:rel16__http___dbpedia_org_ontology_musicalBand_ .
+
+exs:RelShape_160 a sh:NodeShape ;
+    sh:class kg:cls243__http___dbpedia_org_ontology_RecordLabel_ ;
+    sh:property [ sh:class kg:cls243__http___dbpedia_org_ontology_RecordLabel_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel160__http___dbpedia_org_ontology_distributingLabel_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel160__http___dbpedia_org_ontology_distributingLabel_ .
+
+exs:RelShape_161 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel161__http___dbpedia_org_ontology_influenced_ .
+
+exs:RelShape_162 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel162__http___dbpedia_org_ontology_largestSettlement_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel162__http___dbpedia_org_ontology_largestSettlement_ .
+
+exs:RelShape_163 a sh:NodeShape ;
+    sh:class kg:cls22__http___dbpedia_org_ontology_Broadcaster_ ;
+    sh:property [ sh:class kg:cls22__http___dbpedia_org_ontology_Broadcaster_ ;
+            sh:path kg:rel163__http___dbpedia_org_ontology_sisterStation_ ] ;
+    sh:targetSubjectsOf kg:rel163__http___dbpedia_org_ontology_sisterStation_ .
+
+exs:RelShape_164 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel164__http___dbpedia_org_ontology_type_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel164__http___dbpedia_org_ontology_type_ .
+
+exs:RelShape_165 a sh:NodeShape ;
+    sh:class kg:cls164__http___dbpedia_org_ontology_SpaceMission_ ;
+    sh:property [ sh:class kg:cls14__http___dbpedia_org_ontology_Building_ ;
+            sh:path kg:rel165__http___dbpedia_org_ontology_launchSite_ ] ;
+    sh:targetSubjectsOf kg:rel165__http___dbpedia_org_ontology_launchSite_ .
+
+exs:RelShape_166 a sh:NodeShape ;
+    sh:class kg:cls166__http___dbpedia_org_ontology_Animal_ ;
+    sh:property [ sh:class kg:cls166__http___dbpedia_org_ontology_Animal_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel166__http___dbpedia_org_ontology_sire_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel166__http___dbpedia_org_ontology_sire_ .
+
+exs:RelShape_167 a sh:NodeShape ;
+    sh:class kg:cls227__http___dbpedia_org_ontology_Athlete_ ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel167__http___dbpedia_org_ontology_draftTeam_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel167__http___dbpedia_org_ontology_draftTeam_ .
+
+exs:RelShape_168 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel168__http___dbpedia_org_ontology_leaderName_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel168__http___dbpedia_org_ontology_leaderName_ .
+
+exs:RelShape_169 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel169__http___dbpedia_org_ontology_arrondissement_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel169__http___dbpedia_org_ontology_arrondissement_ .
+
+exs:RelShape_17 a sh:NodeShape ;
+    sh:class kg:cls160__http___dbpedia_org_ontology_WineRegion_ ;
+    sh:property [ sh:class kg:cls160__http___dbpedia_org_ontology_WineRegion_ ;
+            sh:path kg:rel17__http___dbpedia_org_ontology_isPartOfWineRegion_ ] ;
+    sh:targetSubjectsOf kg:rel17__http___dbpedia_org_ontology_isPartOfWineRegion_ .
+
+exs:RelShape_170 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel170__http___dbpedia_org_ontology_aircraftInterceptor_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel170__http___dbpedia_org_ontology_aircraftInterceptor_ .
+
+exs:RelShape_171 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel171__http___dbpedia_org_ontology_aircraftAttack_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel171__http___dbpedia_org_ontology_aircraftAttack_ .
+
+exs:RelShape_172 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:class kg:cls80__http___dbpedia_org_ontology_Province_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel172__http___dbpedia_org_ontology_province_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel172__http___dbpedia_org_ontology_province_ .
+
+exs:RelShape_173 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel173__http___dbpedia_org_ontology_daylightSavingTimeZone_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel173__http___dbpedia_org_ontology_daylightSavingTimeZone_ .
+
+exs:RelShape_174 a sh:NodeShape ;
+    sh:class kg:cls261__http___dbpedia_org_ontology_Airline_ ;
+    sh:property [ sh:class kg:cls151__http___dbpedia_org_ontology_Airport_ ;
+            sh:path kg:rel174__http___dbpedia_org_ontology_targetAirport_ ] ;
+    sh:targetSubjectsOf kg:rel174__http___dbpedia_org_ontology_targetAirport_ .
+
+exs:RelShape_175 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls30__http___dbpedia_org_ontology_Saint_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel175__http___dbpedia_org_ontology_saint_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel175__http___dbpedia_org_ontology_saint_ .
+
+exs:RelShape_176 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel176__http___dbpedia_org_ontology_aircraftFighter_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel176__http___dbpedia_org_ontology_aircraftFighter_ .
+
+exs:RelShape_177 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel177__http___dbpedia_org_ontology_thirdCommander_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel177__http___dbpedia_org_ontology_thirdCommander_ .
+
+exs:RelShape_178 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel178__http___dbpedia_org_ontology_pastMember_ ] ;
+    sh:targetSubjectsOf kg:rel178__http___dbpedia_org_ontology_pastMember_ .
+
+exs:RelShape_179 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel179__http___dbpedia_org_ontology_executiveProducer_ ] ;
+    sh:targetSubjectsOf kg:rel179__http___dbpedia_org_ontology_executiveProducer_ .
+
+exs:RelShape_18 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel18__http___dbpedia_org_ontology_owningOrganisation_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel18__http___dbpedia_org_ontology_owningOrganisation_ .
+
+exs:RelShape_180 a sh:NodeShape ;
+    sh:class kg:cls211__http___dbpedia_org_ontology_BodyOfWater_ ;
+    sh:property [ sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+            sh:path kg:rel180__http___dbpedia_org_ontology_inflow_ ] ;
+    sh:targetSubjectsOf kg:rel180__http___dbpedia_org_ontology_inflow_ .
+
+exs:RelShape_181 a sh:NodeShape ;
+    sh:class kg:cls15__http___dbpedia_org_ontology_WrestlingEvent_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel181__http___dbpedia_org_ontology_promotion_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel181__http___dbpedia_org_ontology_promotion_ .
+
+exs:RelShape_182 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel182__http___dbpedia_org_ontology_governingBody_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel182__http___dbpedia_org_ontology_governingBody_ .
+
+exs:RelShape_183 a sh:NodeShape ;
+    sh:class kg:cls276__http___dbpedia_org_ontology_WrittenWork_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel183__http___dbpedia_org_ontology_mediaType_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel183__http___dbpedia_org_ontology_mediaType_ .
+
+exs:RelShape_184 a sh:NodeShape ;
+    sh:class kg:cls5__http___dbpedia_org_ontology_FormulaOneRacer_ ;
+    sh:property [ sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel184__http___dbpedia_org_ontology_lastWin_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel184__http___dbpedia_org_ontology_lastWin_ .
+
+exs:RelShape_185 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel185__http___dbpedia_org_ontology_poleDriverTeam_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel185__http___dbpedia_org_ontology_poleDriverTeam_ .
+
+exs:RelShape_186 a sh:NodeShape ;
+    sh:class kg:cls65__http___dbpedia_org_ontology_FictionalCharacter_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel186__http___dbpedia_org_ontology_lastAppearance_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel186__http___dbpedia_org_ontology_lastAppearance_ .
+
+exs:RelShape_187 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel187__http___dbpedia_org_ontology_sourceConfluenceState_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel187__http___dbpedia_org_ontology_sourceConfluenceState_ .
+
+exs:RelShape_188 a sh:NodeShape ;
+    sh:class kg:cls3__http___dbpedia_org_ontology_Rocket_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel188__http___dbpedia_org_ontology_countryOrigin_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel188__http___dbpedia_org_ontology_countryOrigin_ .
+
+exs:RelShape_189 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls58__http___dbpedia_org_ontology_MilitaryConflict_ ;
+            sh:path kg:rel189__http___dbpedia_org_ontology_battle_ ] ;
+    sh:targetSubjectsOf kg:rel189__http___dbpedia_org_ontology_battle_ .
+
+exs:RelShape_19 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel19__http___dbpedia_org_ontology_fastestDriverCountry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel19__http___dbpedia_org_ontology_fastestDriverCountry_ .
+
+exs:RelShape_190 a sh:NodeShape ;
+    sh:class kg:cls216__http___dbpedia_org_ontology_Canal_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel190__http___dbpedia_org_ontology_startPoint_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel190__http___dbpedia_org_ontology_startPoint_ .
+
+exs:RelShape_191 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls225__http___dbpedia_org_ontology_PersonFunction_ ;
+            sh:path kg:rel191__http___dbpedia_org_ontology_occupation_ ] ;
+    sh:targetSubjectsOf kg:rel191__http___dbpedia_org_ontology_occupation_ .
+
+exs:RelShape_192 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel192__http___dbpedia_org_ontology_sourceConfluenceRegion_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel192__http___dbpedia_org_ontology_sourceConfluenceRegion_ .
+
+exs:RelShape_193 a sh:NodeShape ;
+    sh:class kg:cls216__http___dbpedia_org_ontology_Canal_ ;
+    sh:property [ sh:class kg:cls216__http___dbpedia_org_ontology_Canal_ ;
+            sh:path kg:rel193__http___dbpedia_org_ontology_hasJunctionWith_ ] ;
+    sh:targetSubjectsOf kg:rel193__http___dbpedia_org_ontology_hasJunctionWith_ .
+
+exs:RelShape_194 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls271__http___dbpedia_org_ontology_SportsLeague_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel194__http___dbpedia_org_ontology_league_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel194__http___dbpedia_org_ontology_league_ .
+
+exs:RelShape_195 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel195__http___dbpedia_org_ontology_voice_ ] ;
+    sh:targetSubjectsOf kg:rel195__http___dbpedia_org_ontology_voice_ .
+
+exs:RelShape_196 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:targetSubjectsOf kg:rel196__http___dbpedia_org_ontology_map_ .
+
+exs:RelShape_197 a sh:NodeShape ;
+    sh:class kg:cls273__http___dbpedia_org_ontology_College_ ;
+    sh:property [ sh:class kg:cls273__http___dbpedia_org_ontology_College_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel197__http___dbpedia_org_ontology_sisterCollege_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel197__http___dbpedia_org_ontology_sisterCollege_ .
+
+exs:RelShape_198 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls161__http___dbpedia_org_ontology_Mountain_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel198__http___dbpedia_org_ontology_mouthMountain_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel198__http___dbpedia_org_ontology_mouthMountain_ .
+
+exs:RelShape_199 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel199__http___dbpedia_org_ontology_partner_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel199__http___dbpedia_org_ontology_partner_ .
+
+exs:RelShape_2 a sh:NodeShape ;
+    sh:class kg:cls111__http___dbpedia_org_ontology_School_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel2__http___dbpedia_org_ontology_grades_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel2__http___dbpedia_org_ontology_grades_ .
+
+exs:RelShape_20 a sh:NodeShape ;
+    sh:class kg:cls221__http___dbpedia_org_ontology_OfficeHolder_ ;
+    sh:property [ sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel20__http___dbpedia_org_ontology_otherParty_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel20__http___dbpedia_org_ontology_otherParty_ .
+
+exs:RelShape_200 a sh:NodeShape ;
+    sh:class kg:cls193__http___dbpedia_org_ontology_Settlement_ ;
+    sh:property [ sh:class kg:cls193__http___dbpedia_org_ontology_Settlement_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel200__http___dbpedia_org_ontology_canton_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel200__http___dbpedia_org_ontology_canton_ .
+
+exs:RelShape_201 a sh:NodeShape ;
+    sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel201__http___dbpedia_org_ontology_europeanAffiliation_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel201__http___dbpedia_org_ontology_europeanAffiliation_ .
+
+exs:RelShape_202 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel202__http___dbpedia_org_ontology_notableIdea_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel202__http___dbpedia_org_ontology_notableIdea_ .
+
+exs:RelShape_203 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls41__http___dbpedia_org_ontology_Genre_ ;
+            sh:path kg:rel203__http___dbpedia_org_ontology_genre_ ] ;
+    sh:targetSubjectsOf kg:rel203__http___dbpedia_org_ontology_genre_ .
+
+exs:RelShape_204 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel204__http___dbpedia_org_ontology_metropolitanBorough_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel204__http___dbpedia_org_ontology_metropolitanBorough_ .
+
+exs:RelShape_205 a sh:NodeShape ;
+    sh:class kg:cls261__http___dbpedia_org_ontology_Airline_ ;
+    sh:property [ sh:class kg:cls151__http___dbpedia_org_ontology_Airport_ ;
+            sh:path kg:rel205__http___dbpedia_org_ontology_hubAirport_ ] ;
+    sh:targetSubjectsOf kg:rel205__http___dbpedia_org_ontology_hubAirport_ .
+
+exs:RelShape_206 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel206__http___dbpedia_org_ontology_thirdDriver_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel206__http___dbpedia_org_ontology_thirdDriver_ .
+
+exs:RelShape_207 a sh:NodeShape ;
+    sh:class kg:cls235__http___dbpedia_org_ontology_RouteOfTransportation_ ;
+    sh:targetSubjectsOf kg:rel207__http___dbpedia_org_ontology_railwayRollingStock_ .
+
+exs:RelShape_208 a sh:NodeShape ;
+    sh:class kg:cls261__http___dbpedia_org_ontology_Airline_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel208__http___dbpedia_org_ontology_destination_ ] ;
+    sh:targetSubjectsOf kg:rel208__http___dbpedia_org_ontology_destination_ .
+
+exs:RelShape_209 a sh:NodeShape ;
+    sh:class kg:cls122__http___dbpedia_org_ontology_MilitaryPerson_ ;
+    sh:property [ sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel209__http___dbpedia_org_ontology_militaryBranch_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel209__http___dbpedia_org_ontology_militaryBranch_ .
+
+exs:RelShape_21 a sh:NodeShape ;
+    sh:class kg:cls223__http___dbpedia_org_ontology_Species_ ;
+    sh:property [ sh:class kg:cls223__http___dbpedia_org_ontology_Species_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel21__http___dbpedia_org_ontology_species_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel21__http___dbpedia_org_ontology_species_ .
+
+exs:RelShape_210 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls10__http___dbpedia_org_ontology_Actor_ ;
+            sh:path kg:rel210__http___dbpedia_org_ontology_starring_ ] ;
+    sh:targetSubjectsOf kg:rel210__http___dbpedia_org_ontology_starring_ .
+
+exs:RelShape_211 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel211__http___dbpedia_org_ontology_councilArea_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel211__http___dbpedia_org_ontology_councilArea_ .
+
+exs:RelShape_212 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel212__http___dbpedia_org_ontology_firstDriverTeam_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel212__http___dbpedia_org_ontology_firstDriverTeam_ .
+
+exs:RelShape_213 a sh:NodeShape ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel213__http___dbpedia_org_ontology_division_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel213__http___dbpedia_org_ontology_division_ .
+
+exs:RelShape_214 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:path kg:rel214__http___dbpedia_org_ontology_subregion_ ] ;
+    sh:targetSubjectsOf kg:rel214__http___dbpedia_org_ontology_subregion_ .
+
+exs:RelShape_215 a sh:NodeShape ;
+    sh:class kg:cls227__http___dbpedia_org_ontology_Athlete_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel215__http___dbpedia_org_ontology_trainer_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel215__http___dbpedia_org_ontology_trainer_ .
+
+exs:RelShape_216 a sh:NodeShape ;
+    sh:class kg:cls49__http___dbpedia_org_ontology_EducationalInstitution_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel216__http___dbpedia_org_ontology_dean_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel216__http___dbpedia_org_ontology_dean_ .
+
+exs:RelShape_217 a sh:NodeShape ;
+    sh:class kg:cls218__http___dbpedia_org_ontology_Film_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel217__http___dbpedia_org_ontology_director_ ] ;
+    sh:targetSubjectsOf kg:rel217__http___dbpedia_org_ontology_director_ .
+
+exs:RelShape_218 a sh:NodeShape ;
+    sh:class kg:cls109__http___dbpedia_org_ontology_MusicGenre_ ;
+    sh:property [ sh:class kg:cls109__http___dbpedia_org_ontology_MusicGenre_ ;
+            sh:path kg:rel218__http___dbpedia_org_ontology_derivative_ ] ;
+    sh:targetSubjectsOf kg:rel218__http___dbpedia_org_ontology_derivative_ .
+
+exs:RelShape_219 a sh:NodeShape ;
+    sh:class kg:cls81__http___dbpedia_org_ontology_Legislature_ ;
+    sh:property [ sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+            sh:path kg:rel219__http___dbpedia_org_ontology_politicalPartyInLegislature_ ] ;
+    sh:targetSubjectsOf kg:rel219__http___dbpedia_org_ontology_politicalPartyInLegislature_ .
+
+exs:RelShape_22 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:class kg:cls161__http___dbpedia_org_ontology_Mountain_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel22__http___dbpedia_org_ontology_governmentMountain_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel22__http___dbpedia_org_ontology_governmentMountain_ .
+
+exs:RelShape_220 a sh:NodeShape ;
+    sh:class kg:cls225__http___dbpedia_org_ontology_PersonFunction_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel220__http___dbpedia_org_ontology_person_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel220__http___dbpedia_org_ontology_person_ .
+
+exs:RelShape_221 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel221__http___dbpedia_org_ontology_notableCommander_ ] ;
+    sh:targetSubjectsOf kg:rel221__http___dbpedia_org_ontology_notableCommander_ .
+
+exs:RelShape_222 a sh:NodeShape ;
+    sh:class kg:cls109__http___dbpedia_org_ontology_MusicGenre_ ;
+    sh:property [ sh:class kg:cls109__http___dbpedia_org_ontology_MusicGenre_ ;
+            sh:path kg:rel222__http___dbpedia_org_ontology_musicFusionGenre_ ] ;
+    sh:targetSubjectsOf kg:rel222__http___dbpedia_org_ontology_musicFusionGenre_ .
+
+exs:RelShape_223 a sh:NodeShape ;
+    sh:class kg:cls77__http___dbpedia_org_ontology_Food_ ;
+    sh:targetSubjectsOf kg:rel223__http___dbpedia_org_ontology_ingredient_ .
+
+exs:RelShape_224 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel224__http___dbpedia_org_ontology_chancellor_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel224__http___dbpedia_org_ontology_chancellor_ .
+
+exs:RelShape_225 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel225__http___dbpedia_org_ontology_sportGoverningBody_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel225__http___dbpedia_org_ontology_sportGoverningBody_ .
+
+exs:RelShape_226 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel226__http___dbpedia_org_ontology_lieutenancyArea_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel226__http___dbpedia_org_ontology_lieutenancyArea_ .
+
+exs:RelShape_227 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel227__http___dbpedia_org_ontology_government_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel227__http___dbpedia_org_ontology_government_ .
+
+exs:RelShape_228 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel228__http___dbpedia_org_ontology_vicePresident_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel228__http___dbpedia_org_ontology_vicePresident_ .
+
+exs:RelShape_229 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:path kg:rel229__http___dbpedia_org_ontology_regionServed_ ] ;
+    sh:targetSubjectsOf kg:rel229__http___dbpedia_org_ontology_regionServed_ .
+
+exs:RelShape_23 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:targetSubjectsOf kg:rel23__http___dbpedia_org_ontology_product_ .
+
+exs:RelShape_230 a sh:NodeShape ;
+    sh:class kg:cls235__http___dbpedia_org_ontology_RouteOfTransportation_ ;
+    sh:property [ sh:class kg:cls235__http___dbpedia_org_ontology_RouteOfTransportation_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel230__http___dbpedia_org_ontology_routeStart_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel230__http___dbpedia_org_ontology_routeStart_ .
+
+exs:RelShape_231 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel231__http___dbpedia_org_ontology_party_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel231__http___dbpedia_org_ontology_party_ .
+
+exs:RelShape_232 a sh:NodeShape ;
+    sh:class kg:cls49__http___dbpedia_org_ontology_EducationalInstitution_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel232__http___dbpedia_org_ontology_alumni_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel232__http___dbpedia_org_ontology_alumni_ .
+
+exs:RelShape_233 a sh:NodeShape ;
+    sh:class kg:cls109__http___dbpedia_org_ontology_MusicGenre_ ;
+    sh:property [ sh:class kg:cls109__http___dbpedia_org_ontology_MusicGenre_ ;
+            sh:path kg:rel233__http___dbpedia_org_ontology_stylisticOrigin_ ] ;
+    sh:targetSubjectsOf kg:rel233__http___dbpedia_org_ontology_stylisticOrigin_ .
+
+exs:RelShape_234 a sh:NodeShape ;
+    sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel234__http___dbpedia_org_ontology_manager_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel234__http___dbpedia_org_ontology_manager_ .
+
+exs:RelShape_235 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls243__http___dbpedia_org_ontology_RecordLabel_ ;
+            sh:path kg:rel235__http___dbpedia_org_ontology_recordLabel_ ] ;
+    sh:targetSubjectsOf kg:rel235__http___dbpedia_org_ontology_recordLabel_ .
+
+exs:RelShape_236 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel236__http___dbpedia_org_ontology_anthem_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel236__http___dbpedia_org_ontology_anthem_ .
+
+exs:RelShape_237 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel237__http___dbpedia_org_ontology_related_ .
+
+exs:RelShape_238 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel238__http___dbpedia_org_ontology_creator_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel238__http___dbpedia_org_ontology_creator_ .
+
+exs:RelShape_239 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel239__http___dbpedia_org_ontology_founder_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel239__http___dbpedia_org_ontology_founder_ .
+
+exs:RelShape_24 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls117__http___dbpedia_org_ontology_Language_ ;
+            sh:path kg:rel24__http___dbpedia_org_ontology_regionalLanguage_ ] ;
+    sh:targetSubjectsOf kg:rel24__http___dbpedia_org_ontology_regionalLanguage_ .
+
+exs:RelShape_240 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel240__http___dbpedia_org_ontology_foundedBy_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel240__http___dbpedia_org_ontology_foundedBy_ .
+
+exs:RelShape_241 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel241__http___dbpedia_org_ontology_aircraftRecon_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel241__http___dbpedia_org_ontology_aircraftRecon_ .
+
+exs:RelShape_242 a sh:NodeShape ;
+    sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+    sh:property [ sh:class kg:cls108__http___dbpedia_org_ontology_Company_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel242__http___dbpedia_org_ontology_designCompany_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel242__http___dbpedia_org_ontology_designCompany_ .
+
+exs:RelShape_243 a sh:NodeShape ;
+    sh:property [ sh:maxCount 3 ;
+            sh:path kg:rel243__http___dbpedia_org_ontology_honours_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel243__http___dbpedia_org_ontology_honours_ .
+
+exs:RelShape_244 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel244__http___dbpedia_org_ontology_lieutenant_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel244__http___dbpedia_org_ontology_lieutenant_ .
+
+exs:RelShape_245 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:targetSubjectsOf kg:rel245__http___dbpedia_org_ontology_mainOrgan_ .
+
+exs:RelShape_246 a sh:NodeShape ;
+    sh:class kg:cls193__http___dbpedia_org_ontology_Settlement_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel246__http___dbpedia_org_ontology_administrativeDistrict_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel246__http___dbpedia_org_ontology_administrativeDistrict_ .
+
+exs:RelShape_247 a sh:NodeShape ;
+    sh:class kg:cls183__http___dbpedia_org_ontology_Artist_ ;
+    sh:property [ sh:class kg:cls50__http___dbpedia_org_ontology_Instrument_ ;
+            sh:path kg:rel247__http___dbpedia_org_ontology_instrument_ ] ;
+    sh:targetSubjectsOf kg:rel247__http___dbpedia_org_ontology_instrument_ .
+
+exs:RelShape_248 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls78__http___dbpedia_org_ontology_Band_ ;
+            sh:path kg:rel248__http___dbpedia_org_ontology_associatedBand_ ] ;
+    sh:targetSubjectsOf kg:rel248__http___dbpedia_org_ontology_associatedBand_ .
+
+exs:RelShape_249 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel249__http___dbpedia_org_ontology_basedOn_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel249__http___dbpedia_org_ontology_basedOn_ .
+
+exs:RelShape_25 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel25__http___dbpedia_org_ontology_isPartOf_ .
+
+exs:RelShape_250 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:path kg:rel250__http___dbpedia_org_ontology_team_ ] ;
+    sh:targetSubjectsOf kg:rel250__http___dbpedia_org_ontology_team_ .
+
+exs:RelShape_251 a sh:NodeShape ;
+    sh:class kg:cls49__http___dbpedia_org_ontology_EducationalInstitution_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel251__http___dbpedia_org_ontology_rector_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel251__http___dbpedia_org_ontology_rector_ .
+
+exs:RelShape_252 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel252__http___dbpedia_org_ontology_archipelago_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel252__http___dbpedia_org_ontology_archipelago_ .
+
+exs:RelShape_253 a sh:NodeShape ;
+    sh:class kg:cls260__http___dbpedia_org_ontology_Cartoon_ ;
+    sh:property [ sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+            sh:path kg:rel253__http___dbpedia_org_ontology_animator_ ] ;
+    sh:targetSubjectsOf kg:rel253__http___dbpedia_org_ontology_animator_ .
+
+exs:RelShape_254 a sh:NodeShape ;
+    sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel254__http___dbpedia_org_ontology_powerType_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel254__http___dbpedia_org_ontology_powerType_ .
+
+exs:RelShape_255 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel255__http___dbpedia_org_ontology_aircraftElectronic_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel255__http___dbpedia_org_ontology_aircraftElectronic_ .
+
+exs:RelShape_256 a sh:NodeShape ;
+    sh:class kg:cls166__http___dbpedia_org_ontology_Animal_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel256__http___dbpedia_org_ontology_breeder_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel256__http___dbpedia_org_ontology_breeder_ .
+
+exs:RelShape_257 a sh:NodeShape ;
+    sh:class kg:cls284__http___dbpedia_org_ontology_MusicalWork_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel257__http___dbpedia_org_ontology_lyrics_ ] ;
+    sh:targetSubjectsOf kg:rel257__http___dbpedia_org_ontology_lyrics_ .
+
+exs:RelShape_258 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel258__http___dbpedia_org_ontology_secretaryGeneral_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel258__http___dbpedia_org_ontology_secretaryGeneral_ .
+
+exs:RelShape_259 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls49__http___dbpedia_org_ontology_EducationalInstitution_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel259__http___dbpedia_org_ontology_college_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel259__http___dbpedia_org_ontology_college_ .
+
+exs:RelShape_26 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls195__http___dbpedia_org_ontology_MusicalArtist_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel26__http___dbpedia_org_ontology_musicComposer_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel26__http___dbpedia_org_ontology_musicComposer_ .
+
+exs:RelShape_260 a sh:NodeShape ;
+    sh:class kg:cls205__http___dbpedia_org_ontology_TelevisionEpisode_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel260__http___dbpedia_org_ontology_guest_ ] ;
+    sh:targetSubjectsOf kg:rel260__http___dbpedia_org_ontology_guest_ .
+
+exs:RelShape_261 a sh:NodeShape ;
+    sh:class kg:cls218__http___dbpedia_org_ontology_Film_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel261__http___dbpedia_org_ontology_cinematography_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel261__http___dbpedia_org_ontology_cinematography_ .
+
+exs:RelShape_262 a sh:NodeShape ;
+    sh:class kg:cls284__http___dbpedia_org_ontology_MusicalWork_ ;
+    sh:property [ sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel262__http___dbpedia_org_ontology_artist_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel262__http___dbpedia_org_ontology_artist_ .
+
+exs:RelShape_263 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel263__http___dbpedia_org_ontology_deathCause_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel263__http___dbpedia_org_ontology_deathCause_ .
+
+exs:RelShape_264 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel264__http___dbpedia_org_ontology_primeMinister_ ] ;
+    sh:targetSubjectsOf kg:rel264__http___dbpedia_org_ontology_primeMinister_ .
+
+exs:RelShape_265 a sh:NodeShape ;
+    sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+    sh:targetSubjectsOf kg:rel265__http___dbpedia_org_ontology_assembly_ .
+
+exs:RelShape_266 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel266__http___dbpedia_org_ontology_relation_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel266__http___dbpedia_org_ontology_relation_ .
+
+exs:RelShape_267 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel267__http___dbpedia_org_ontology_secondDriverCountry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel267__http___dbpedia_org_ontology_secondDriverCountry_ .
+
+exs:RelShape_268 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel268__http___dbpedia_org_ontology_aircraftHelicopterMultirole_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel268__http___dbpedia_org_ontology_aircraftHelicopterMultirole_ .
+
+exs:RelShape_269 a sh:NodeShape ;
+    sh:class kg:cls248__http___dbpedia_org_ontology_AnatomicalStructure_ ;
+    sh:property [ sh:class kg:cls268__http___dbpedia_org_ontology_Artery_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel269__http___dbpedia_org_ontology_artery_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel269__http___dbpedia_org_ontology_artery_ .
+
+exs:RelShape_27 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:path kg:rel27__http___dbpedia_org_ontology_bodyDiscovered_ ] ;
+    sh:targetSubjectsOf kg:rel27__http___dbpedia_org_ontology_bodyDiscovered_ .
+
+exs:RelShape_270 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel270__http___dbpedia_org_ontology_similar_ .
+
+exs:RelShape_271 a sh:NodeShape ;
+    sh:class kg:cls218__http___dbpedia_org_ontology_Film_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel271__http___dbpedia_org_ontology_editing_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel271__http___dbpedia_org_ontology_editing_ .
+
+exs:RelShape_272 a sh:NodeShape ;
+    sh:class kg:cls30__http___dbpedia_org_ontology_Saint_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel272__http___dbpedia_org_ontology_beatifiedBy_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel272__http___dbpedia_org_ontology_beatifiedBy_ .
+
+exs:RelShape_273 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel273__http___dbpedia_org_ontology_coverArtist_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel273__http___dbpedia_org_ontology_coverArtist_ .
+
+exs:RelShape_274 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel274__http___dbpedia_org_ontology_board_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel274__http___dbpedia_org_ontology_board_ .
+
+exs:RelShape_275 a sh:NodeShape ;
+    sh:class kg:cls253__http___dbpedia_org_ontology_Stream_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel275__http___dbpedia_org_ontology_sourceCountry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel275__http___dbpedia_org_ontology_sourceCountry_ .
+
+exs:RelShape_276 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel276__http___dbpedia_org_ontology_locationCountry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel276__http___dbpedia_org_ontology_locationCountry_ .
+
+exs:RelShape_277 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel277__http___dbpedia_org_ontology_restingPlace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel277__http___dbpedia_org_ontology_restingPlace_ .
+
+exs:RelShape_278 a sh:NodeShape ;
+    sh:class kg:cls211__http___dbpedia_org_ontology_BodyOfWater_ ;
+    sh:property [ sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel278__http___dbpedia_org_ontology_outflow_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel278__http___dbpedia_org_ontology_outflow_ .
+
+exs:RelShape_279 a sh:NodeShape ;
+    sh:class kg:cls267__http___dbpedia_org_ontology_University_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel279__http___dbpedia_org_ontology_provost_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel279__http___dbpedia_org_ontology_provost_ .
+
+exs:RelShape_28 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel28__http___dbpedia_org_ontology_predecessor_ .
+
+exs:RelShape_280 a sh:NodeShape ;
+    sh:class kg:cls286__http___dbpedia_org_ontology_Newspaper_ ;
+    sh:property [ sh:class kg:cls286__http___dbpedia_org_ontology_Newspaper_ ;
+            sh:path kg:rel280__http___dbpedia_org_ontology_sisterNewspaper_ ] ;
+    sh:targetSubjectsOf kg:rel280__http___dbpedia_org_ontology_sisterNewspaper_ .
+
+exs:RelShape_281 a sh:NodeShape ;
+    sh:class kg:cls276__http___dbpedia_org_ontology_WrittenWork_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel281__http___dbpedia_org_ontology_nonFictionSubject_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel281__http___dbpedia_org_ontology_nonFictionSubject_ .
+
+exs:RelShape_282 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel282__http___dbpedia_org_ontology_leftTributary_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel282__http___dbpedia_org_ontology_leftTributary_ .
+
+exs:RelShape_283 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel283__http___dbpedia_org_ontology_sourceConfluence_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel283__http___dbpedia_org_ontology_sourceConfluence_ .
+
+exs:RelShape_284 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls117__http___dbpedia_org_ontology_Language_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel284__http___dbpedia_org_ontology_officialLanguage_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel284__http___dbpedia_org_ontology_officialLanguage_ .
+
+exs:RelShape_285 a sh:NodeShape ;
+    sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel285__http___dbpedia_org_ontology_youthWing_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel285__http___dbpedia_org_ontology_youthWing_ .
+
+exs:RelShape_286 a sh:NodeShape ;
+    sh:class kg:cls223__http___dbpedia_org_ontology_Species_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel286__http___dbpedia_org_ontology_order_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel286__http___dbpedia_org_ontology_order_ .
+
+exs:RelShape_287 a sh:NodeShape ;
+    sh:class kg:cls122__http___dbpedia_org_ontology_MilitaryPerson_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel287__http___dbpedia_org_ontology_militaryRank_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel287__http___dbpedia_org_ontology_militaryRank_ .
+
+exs:RelShape_288 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel288__http___dbpedia_org_ontology_aircraftHelicopterTransport_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel288__http___dbpedia_org_ontology_aircraftHelicopterTransport_ .
+
+exs:RelShape_289 a sh:NodeShape ;
+    sh:class kg:cls108__http___dbpedia_org_ontology_Company_ ;
+    sh:targetSubjectsOf kg:rel289__http___dbpedia_org_ontology_service_ .
+
+exs:RelShape_29 a sh:NodeShape ;
+    sh:class kg:cls69__http___dbpedia_org_ontology_Automobile_ ;
+    sh:targetSubjectsOf kg:rel29__http___dbpedia_org_ontology_layout_ .
+
+exs:RelShape_290 a sh:NodeShape ;
+    sh:class kg:cls111__http___dbpedia_org_ontology_School_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel290__http___dbpedia_org_ontology_denomination_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel290__http___dbpedia_org_ontology_denomination_ .
+
+exs:RelShape_291 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel291__http___dbpedia_org_ontology_owner_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel291__http___dbpedia_org_ontology_owner_ .
+
+exs:RelShape_292 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel292__http___dbpedia_org_ontology_nationality_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel292__http___dbpedia_org_ontology_nationality_ .
+
+exs:RelShape_293 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel293__http___dbpedia_org_ontology_position_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel293__http___dbpedia_org_ontology_position_ .
+
+exs:RelShape_294 a sh:NodeShape ;
+    sh:class kg:cls235__http___dbpedia_org_ontology_RouteOfTransportation_ ;
+    sh:property [ sh:class kg:cls235__http___dbpedia_org_ontology_RouteOfTransportation_ ;
+            sh:path kg:rel294__http___dbpedia_org_ontology_routeJunction_ ] ;
+    sh:targetSubjectsOf kg:rel294__http___dbpedia_org_ontology_routeJunction_ .
+
+exs:RelShape_295 a sh:NodeShape ;
+    sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel295__http___dbpedia_org_ontology_engineType_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel295__http___dbpedia_org_ontology_engineType_ .
+
+exs:RelShape_296 a sh:NodeShape ;
+    sh:class kg:cls161__http___dbpedia_org_ontology_Mountain_ ;
+    sh:property [ sh:class kg:cls161__http___dbpedia_org_ontology_Mountain_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel296__http___dbpedia_org_ontology_parentMountainPeak_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel296__http___dbpedia_org_ontology_parentMountainPeak_ .
+
+exs:RelShape_297 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel297__http___dbpedia_org_ontology_fourthCommander_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel297__http___dbpedia_org_ontology_fourthCommander_ .
+
+exs:RelShape_298 a sh:NodeShape ;
+    sh:class kg:cls193__http___dbpedia_org_ontology_Settlement_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel298__http___dbpedia_org_ontology_federalState_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel298__http___dbpedia_org_ontology_federalState_ .
+
+exs:RelShape_299 a sh:NodeShape ;
+    sh:class kg:cls49__http___dbpedia_org_ontology_EducationalInstitution_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel299__http___dbpedia_org_ontology_head_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel299__http___dbpedia_org_ontology_head_ .
+
+exs:RelShape_3 a sh:NodeShape ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel3__http___dbpedia_org_ontology_jurisdiction_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel3__http___dbpedia_org_ontology_jurisdiction_ .
+
+exs:RelShape_30 a sh:NodeShape ;
+    sh:class kg:cls202__http___dbpedia_org_ontology_Road_ ;
+    sh:property [ sh:class kg:cls94__http___dbpedia_org_ontology_City_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel30__http___dbpedia_org_ontology_beltwayCity_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel30__http___dbpedia_org_ontology_beltwayCity_ .
+
+exs:RelShape_300 a sh:NodeShape ;
+    sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel300__http___dbpedia_org_ontology_nationalAffiliation_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel300__http___dbpedia_org_ontology_nationalAffiliation_ .
+
+exs:RelShape_301 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+            sh:path kg:rel301__http___dbpedia_org_ontology_majorIsland_ ] ;
+    sh:targetSubjectsOf kg:rel301__http___dbpedia_org_ontology_majorIsland_ .
+
+exs:RelShape_302 a sh:NodeShape ;
+    sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+    sh:property [ sh:class kg:cls123__http___dbpedia_org_ontology_Ideology_ ;
+            sh:path kg:rel302__http___dbpedia_org_ontology_ideology_ ] ;
+    sh:targetSubjectsOf kg:rel302__http___dbpedia_org_ontology_ideology_ .
+
+exs:RelShape_303 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel303__http___dbpedia_org_ontology_ceremonialCounty_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel303__http___dbpedia_org_ontology_ceremonialCounty_ .
+
+exs:RelShape_304 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel304__http___dbpedia_org_ontology_viceChancellor_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel304__http___dbpedia_org_ontology_viceChancellor_ .
+
+exs:RelShape_305 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls94__http___dbpedia_org_ontology_City_ ;
+            sh:maxCount 4 ;
+            sh:path kg:rel305__http___dbpedia_org_ontology_city_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel305__http___dbpedia_org_ontology_city_ .
+
+exs:RelShape_306 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:targetSubjectsOf kg:rel306__http___dbpedia_org_ontology_significantProject_ .
+
+exs:RelShape_307 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel307__http___dbpedia_org_ontology_timeZone_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel307__http___dbpedia_org_ontology_timeZone_ .
+
+exs:RelShape_308 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel308__http___dbpedia_org_ontology_fastestDriver_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel308__http___dbpedia_org_ontology_fastestDriver_ .
+
+exs:RelShape_309 a sh:NodeShape ;
+    sh:class kg:cls227__http___dbpedia_org_ontology_Athlete_ ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel309__http___dbpedia_org_ontology_debutTeam_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel309__http___dbpedia_org_ontology_debutTeam_ .
+
+exs:RelShape_31 a sh:NodeShape ;
+    sh:class kg:cls178__http___dbpedia_org_ontology_Wrestler_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel31__http___dbpedia_org_ontology_billed_ ] ;
+    sh:targetSubjectsOf kg:rel31__http___dbpedia_org_ontology_billed_ .
+
+exs:RelShape_310 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel310__http___dbpedia_org_ontology_previousWork_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel310__http___dbpedia_org_ontology_previousWork_ .
+
+exs:RelShape_311 a sh:NodeShape ;
+    sh:class kg:cls214__http___dbpedia_org_ontology_Scientist_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel311__http___dbpedia_org_ontology_doctoralStudent_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel311__http___dbpedia_org_ontology_doctoralStudent_ .
+
+exs:RelShape_312 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls195__http___dbpedia_org_ontology_MusicalArtist_ ;
+            sh:path kg:rel312__http___dbpedia_org_ontology_associatedMusicalArtist_ ] ;
+    sh:targetSubjectsOf kg:rel312__http___dbpedia_org_ontology_associatedMusicalArtist_ .
+
+exs:RelShape_313 a sh:NodeShape ;
+    sh:class kg:cls276__http___dbpedia_org_ontology_WrittenWork_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel313__http___dbpedia_org_ontology_illustrator_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel313__http___dbpedia_org_ontology_illustrator_ .
+
+exs:RelShape_314 a sh:NodeShape ;
+    sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel314__http___dbpedia_org_ontology_discipline_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel314__http___dbpedia_org_ontology_discipline_ .
+
+exs:RelShape_315 a sh:NodeShape ;
+    sh:class kg:cls214__http___dbpedia_org_ontology_Scientist_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel315__http___dbpedia_org_ontology_doctoralAdvisor_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel315__http___dbpedia_org_ontology_doctoralAdvisor_ .
+
+exs:RelShape_316 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls115__http___dbpedia_org_ontology_Stadium_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel316__http___dbpedia_org_ontology_homeStadium_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel316__http___dbpedia_org_ontology_homeStadium_ .
+
+exs:RelShape_317 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel317__http___dbpedia_org_ontology_leaderParty_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel317__http___dbpedia_org_ontology_leaderParty_ .
+
+exs:RelShape_318 a sh:NodeShape ;
+    sh:class kg:cls111__http___dbpedia_org_ontology_School_ ;
+    sh:property [ sh:class kg:cls111__http___dbpedia_org_ontology_School_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel318__http___dbpedia_org_ontology_rival_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel318__http___dbpedia_org_ontology_rival_ .
+
+exs:RelShape_319 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel319__http___dbpedia_org_ontology_region_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel319__http___dbpedia_org_ontology_region_ .
+
+exs:RelShape_32 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls22__http___dbpedia_org_ontology_Broadcaster_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel32__http___dbpedia_org_ontology_channel_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel32__http___dbpedia_org_ontology_channel_ .
+
+exs:RelShape_320 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+            sh:path kg:rel320__http___dbpedia_org_ontology_publisher_ ] ;
+    sh:targetSubjectsOf kg:rel320__http___dbpedia_org_ontology_publisher_ .
+
+exs:RelShape_321 a sh:NodeShape ;
+    sh:class kg:cls15__http___dbpedia_org_ontology_WrestlingEvent_ ;
+    sh:property [ sh:class kg:cls96__http___dbpedia_org_ontology_TelevisionShow_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel321__http___dbpedia_org_ontology_brand_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel321__http___dbpedia_org_ontology_brand_ .
+
+exs:RelShape_322 a sh:NodeShape ;
+    sh:class kg:cls171__http___dbpedia_org_ontology_Event_ ;
+    sh:property [ sh:class kg:cls171__http___dbpedia_org_ontology_Event_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel322__http___dbpedia_org_ontology_previousEvent_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel322__http___dbpedia_org_ontology_previousEvent_ .
+
+exs:RelShape_323 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel323__http___dbpedia_org_ontology_aircraftHelicopterCargo_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel323__http___dbpedia_org_ontology_aircraftHelicopterCargo_ .
+
+exs:RelShape_324 a sh:NodeShape ;
+    sh:class kg:cls227__http___dbpedia_org_ontology_Athlete_ ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:path kg:rel324__http___dbpedia_org_ontology_managerClub_ ] ;
+    sh:targetSubjectsOf kg:rel324__http___dbpedia_org_ontology_managerClub_ .
+
+exs:RelShape_325 a sh:NodeShape ;
+    sh:class kg:cls96__http___dbpedia_org_ontology_TelevisionShow_ ;
+    sh:property [ sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel325__http___dbpedia_org_ontology_endingTheme_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel325__http___dbpedia_org_ontology_endingTheme_ .
+
+exs:RelShape_326 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel326__http___dbpedia_org_ontology_poleDriver_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel326__http___dbpedia_org_ontology_poleDriver_ .
+
+exs:RelShape_327 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel327__http___dbpedia_org_ontology_mouthRegion_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel327__http___dbpedia_org_ontology_mouthRegion_ .
+
+exs:RelShape_328 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:maxCount 3 ;
+            sh:path kg:rel328__http___dbpedia_org_ontology_profession_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel328__http___dbpedia_org_ontology_profession_ .
+
+exs:RelShape_329 a sh:NodeShape ;
+    sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel329__http___dbpedia_org_ontology_internationalAffiliation_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel329__http___dbpedia_org_ontology_internationalAffiliation_ .
+
+exs:RelShape_33 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel33__http___dbpedia_org_ontology_successor_ .
+
+exs:RelShape_330 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls2__http___dbpedia_org_ontology_Race_ ;
+            sh:path kg:rel330__http___dbpedia_org_ontology_race_ ] ;
+    sh:targetSubjectsOf kg:rel330__http___dbpedia_org_ontology_race_ .
+
+exs:RelShape_331 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:path kg:rel331__http___dbpedia_org_ontology_aircraftBomber_ ] ;
+    sh:targetSubjectsOf kg:rel331__http___dbpedia_org_ontology_aircraftBomber_ .
+
+exs:RelShape_332 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls118__http___dbpedia_org_ontology_Mayor_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel332__http___dbpedia_org_ontology_mayor_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel332__http___dbpedia_org_ontology_mayor_ .
+
+exs:RelShape_333 a sh:NodeShape ;
+    sh:class kg:cls183__http___dbpedia_org_ontology_Artist_ ;
+    sh:targetSubjectsOf kg:rel333__http___dbpedia_org_ontology_movement_ .
+
+exs:RelShape_334 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel334__http___dbpedia_org_ontology_firstDriver_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel334__http___dbpedia_org_ontology_firstDriver_ .
+
+exs:RelShape_335 a sh:NodeShape ;
+    sh:class kg:cls214__http___dbpedia_org_ontology_Scientist_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel335__http___dbpedia_org_ontology_notableStudent_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel335__http___dbpedia_org_ontology_notableStudent_ .
+
+exs:RelShape_336 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls94__http___dbpedia_org_ontology_City_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel336__http___dbpedia_org_ontology_locationCity_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel336__http___dbpedia_org_ontology_locationCity_ .
+
+exs:RelShape_337 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel337__http___dbpedia_org_ontology_hasVariant_ .
+
+exs:RelShape_338 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:path kg:rel338__http___dbpedia_org_ontology_aircraftHelicopter_ ] ;
+    sh:targetSubjectsOf kg:rel338__http___dbpedia_org_ontology_aircraftHelicopter_ .
+
+exs:RelShape_339 a sh:NodeShape ;
+    sh:class kg:cls69__http___dbpedia_org_ontology_Automobile_ ;
+    sh:targetSubjectsOf kg:rel339__http___dbpedia_org_ontology_bodyStyle_ .
+
+exs:RelShape_34 a sh:NodeShape ;
+    sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel34__http___dbpedia_org_ontology_relatedMeanOfTransportation_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel34__http___dbpedia_org_ontology_relatedMeanOfTransportation_ .
+
+exs:RelShape_340 a sh:NodeShape ;
+    sh:class kg:cls117__http___dbpedia_org_ontology_Language_ ;
+    sh:targetSubjectsOf kg:rel340__http___dbpedia_org_ontology_languageFamily_ .
+
+exs:RelShape_341 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:path kg:rel341__http___dbpedia_org_ontology_part_ ] ;
+    sh:targetSubjectsOf kg:rel341__http___dbpedia_org_ontology_part_ .
+
+exs:RelShape_342 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel342__http___dbpedia_org_ontology_country_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel342__http___dbpedia_org_ontology_country_ .
+
+exs:RelShape_343 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:path kg:rel343__http___dbpedia_org_ontology_affiliation_ ] ;
+    sh:targetSubjectsOf kg:rel343__http___dbpedia_org_ontology_affiliation_ .
+
+exs:RelShape_344 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:path kg:rel344__http___dbpedia_org_ontology_childOrganisation_ ] ;
+    sh:targetSubjectsOf kg:rel344__http___dbpedia_org_ontology_childOrganisation_ .
+
+exs:RelShape_345 a sh:NodeShape ;
+    sh:class kg:cls96__http___dbpedia_org_ontology_TelevisionShow_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel345__http___dbpedia_org_ontology_showJudge_ ] ;
+    sh:targetSubjectsOf kg:rel345__http___dbpedia_org_ontology_showJudge_ .
+
+exs:RelShape_346 a sh:NodeShape ;
+    sh:class kg:cls276__http___dbpedia_org_ontology_WrittenWork_ ;
+    sh:property [ sh:class kg:cls187__http___dbpedia_org_ontology_Magazine_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel346__http___dbpedia_org_ontology_magazine_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel346__http___dbpedia_org_ontology_magazine_ .
+
+exs:RelShape_347 a sh:NodeShape ;
+    sh:class kg:cls160__http___dbpedia_org_ontology_WineRegion_ ;
+    sh:property [ sh:class kg:cls132__http___dbpedia_org_ontology_Grape_ ;
+            sh:path kg:rel347__http___dbpedia_org_ontology_growingGrape_ ] ;
+    sh:targetSubjectsOf kg:rel347__http___dbpedia_org_ontology_growingGrape_ .
+
+exs:RelShape_348 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:path kg:rel348__http___dbpedia_org_ontology_birthPlace_ ] ;
+    sh:targetSubjectsOf kg:rel348__http___dbpedia_org_ontology_birthPlace_ .
+
+exs:RelShape_349 a sh:NodeShape ;
+    sh:class kg:cls145__http___dbpedia_org_ontology_MilitaryConflict__AdministrativeRegion_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel349__http___dbpedia_org_ontology_territory_ ] ;
+    sh:targetSubjectsOf kg:rel349__http___dbpedia_org_ontology_territory_ .
+
+exs:RelShape_35 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel35__http___dbpedia_org_ontology_aircraftPatrol_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel35__http___dbpedia_org_ontology_aircraftPatrol_ .
+
+exs:RelShape_350 a sh:NodeShape ;
+    sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:path kg:rel350__http___dbpedia_org_ontology_twinCountry_ ] ;
+    sh:targetSubjectsOf kg:rel350__http___dbpedia_org_ontology_twinCountry_ .
+
+exs:RelShape_351 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel351__http___dbpedia_org_ontology_author_ ] ;
+    sh:targetSubjectsOf kg:rel351__http___dbpedia_org_ontology_author_ .
+
+exs:RelShape_352 a sh:NodeShape ;
+    sh:class kg:cls30__http___dbpedia_org_ontology_Saint_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel352__http___dbpedia_org_ontology_majorShrine_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel352__http___dbpedia_org_ontology_majorShrine_ .
+
+exs:RelShape_353 a sh:NodeShape ;
+    sh:class kg:cls116__http___dbpedia_org_ontology_Currency_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:path kg:rel353__http___dbpedia_org_ontology_usingCountry_ ] ;
+    sh:targetSubjectsOf kg:rel353__http___dbpedia_org_ontology_usingCountry_ .
+
+exs:RelShape_354 a sh:NodeShape ;
+    sh:class kg:cls121__http___dbpedia_org_ontology_FigureSkater_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel354__http___dbpedia_org_ontology_choreographer_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel354__http___dbpedia_org_ontology_choreographer_ .
+
+exs:RelShape_355 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel355__http___dbpedia_org_ontology_series_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel355__http___dbpedia_org_ontology_series_ .
+
+exs:RelShape_356 a sh:NodeShape ;
+    sh:class kg:cls214__http___dbpedia_org_ontology_Scientist_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel356__http___dbpedia_org_ontology_academicAdvisor_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel356__http___dbpedia_org_ontology_academicAdvisor_ .
+
+exs:RelShape_357 a sh:NodeShape ;
+    sh:class kg:cls202__http___dbpedia_org_ontology_Road_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel357__http___dbpedia_org_ontology_ruralMunicipality_ ] ;
+    sh:targetSubjectsOf kg:rel357__http___dbpedia_org_ontology_ruralMunicipality_ .
+
+exs:RelShape_358 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel358__http___dbpedia_org_ontology_commander_ ] ;
+    sh:targetSubjectsOf kg:rel358__http___dbpedia_org_ontology_commander_ .
+
+exs:RelShape_359 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel359__http___dbpedia_org_ontology_governmentPlace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel359__http___dbpedia_org_ontology_governmentPlace_ .
+
+exs:RelShape_36 a sh:NodeShape ;
+    sh:class kg:cls22__http___dbpedia_org_ontology_Broadcaster_ ;
+    sh:targetSubjectsOf kg:rel36__http___dbpedia_org_ontology_programmeFormat_ .
+
+exs:RelShape_360 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls200__http___dbpedia_org_ontology_Sport_ ;
+            sh:path kg:rel360__http___dbpedia_org_ontology_sport_ ] ;
+    sh:targetSubjectsOf kg:rel360__http___dbpedia_org_ontology_sport_ .
+
+exs:RelShape_361 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel361__http___dbpedia_org_ontology_governmentCountry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel361__http___dbpedia_org_ontology_governmentCountry_ .
+
+exs:RelShape_362 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls161__http___dbpedia_org_ontology_Mountain_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel362__http___dbpedia_org_ontology_sourceConfluenceMountain_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel362__http___dbpedia_org_ontology_sourceConfluenceMountain_ .
+
+exs:RelShape_363 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel363__http___dbpedia_org_ontology_mainInterest_ .
+
+exs:RelShape_364 a sh:NodeShape ;
+    sh:class kg:cls219__http___dbpedia_org_ontology_SportsEvent_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel364__http___dbpedia_org_ontology_silverMedalist_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel364__http___dbpedia_org_ontology_silverMedalist_ .
+
+exs:RelShape_365 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel365__http___dbpedia_org_ontology_capitalRegion_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel365__http___dbpedia_org_ontology_capitalRegion_ .
+
+exs:RelShape_366 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls161__http___dbpedia_org_ontology_Mountain_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel366__http___dbpedia_org_ontology_managementMountain_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel366__http___dbpedia_org_ontology_managementMountain_ .
+
+exs:RelShape_367 a sh:NodeShape ;
+    sh:class kg:cls166__http___dbpedia_org_ontology_Animal_ ;
+    sh:property [ sh:class kg:cls166__http___dbpedia_org_ontology_Animal_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel367__http___dbpedia_org_ontology_dam_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel367__http___dbpedia_org_ontology_dam_ .
+
+exs:RelShape_368 a sh:NodeShape ;
+    sh:class kg:cls234__http___dbpedia_org_ontology_ArchitecturalStructure_ ;
+    sh:property [ sh:class kg:cls263__http___dbpedia_org_ontology_Architect_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel368__http___dbpedia_org_ontology_architect_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel368__http___dbpedia_org_ontology_architect_ .
+
+exs:RelShape_369 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel369__http___dbpedia_org_ontology_capitalCountry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel369__http___dbpedia_org_ontology_capitalCountry_ .
+
+exs:RelShape_37 a sh:NodeShape ;
+    sh:class kg:cls5__http___dbpedia_org_ontology_FormulaOneRacer_ ;
+    sh:property [ sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel37__http___dbpedia_org_ontology_firstWin_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel37__http___dbpedia_org_ontology_firstWin_ .
+
+exs:RelShape_370 a sh:NodeShape ;
+    sh:class kg:cls98__http___dbpedia_org_ontology_Software_ ;
+    sh:targetSubjectsOf kg:rel370__http___dbpedia_org_ontology_operatingSystem_ .
+
+exs:RelShape_371 a sh:NodeShape ;
+    sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+    sh:property [ sh:class kg:cls193__http___dbpedia_org_ontology_Settlement_ ;
+            sh:path kg:rel371__http___dbpedia_org_ontology_hometown_ ] ;
+    sh:targetSubjectsOf kg:rel371__http___dbpedia_org_ontology_hometown_ .
+
+exs:RelShape_372 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel372__http___dbpedia_org_ontology_rightTributary_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel372__http___dbpedia_org_ontology_rightTributary_ .
+
+exs:RelShape_373 a sh:NodeShape ;
+    sh:class kg:cls267__http___dbpedia_org_ontology_University_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel373__http___dbpedia_org_ontology_campus_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel373__http___dbpedia_org_ontology_campus_ .
+
+exs:RelShape_374 a sh:NodeShape ;
+    sh:class kg:cls261__http___dbpedia_org_ontology_Airline_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel374__http___dbpedia_org_ontology_alliance_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel374__http___dbpedia_org_ontology_alliance_ .
+
+exs:RelShape_375 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel375__http___dbpedia_org_ontology_designer_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel375__http___dbpedia_org_ontology_designer_ .
+
+exs:RelShape_376 a sh:NodeShape ;
+    sh:class kg:cls130__http___dbpedia_org_ontology_VideoGame_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel376__http___dbpedia_org_ontology_gameEngine_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel376__http___dbpedia_org_ontology_gameEngine_ .
+
+exs:RelShape_377 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel377__http___dbpedia_org_ontology_governor_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel377__http___dbpedia_org_ontology_governor_ .
+
+exs:RelShape_378 a sh:NodeShape ;
+    sh:class kg:cls132__http___dbpedia_org_ontology_Grape_ ;
+    sh:property [ sh:class kg:cls160__http___dbpedia_org_ontology_WineRegion_ ;
+            sh:path kg:rel378__http___dbpedia_org_ontology_wineRegion_ ] ;
+    sh:targetSubjectsOf kg:rel378__http___dbpedia_org_ontology_wineRegion_ .
+
+exs:RelShape_379 a sh:NodeShape ;
+    sh:class kg:cls223__http___dbpedia_org_ontology_Species_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel379__http___dbpedia_org_ontology_binomialAuthority_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel379__http___dbpedia_org_ontology_binomialAuthority_ .
+
+exs:RelShape_38 a sh:NodeShape ;
+    sh:class kg:cls30__http___dbpedia_org_ontology_Saint_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel38__http___dbpedia_org_ontology_canonizedBy_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel38__http___dbpedia_org_ontology_canonizedBy_ .
+
+exs:RelShape_380 a sh:NodeShape ;
+    sh:class kg:cls5__http___dbpedia_org_ontology_FormulaOneRacer_ ;
+    sh:property [ sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel380__http___dbpedia_org_ontology_lastRace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel380__http___dbpedia_org_ontology_lastRace_ .
+
+exs:RelShape_381 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel381__http___dbpedia_org_ontology_origin_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel381__http___dbpedia_org_ontology_origin_ .
+
+exs:RelShape_382 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel382__http___dbpedia_org_ontology_headquarter_ ] ;
+    sh:targetSubjectsOf kg:rel382__http___dbpedia_org_ontology_headquarter_ .
+
+exs:RelShape_383 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:class kg:cls274__http___dbpedia_org_ontology_Plant_ ;
+            sh:path kg:rel383__http___dbpedia_org_ontology_plant_ ] ;
+    sh:targetSubjectsOf kg:rel383__http___dbpedia_org_ontology_plant_ .
+
+exs:RelShape_384 a sh:NodeShape ;
+    sh:class kg:cls96__http___dbpedia_org_ontology_TelevisionShow_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel384__http___dbpedia_org_ontology_presenter_ ] ;
+    sh:targetSubjectsOf kg:rel384__http___dbpedia_org_ontology_presenter_ .
+
+exs:RelShape_385 a sh:NodeShape ;
+    sh:class kg:cls122__http___dbpedia_org_ontology_MilitaryPerson_ ;
+    sh:property [ sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel385__http___dbpedia_org_ontology_militaryUnit_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel385__http___dbpedia_org_ontology_militaryUnit_ .
+
+exs:RelShape_386 a sh:NodeShape ;
+    sh:class kg:cls211__http___dbpedia_org_ontology_BodyOfWater_ ;
+    sh:property [ sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+            sh:path kg:rel386__http___dbpedia_org_ontology_island_ ] ;
+    sh:targetSubjectsOf kg:rel386__http___dbpedia_org_ontology_island_ .
+
+exs:RelShape_387 a sh:NodeShape ;
+    sh:class kg:cls121__http___dbpedia_org_ontology_FigureSkater_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel387__http___dbpedia_org_ontology_formerPartner_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel387__http___dbpedia_org_ontology_formerPartner_ .
+
+exs:RelShape_388 a sh:NodeShape ;
+    sh:class kg:cls108__http___dbpedia_org_ontology_Company_ ;
+    sh:property [ sh:class kg:cls108__http___dbpedia_org_ontology_Company_ ;
+            sh:path kg:rel388__http___dbpedia_org_ontology_subsidiary_ ] ;
+    sh:targetSubjectsOf kg:rel388__http___dbpedia_org_ontology_subsidiary_ .
+
+exs:RelShape_389 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel389__http___dbpedia_org_ontology_secondLeader_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel389__http___dbpedia_org_ontology_secondLeader_ .
+
+exs:RelShape_39 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel39__http___dbpedia_org_ontology_localAuthority_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel39__http___dbpedia_org_ontology_localAuthority_ .
+
+exs:RelShape_390 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel390__http___dbpedia_org_ontology_borough_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel390__http___dbpedia_org_ontology_borough_ .
+
+exs:RelShape_391 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel391__http___dbpedia_org_ontology_coach_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel391__http___dbpedia_org_ontology_coach_ .
+
+exs:RelShape_392 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel392__http___dbpedia_org_ontology_commandStructure_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel392__http___dbpedia_org_ontology_commandStructure_ .
+
+exs:RelShape_393 a sh:NodeShape ;
+    sh:class kg:cls98__http___dbpedia_org_ontology_Software_ ;
+    sh:targetSubjectsOf kg:rel393__http___dbpedia_org_ontology_computingPlatform_ .
+
+exs:RelShape_394 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel394__http___dbpedia_org_ontology_sourceRegion_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel394__http___dbpedia_org_ontology_sourceRegion_ .
+
+exs:RelShape_395 a sh:NodeShape ;
+    sh:class kg:cls69__http___dbpedia_org_ontology_Automobile_ ;
+    sh:property [ sh:class kg:cls69__http___dbpedia_org_ontology_Automobile_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel395__http___dbpedia_org_ontology_automobilePlatform_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel395__http___dbpedia_org_ontology_automobilePlatform_ .
+
+exs:RelShape_396 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel396__http___dbpedia_org_ontology_picture_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel396__http___dbpedia_org_ontology_picture_ .
+
+exs:RelShape_397 a sh:NodeShape ;
+    sh:class kg:cls55__http___dbpedia_org_ontology_Station_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel397__http___dbpedia_org_ontology_servingRailwayLine_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel397__http___dbpedia_org_ontology_servingRailwayLine_ .
+
+exs:RelShape_398 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls211__http___dbpedia_org_ontology_BodyOfWater_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel398__http___dbpedia_org_ontology_riverMouth_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel398__http___dbpedia_org_ontology_riverMouth_ .
+
+exs:RelShape_399 a sh:NodeShape ;
+    sh:class kg:cls193__http___dbpedia_org_ontology_Settlement_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel399__http___dbpedia_org_ontology_frazioni_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel399__http___dbpedia_org_ontology_frazioni_ .
+
+exs:RelShape_4 a sh:NodeShape ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel4__http___dbpedia_org_ontology_builder_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel4__http___dbpedia_org_ontology_builder_ .
+
+exs:RelShape_40 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel40__http___dbpedia_org_ontology_chairperson_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel40__http___dbpedia_org_ontology_chairperson_ .
+
+exs:RelShape_400 a sh:NodeShape ;
+    sh:class kg:cls219__http___dbpedia_org_ontology_SportsEvent_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel400__http___dbpedia_org_ontology_goldMedalist_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel400__http___dbpedia_org_ontology_goldMedalist_ .
+
+exs:RelShape_401 a sh:NodeShape ;
+    sh:class kg:cls5__http___dbpedia_org_ontology_FormulaOneRacer_ ;
+    sh:property [ sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel401__http___dbpedia_org_ontology_firstRace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel401__http___dbpedia_org_ontology_firstRace_ .
+
+exs:RelShape_402 a sh:NodeShape ;
+    sh:class kg:cls223__http___dbpedia_org_ontology_Species_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel402__http___dbpedia_org_ontology_kingdom_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel402__http___dbpedia_org_ontology_kingdom_ .
+
+exs:RelShape_403 a sh:NodeShape ;
+    sh:class kg:cls121__http___dbpedia_org_ontology_FigureSkater_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel403__http___dbpedia_org_ontology_formerChoreographer_ ] ;
+    sh:targetSubjectsOf kg:rel403__http___dbpedia_org_ontology_formerChoreographer_ .
+
+exs:RelShape_404 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel404__http___dbpedia_org_ontology_monarch_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel404__http___dbpedia_org_ontology_monarch_ .
+
+exs:RelShape_405 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel405__http___dbpedia_org_ontology_secondDriver_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel405__http___dbpedia_org_ontology_secondDriver_ .
+
+exs:RelShape_406 a sh:NodeShape ;
+    sh:class kg:cls30__http___dbpedia_org_ontology_Saint_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel406__http___dbpedia_org_ontology_beatifiedPlace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel406__http___dbpedia_org_ontology_beatifiedPlace_ .
+
+exs:RelShape_407 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:class kg:cls161__http___dbpedia_org_ontology_Mountain_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel407__http___dbpedia_org_ontology_lowestMountain_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel407__http___dbpedia_org_ontology_lowestMountain_ .
+
+exs:RelShape_408 a sh:NodeShape ;
+    sh:class kg:cls121__http___dbpedia_org_ontology_FigureSkater_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel408__http___dbpedia_org_ontology_formerCoach_ ] ;
+    sh:targetSubjectsOf kg:rel408__http___dbpedia_org_ontology_formerCoach_ .
+
+exs:RelShape_409 a sh:NodeShape ;
+    sh:class kg:cls58__http___dbpedia_org_ontology_MilitaryConflict_ ;
+    sh:property [ sh:class kg:cls58__http___dbpedia_org_ontology_MilitaryConflict_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel409__http___dbpedia_org_ontology_isPartOfMilitaryConflict_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel409__http___dbpedia_org_ontology_isPartOfMilitaryConflict_ .
+
+exs:RelShape_41 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls284__http___dbpedia_org_ontology_MusicalWork_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel41__http___dbpedia_org_ontology_march_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel41__http___dbpedia_org_ontology_march_ .
+
+exs:RelShape_410 a sh:NodeShape ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel410__http___dbpedia_org_ontology_gender_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel410__http___dbpedia_org_ontology_gender_ .
+
+exs:RelShape_411 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel411__http___dbpedia_org_ontology_sourcePlace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel411__http___dbpedia_org_ontology_sourcePlace_ .
+
+exs:RelShape_412 a sh:NodeShape ;
+    sh:class kg:cls96__http___dbpedia_org_ontology_TelevisionShow_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel412__http___dbpedia_org_ontology_creativeDirector_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel412__http___dbpedia_org_ontology_creativeDirector_ .
+
+exs:RelShape_413 a sh:NodeShape ;
+    sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+    sh:property [ sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel413__http___dbpedia_org_ontology_mergedIntoParty_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel413__http___dbpedia_org_ontology_mergedIntoParty_ .
+
+exs:RelShape_414 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel414__http___dbpedia_org_ontology_municipality_ ] ;
+    sh:targetSubjectsOf kg:rel414__http___dbpedia_org_ontology_municipality_ .
+
+exs:RelShape_415 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls69__http___dbpedia_org_ontology_Automobile_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel415__http___dbpedia_org_ontology_vehicle_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel415__http___dbpedia_org_ontology_vehicle_ .
+
+exs:RelShape_416 a sh:NodeShape ;
+    sh:class kg:cls3__http___dbpedia_org_ontology_Rocket_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel416__http___dbpedia_org_ontology_rocketFunction_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel416__http___dbpedia_org_ontology_rocketFunction_ .
+
+exs:RelShape_417 a sh:NodeShape ;
+    sh:class kg:cls254__http___dbpedia_org_ontology_Activity_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel417__http___dbpedia_org_ontology_equipment_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel417__http___dbpedia_org_ontology_equipment_ .
+
+exs:RelShape_418 a sh:NodeShape ;
+    sh:class kg:cls285__http___dbpedia_org_ontology_EthnicGroup_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel418__http___dbpedia_org_ontology_populationPlace_ ] ;
+    sh:targetSubjectsOf kg:rel418__http___dbpedia_org_ontology_populationPlace_ .
+
+exs:RelShape_419 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:path kg:rel419__http___dbpedia_org_ontology_locatedInArea_ ] ;
+    sh:targetSubjectsOf kg:rel419__http___dbpedia_org_ontology_locatedInArea_ .
+
+exs:RelShape_42 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls179__http___dbpedia_org_ontology_Award_ ;
+            sh:path kg:rel42__http___dbpedia_org_ontology_award_ ] ;
+    sh:targetSubjectsOf kg:rel42__http___dbpedia_org_ontology_award_ .
+
+exs:RelShape_420 a sh:NodeShape ;
+    sh:class kg:cls248__http___dbpedia_org_ontology_AnatomicalStructure_ ;
+    sh:property [ sh:class kg:cls248__http___dbpedia_org_ontology_AnatomicalStructure_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel420__http___dbpedia_org_ontology_branchTo_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel420__http___dbpedia_org_ontology_branchTo_ .
+
+exs:RelShape_421 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel421__http___dbpedia_org_ontology_writer_ ] ;
+    sh:targetSubjectsOf kg:rel421__http___dbpedia_org_ontology_writer_ .
+
+exs:RelShape_422 a sh:NodeShape ;
+    sh:class kg:cls78__http___dbpedia_org_ontology_Band_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel422__http___dbpedia_org_ontology_formerBandMember_ ] ;
+    sh:targetSubjectsOf kg:rel422__http___dbpedia_org_ontology_formerBandMember_ .
+
+exs:RelShape_423 a sh:NodeShape ;
+    sh:property [ sh:maxCount 3 ;
+            sh:path kg:rel423__http___dbpedia_org_ontology_knownFor_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel423__http___dbpedia_org_ontology_knownFor_ .
+
+exs:RelShape_424 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel424__http___dbpedia_org_ontology_highestPlace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel424__http___dbpedia_org_ontology_highestPlace_ .
+
+exs:RelShape_425 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel425__http___dbpedia_org_ontology_leader_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel425__http___dbpedia_org_ontology_leader_ .
+
+exs:RelShape_426 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:maxCount 3 ;
+            sh:path kg:rel426__http___dbpedia_org_ontology_citizenship_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel426__http___dbpedia_org_ontology_citizenship_ .
+
+exs:RelShape_427 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel427__http___dbpedia_org_ontology_secondTeam_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel427__http___dbpedia_org_ontology_secondTeam_ .
+
+exs:RelShape_428 a sh:NodeShape ;
+    sh:class kg:cls246__http___dbpedia_org_ontology_AdministrativeRegion_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel428__http___dbpedia_org_ontology_congressionalDistrict_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel428__http___dbpedia_org_ontology_congressionalDistrict_ .
+
+exs:RelShape_429 a sh:NodeShape ;
+    sh:class kg:cls234__http___dbpedia_org_ontology_ArchitecturalStructure_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel429__http___dbpedia_org_ontology_maintainedBy_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel429__http___dbpedia_org_ontology_maintainedBy_ .
+
+exs:RelShape_43 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel43__http___dbpedia_org_ontology_ceo_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel43__http___dbpedia_org_ontology_ceo_ .
+
+exs:RelShape_430 a sh:NodeShape ;
+    sh:class kg:cls247__http___dbpedia_org_ontology_SoccerClub_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel430__http___dbpedia_org_ontology_ground_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel430__http___dbpedia_org_ontology_ground_ .
+
+exs:RelShape_431 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel431__http___dbpedia_org_ontology_developer_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel431__http___dbpedia_org_ontology_developer_ .
+
+exs:RelShape_432 a sh:NodeShape ;
+    sh:class kg:cls30__http___dbpedia_org_ontology_Saint_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel432__http___dbpedia_org_ontology_canonizedPlace_ ] ;
+    sh:targetSubjectsOf kg:rel432__http___dbpedia_org_ontology_canonizedPlace_ .
+
+exs:RelShape_433 a sh:NodeShape ;
+    sh:class kg:cls263__http___dbpedia_org_ontology_Architect_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel433__http___dbpedia_org_ontology_significantDesign_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel433__http___dbpedia_org_ontology_significantDesign_ .
+
+exs:RelShape_434 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel434__http___dbpedia_org_ontology_distributor_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel434__http___dbpedia_org_ontology_distributor_ .
+
+exs:RelShape_435 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel435__http___dbpedia_org_ontology_garrison_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel435__http___dbpedia_org_ontology_garrison_ .
+
+exs:RelShape_436 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel436__http___dbpedia_org_ontology_agency_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel436__http___dbpedia_org_ontology_agency_ .
+
+exs:RelShape_437 a sh:NodeShape ;
+    sh:class kg:cls166__http___dbpedia_org_ontology_Animal_ ;
+    sh:property [ sh:class kg:cls166__http___dbpedia_org_ontology_Animal_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel437__http___dbpedia_org_ontology_grandsire_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel437__http___dbpedia_org_ontology_grandsire_ .
+
+exs:RelShape_438 a sh:NodeShape ;
+    sh:class kg:cls248__http___dbpedia_org_ontology_AnatomicalStructure_ ;
+    sh:property [ sh:class kg:cls248__http___dbpedia_org_ontology_AnatomicalStructure_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel438__http___dbpedia_org_ontology_branchFrom_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel438__http___dbpedia_org_ontology_branchFrom_ .
+
+exs:RelShape_439 a sh:NodeShape ;
+    sh:class kg:cls161__http___dbpedia_org_ontology_Mountain_ ;
+    sh:property [ sh:class kg:cls87__http___dbpedia_org_ontology_MountainRange_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel439__http___dbpedia_org_ontology_mountainRange_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel439__http___dbpedia_org_ontology_mountainRange_ .
+
+exs:RelShape_44 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:maxCount 3 ;
+            sh:path kg:rel44__http___dbpedia_org_ontology_education_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel44__http___dbpedia_org_ontology_education_ .
+
+exs:RelShape_440 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls241__http___dbpedia_org_ontology_RaceHorse_ ;
+            sh:path kg:rel440__http___dbpedia_org_ontology_raceHorse_ ] ;
+    sh:targetSubjectsOf kg:rel440__http___dbpedia_org_ontology_raceHorse_ .
+
+exs:RelShape_441 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel441__http___dbpedia_org_ontology_aircraftTransport_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel441__http___dbpedia_org_ontology_aircraftTransport_ .
+
+exs:RelShape_442 a sh:NodeShape ;
+    sh:class kg:cls98__http___dbpedia_org_ontology_Software_ ;
+    sh:targetSubjectsOf kg:rel442__http___dbpedia_org_ontology_programmingLanguage_ .
+
+exs:RelShape_443 a sh:NodeShape ;
+    sh:class kg:cls183__http___dbpedia_org_ontology_Artist_ ;
+    sh:property [ sh:class kg:cls49__http___dbpedia_org_ontology_EducationalInstitution_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel443__http___dbpedia_org_ontology_training_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel443__http___dbpedia_org_ontology_training_ .
+
+exs:RelShape_444 a sh:NodeShape ;
+    sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel444__http___dbpedia_org_ontology_season_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel444__http___dbpedia_org_ontology_season_ .
+
+exs:RelShape_445 a sh:NodeShape ;
+    sh:class kg:cls42__http___dbpedia_org_ontology_Weapon_ ;
+    sh:property [ sh:class kg:cls58__http___dbpedia_org_ontology_MilitaryConflict_ ;
+            sh:path kg:rel445__http___dbpedia_org_ontology_usedInWar_ ] ;
+    sh:targetSubjectsOf kg:rel445__http___dbpedia_org_ontology_usedInWar_ .
+
+exs:RelShape_446 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls285__http___dbpedia_org_ontology_EthnicGroup_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel446__http___dbpedia_org_ontology_ethnicity_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel446__http___dbpedia_org_ontology_ethnicity_ .
+
+exs:RelShape_447 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel447__http___dbpedia_org_ontology_parent_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel447__http___dbpedia_org_ontology_parent_ .
+
+exs:RelShape_448 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls100__http___dbpedia_org_ontology_GovernmentType_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel448__http___dbpedia_org_ontology_governmentType_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel448__http___dbpedia_org_ontology_governmentType_ .
+
+exs:RelShape_449 a sh:NodeShape ;
+    sh:class kg:cls81__http___dbpedia_org_ontology_Legislature_ ;
+    sh:property [ sh:class kg:cls81__http___dbpedia_org_ontology_Legislature_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel449__http___dbpedia_org_ontology_house_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel449__http___dbpedia_org_ontology_house_ .
+
+exs:RelShape_45 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls161__http___dbpedia_org_ontology_Mountain_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel45__http___dbpedia_org_ontology_sourceMountain_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel45__http___dbpedia_org_ontology_sourceMountain_ .
+
+exs:RelShape_450 a sh:NodeShape ;
+    sh:class kg:cls48__http___dbpedia_org_ontology_MeanOfTransportation_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel450__http___dbpedia_org_ontology_class_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel450__http___dbpedia_org_ontology_class_ .
+
+exs:RelShape_451 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:path kg:rel451__http___dbpedia_org_ontology_residence_ ] ;
+    sh:targetSubjectsOf kg:rel451__http___dbpedia_org_ontology_residence_ .
+
+exs:RelShape_452 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls161__http___dbpedia_org_ontology_Mountain_ ;
+            sh:path kg:rel452__http___dbpedia_org_ontology_highestMountain_ ] ;
+    sh:targetSubjectsOf kg:rel452__http___dbpedia_org_ontology_highestMountain_ .
+
+exs:RelShape_453 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel453__http___dbpedia_org_ontology_victim_ .
+
+exs:RelShape_454 a sh:NodeShape ;
+    sh:class kg:cls268__http___dbpedia_org_ontology_Artery_ ;
+    sh:property [ sh:class kg:cls248__http___dbpedia_org_ontology_AnatomicalStructure_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel454__http___dbpedia_org_ontology_supplies_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel454__http___dbpedia_org_ontology_supplies_ .
+
+exs:RelShape_455 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel455__http___dbpedia_org_ontology_sourceConfluencePlace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel455__http___dbpedia_org_ontology_sourceConfluencePlace_ .
+
+exs:RelShape_456 a sh:NodeShape ;
+    sh:class kg:cls121__http___dbpedia_org_ontology_FigureSkater_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel456__http___dbpedia_org_ontology_currentPartner_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel456__http___dbpedia_org_ontology_currentPartner_ .
+
+exs:RelShape_457 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel457__http___dbpedia_org_ontology_authority_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel457__http___dbpedia_org_ontology_authority_ .
+
+exs:RelShape_458 a sh:NodeShape ;
+    sh:class kg:cls51__http___dbpedia_org_ontology_PoliticalParty_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel458__http___dbpedia_org_ontology_europeanParliamentGroup_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel458__http___dbpedia_org_ontology_europeanParliamentGroup_ .
+
+exs:RelShape_459 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel459__http___dbpedia_org_ontology_department_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel459__http___dbpedia_org_ontology_department_ .
+
+exs:RelShape_46 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel46__http___dbpedia_org_ontology_format_ .
+
+exs:RelShape_460 a sh:NodeShape ;
+    sh:class kg:cls234__http___dbpedia_org_ontology_ArchitecturalStructure_ ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:path kg:rel460__http___dbpedia_org_ontology_tenant_ ] ;
+    sh:targetSubjectsOf kg:rel460__http___dbpedia_org_ontology_tenant_ .
+
+exs:RelShape_461 a sh:NodeShape ;
+    sh:class kg:cls223__http___dbpedia_org_ontology_Species_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel461__http___dbpedia_org_ontology_genus_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel461__http___dbpedia_org_ontology_genus_ .
+
+exs:RelShape_462 a sh:NodeShape ;
+    sh:class kg:cls58__http___dbpedia_org_ontology_MilitaryConflict_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel462__http___dbpedia_org_ontology_place_ ] ;
+    sh:targetSubjectsOf kg:rel462__http___dbpedia_org_ontology_place_ .
+
+exs:RelShape_463 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel463__http___dbpedia_org_ontology_keyPerson_ ] ;
+    sh:targetSubjectsOf kg:rel463__http___dbpedia_org_ontology_keyPerson_ .
+
+exs:RelShape_464 a sh:NodeShape ;
+    sh:class kg:cls131__http___dbpedia_org_ontology_Album_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel464__http___dbpedia_org_ontology_compiler_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel464__http___dbpedia_org_ontology_compiler_ .
+
+exs:RelShape_465 a sh:NodeShape ;
+    sh:class kg:cls227__http___dbpedia_org_ontology_Athlete_ ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:path kg:rel465__http___dbpedia_org_ontology_formerTeam_ ] ;
+    sh:targetSubjectsOf kg:rel465__http___dbpedia_org_ontology_formerTeam_ .
+
+exs:RelShape_466 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls171__http___dbpedia_org_ontology_Event_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel466__http___dbpedia_org_ontology_event_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel466__http___dbpedia_org_ontology_event_ .
+
+exs:RelShape_467 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel467__http___dbpedia_org_ontology_placeOfBurial_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel467__http___dbpedia_org_ontology_placeOfBurial_ .
+
+exs:RelShape_468 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls212__http___dbpedia_org_ontology_Agent_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel468__http___dbpedia_org_ontology_editor_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel468__http___dbpedia_org_ontology_editor_ .
+
+exs:RelShape_469 a sh:NodeShape ;
+    sh:class kg:cls284__http___dbpedia_org_ontology_MusicalWork_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel469__http___dbpedia_org_ontology_recordedIn_ ] ;
+    sh:targetSubjectsOf kg:rel469__http___dbpedia_org_ontology_recordedIn_ .
+
+exs:RelShape_47 a sh:NodeShape ;
+    sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel47__http___dbpedia_org_ontology_currentMember_ ] ;
+    sh:targetSubjectsOf kg:rel47__http___dbpedia_org_ontology_currentMember_ .
+
+exs:RelShape_48 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls72__http___dbpedia_org_ontology_Arena_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel48__http___dbpedia_org_ontology_homeArena_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel48__http___dbpedia_org_ontology_homeArena_ .
+
+exs:RelShape_49 a sh:NodeShape ;
+    sh:property [ sh:maxCount 3 ;
+            sh:path kg:rel49__http___dbpedia_org_ontology_religion_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel49__http___dbpedia_org_ontology_religion_ .
+
+exs:RelShape_5 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel5__http___dbpedia_org_ontology_child_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel5__http___dbpedia_org_ontology_child_ .
+
+exs:RelShape_50 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel50__http___dbpedia_org_ontology_philosophicalSchool_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel50__http___dbpedia_org_ontology_philosophicalSchool_ .
+
+exs:RelShape_51 a sh:NodeShape ;
+    sh:class kg:cls9__http___dbpedia_org_ontology_MilitaryUnit_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel51__http___dbpedia_org_ontology_patron_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel51__http___dbpedia_org_ontology_patron_ .
+
+exs:RelShape_52 a sh:NodeShape ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel52__http___dbpedia_org_ontology_cpu_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel52__http___dbpedia_org_ontology_cpu_ .
+
+exs:RelShape_53 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel53__http___dbpedia_org_ontology_mouthCountry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel53__http___dbpedia_org_ontology_mouthCountry_ .
+
+exs:RelShape_54 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls117__http___dbpedia_org_ontology_Language_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel54__http___dbpedia_org_ontology_languageRegulator_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel54__http___dbpedia_org_ontology_languageRegulator_ .
+
+exs:RelShape_55 a sh:NodeShape ;
+    sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel55__http___dbpedia_org_ontology_president_ ] ;
+    sh:targetSubjectsOf kg:rel55__http___dbpedia_org_ontology_president_ .
+
+exs:RelShape_56 a sh:NodeShape ;
+    sh:class kg:cls171__http___dbpedia_org_ontology_Event_ ;
+    sh:property [ sh:class kg:cls171__http___dbpedia_org_ontology_Event_ ;
+            sh:path kg:rel56__http___dbpedia_org_ontology_followingEvent_ ] ;
+    sh:targetSubjectsOf kg:rel56__http___dbpedia_org_ontology_followingEvent_ .
+
+exs:RelShape_57 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel57__http___dbpedia_org_ontology_highestRegion_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel57__http___dbpedia_org_ontology_highestRegion_ .
+
+exs:RelShape_58 a sh:NodeShape ;
+    sh:class kg:cls108__http___dbpedia_org_ontology_Company_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel58__http___dbpedia_org_ontology_industry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel58__http___dbpedia_org_ontology_industry_ .
+
+exs:RelShape_59 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel59__http___dbpedia_org_ontology_thirdTeam_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel59__http___dbpedia_org_ontology_thirdTeam_ .
+
+exs:RelShape_6 a sh:NodeShape ;
+    sh:class kg:cls193__http___dbpedia_org_ontology_Settlement_ ;
+    sh:property [ sh:class kg:cls193__http___dbpedia_org_ontology_Settlement_ ;
+            sh:path kg:rel6__http___dbpedia_org_ontology_twinTown_ ] ;
+    sh:targetSubjectsOf kg:rel6__http___dbpedia_org_ontology_twinTown_ .
+
+exs:RelShape_60 a sh:NodeShape ;
+    sh:class kg:cls183__http___dbpedia_org_ontology_Artist_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel60__http___dbpedia_org_ontology_voiceType_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel60__http___dbpedia_org_ontology_voiceType_ .
+
+exs:RelShape_61 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:path kg:rel61__http___dbpedia_org_ontology_employer_ ] ;
+    sh:targetSubjectsOf kg:rel61__http___dbpedia_org_ontology_employer_ .
+
+exs:RelShape_62 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel62__http___dbpedia_org_ontology_countySeat_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel62__http___dbpedia_org_ontology_countySeat_ .
+
+exs:RelShape_63 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls97__http___dbpedia_org_ontology_Organisation_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel63__http___dbpedia_org_ontology_company_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel63__http___dbpedia_org_ontology_company_ .
+
+exs:RelShape_64 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel64__http___dbpedia_org_ontology_influencedBy_ .
+
+exs:RelShape_65 a sh:NodeShape ;
+    sh:class kg:cls22__http___dbpedia_org_ontology_Broadcaster_ ;
+    sh:targetSubjectsOf kg:rel65__http___dbpedia_org_ontology_pictureFormat_ .
+
+exs:RelShape_66 a sh:NodeShape ;
+    sh:class kg:cls204__http___dbpedia_org_ontology_Island_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel66__http___dbpedia_org_ontology_lowestRegion_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel66__http___dbpedia_org_ontology_lowestRegion_ .
+
+exs:RelShape_67 a sh:NodeShape ;
+    sh:class kg:cls166__http___dbpedia_org_ontology_Animal_ ;
+    sh:property [ sh:class kg:cls166__http___dbpedia_org_ontology_Animal_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel67__http___dbpedia_org_ontology_damsire_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel67__http___dbpedia_org_ontology_damsire_ .
+
+exs:RelShape_68 a sh:NodeShape ;
+    sh:class kg:cls65__http___dbpedia_org_ontology_FictionalCharacter_ ;
+    sh:targetSubjectsOf kg:rel68__http___dbpedia_org_ontology_portrayer_ .
+
+exs:RelShape_69 a sh:NodeShape ;
+    sh:class kg:cls183__http___dbpedia_org_ontology_Artist_ ;
+    sh:targetSubjectsOf kg:rel69__http___dbpedia_org_ontology_field_ .
+
+exs:RelShape_7 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel7__http___dbpedia_org_ontology_firstLeader_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel7__http___dbpedia_org_ontology_firstLeader_ .
+
+exs:RelShape_70 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls174__http___dbpedia_org_ontology_SportsTeam_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel70__http___dbpedia_org_ontology_fastestDriverTeam_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel70__http___dbpedia_org_ontology_fastestDriverTeam_ .
+
+exs:RelShape_71 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel71__http___dbpedia_org_ontology_largestCity_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel71__http___dbpedia_org_ontology_largestCity_ .
+
+exs:RelShape_72 a sh:NodeShape ;
+    sh:class kg:cls109__http___dbpedia_org_ontology_MusicGenre_ ;
+    sh:property [ sh:class kg:cls109__http___dbpedia_org_ontology_MusicGenre_ ;
+            sh:path kg:rel72__http___dbpedia_org_ontology_musicSubgenre_ ] ;
+    sh:targetSubjectsOf kg:rel72__http___dbpedia_org_ontology_musicSubgenre_ .
+
+exs:RelShape_73 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls49__http___dbpedia_org_ontology_EducationalInstitution_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel73__http___dbpedia_org_ontology_school_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel73__http___dbpedia_org_ontology_school_ .
+
+exs:RelShape_74 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls117__http___dbpedia_org_ontology_Language_ ;
+            sh:path kg:rel74__http___dbpedia_org_ontology_language_ ] ;
+    sh:targetSubjectsOf kg:rel74__http___dbpedia_org_ontology_language_ .
+
+exs:RelShape_75 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel75__http___dbpedia_org_ontology_associate_ ] ;
+    sh:targetSubjectsOf kg:rel75__http___dbpedia_org_ontology_associate_ .
+
+exs:RelShape_76 a sh:NodeShape ;
+    sh:targetSubjectsOf kg:rel76__http___dbpedia_org_ontology_subject_ .
+
+exs:RelShape_77 a sh:NodeShape ;
+    sh:class kg:cls177__http___dbpedia_org_ontology_GrandPrix_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel77__http___dbpedia_org_ontology_poleDriverCountry_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel77__http___dbpedia_org_ontology_poleDriverCountry_ .
+
+exs:RelShape_78 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls131__http___dbpedia_org_ontology_Album_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel78__http___dbpedia_org_ontology_album_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel78__http___dbpedia_org_ontology_album_ .
+
+exs:RelShape_79 a sh:NodeShape ;
+    sh:class kg:cls160__http___dbpedia_org_ontology_WineRegion_ ;
+    sh:targetSubjectsOf kg:rel79__http___dbpedia_org_ontology_varietals_ .
+
+exs:RelShape_8 a sh:NodeShape ;
+    sh:class kg:cls183__http___dbpedia_org_ontology_Artist_ ;
+    sh:property [ sh:class kg:cls183__http___dbpedia_org_ontology_Artist_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel8__http___dbpedia_org_ontology_associatedAct_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel8__http___dbpedia_org_ontology_associatedAct_ .
+
+exs:RelShape_80 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel80__http___dbpedia_org_ontology_composer_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel80__http___dbpedia_org_ontology_composer_ .
+
+exs:RelShape_81 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel81__http___dbpedia_org_ontology_governorGeneral_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel81__http___dbpedia_org_ontology_governorGeneral_ .
+
+exs:RelShape_82 a sh:NodeShape ;
+    sh:class kg:cls276__http___dbpedia_org_ontology_WrittenWork_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel82__http___dbpedia_org_ontology_literaryGenre_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel82__http___dbpedia_org_ontology_literaryGenre_ .
+
+exs:RelShape_83 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel83__http___dbpedia_org_ontology_webcast_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel83__http___dbpedia_org_ontology_webcast_ .
+
+exs:RelShape_84 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+            sh:path kg:rel84__http___dbpedia_org_ontology_notableWork_ ] ;
+    sh:targetSubjectsOf kg:rel84__http___dbpedia_org_ontology_notableWork_ .
+
+exs:RelShape_85 a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel85__http___dbpedia_org_ontology_era_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel85__http___dbpedia_org_ontology_era_ .
+
+exs:RelShape_86 a sh:NodeShape ;
+    sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel86__http___dbpedia_org_ontology_mouthPlace_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel86__http___dbpedia_org_ontology_mouthPlace_ .
+
+exs:RelShape_87 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls49__http___dbpedia_org_ontology_EducationalInstitution_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel87__http___dbpedia_org_ontology_university_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel87__http___dbpedia_org_ontology_university_ .
+
+exs:RelShape_88 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 2 ;
+            sh:path kg:rel88__http___dbpedia_org_ontology_spouse_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel88__http___dbpedia_org_ontology_spouse_ .
+
+exs:RelShape_89 a sh:NodeShape ;
+    sh:class kg:cls117__http___dbpedia_org_ontology_Language_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:path kg:rel89__http___dbpedia_org_ontology_spokenIn_ ] ;
+    sh:targetSubjectsOf kg:rel89__http___dbpedia_org_ontology_spokenIn_ .
+
+exs:RelShape_9 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:path kg:rel9__http___dbpedia_org_ontology_relative_ ] ;
+    sh:targetSubjectsOf kg:rel9__http___dbpedia_org_ontology_relative_ .
+
+exs:RelShape_90 a sh:NodeShape ;
+    sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+    sh:property [ sh:class kg:cls175__http___dbpedia_org_ontology_PopulatedPlace_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel90__http___dbpedia_org_ontology_principalArea_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel90__http___dbpedia_org_ontology_principalArea_ .
+
+exs:RelShape_91 a sh:NodeShape ;
+    sh:class kg:cls222__http___dbpedia_org_ontology_Work_ ;
+    sh:property [ sh:maxCount 2 ;
+            sh:path kg:rel91__http___dbpedia_org_ontology_license_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel91__http___dbpedia_org_ontology_license_ .
+
+exs:RelShape_92 a sh:NodeShape ;
+    sh:class kg:cls153__http___dbpedia_org_ontology_IceHockeyPlayer_ ;
+    sh:property [ sh:class kg:cls1__http___dbpedia_org_ontology_HockeyTeam_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel92__http___dbpedia_org_ontology_prospectTeam_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel92__http___dbpedia_org_ontology_prospectTeam_ .
+
+exs:RelShape_93 a sh:NodeShape ;
+    sh:class kg:cls153__http___dbpedia_org_ontology_IceHockeyPlayer_ ;
+    sh:property [ sh:class kg:cls271__http___dbpedia_org_ontology_SportsLeague_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel93__http___dbpedia_org_ontology_prospectLeague_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel93__http___dbpedia_org_ontology_prospectLeague_ .
+
+exs:RelShape_94 a sh:NodeShape ;
+    sh:class kg:cls22__http___dbpedia_org_ontology_Broadcaster_ ;
+    sh:property [ sh:class kg:cls272__http___dbpedia_org_ontology_BroadcastNetwork_ ;
+            sh:path kg:rel94__http___dbpedia_org_ontology_formerBroadcastNetwork_ ] ;
+    sh:targetSubjectsOf kg:rel94__http___dbpedia_org_ontology_formerBroadcastNetwork_ .
+
+exs:RelShape_95 a sh:NodeShape ;
+    sh:class kg:cls223__http___dbpedia_org_ontology_Species_ ;
+    sh:property [ sh:class kg:cls223__http___dbpedia_org_ontology_Species_ ;
+            sh:maxCount 3 ;
+            sh:path kg:rel95__http___dbpedia_org_ontology_family_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel95__http___dbpedia_org_ontology_family_ .
+
+exs:RelShape_96 a sh:NodeShape ;
+    sh:class kg:cls198__http___dbpedia_org_ontology_Place_ ;
+    sh:property [ sh:class kg:cls250__http___dbpedia_org_ontology_River_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel96__http___dbpedia_org_ontology_river_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel96__http___dbpedia_org_ontology_river_ .
+
+exs:RelShape_97 a sh:NodeShape ;
+    sh:property [ sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel97__http___dbpedia_org_ontology_nominee_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel97__http___dbpedia_org_ontology_nominee_ .
+
+exs:RelShape_98 a sh:NodeShape ;
+    sh:class kg:cls156__http___dbpedia_org_ontology_Person_ ;
+    sh:property [ sh:class kg:cls84__http___dbpedia_org_ontology_Country_ ;
+            sh:maxCount 1 ;
+            sh:path kg:rel98__http___dbpedia_org_ontology_stateOfOrigin_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel98__http___dbpedia_org_ontology_stateOfOrigin_ .
+
+exs:RelShape_99 a sh:NodeShape ;
+    sh:class kg:cls223__http___dbpedia_org_ontology_Species_ ;
+    sh:property [ sh:maxCount 1 ;
+            sh:path kg:rel99__http___dbpedia_org_ontology_domain_ ;
+            sh:severity sh:Warning ] ;
+    sh:targetSubjectsOf kg:rel99__http___dbpedia_org_ontology_domain_ .
+
